@@ -1,0 +1,17 @@
+# Unreal: erzeugte Ordner
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+Plugins/*/Intermediate/
+*.sln
+.vs/
+
+# Groß und wiederherstellbar (Weg 1, S7even 04.11.2026) – siehe WIEDERHERSTELLEN.md
+/Content/Dreamrise_UMSE/Assets/
+/Content/Dreamrise_UMSE/Demo/
+/Content/Dreamrise_UMSE/Animations/
+/Content/Dreamrise_UMSE/Audio/
+/Content/MetaHumans/
+/Content/Vendor/
+/Plugins/AdvancedSessions.rar

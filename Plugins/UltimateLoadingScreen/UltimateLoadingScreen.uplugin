@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Ultimate Loading Screen",
+	"Description": "Production-ready async loading screen for map transitions. Slideshow with crossfade, video backdrops, cycling tips and a throbber, with a smooth fade-in and a post-load fade-out that masks hitches. Configure everything from Project Settings - no Blueprint or C++ required - or drive it from Blueprint events.",
+	"Category": "Loading Screens",
+	"CreatedBy": "Dreamrise Studios",
+	"CreatedByURL": "https://dreamrisestudios.com",
+	"DocsURL": "https://dreamrise.ai",
+	"MarketplaceURL": "",
+	"SupportURL": "https://discord.com/invite/anpDN9F",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UltimateLoadingScreen",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

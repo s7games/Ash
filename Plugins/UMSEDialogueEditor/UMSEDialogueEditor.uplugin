@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "UMSE Dialogue Editor",
+	"Description": "Node-based graph editor for UMSE dialogue objects. Reads and writes the Branches map on any BPO_DialogueBase-derived Blueprint entirely through reflection, so no UMSE content is modified and the plugin can be removed at any time.",
+	"Category": "Editor",
+	"CreatedBy": "Dreamrise Studios",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UMSEDialogueEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
