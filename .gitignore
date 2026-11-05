@@ -16,3 +16,6 @@ Plugins/*/Intermediate/
 /Content/MetaHumans/
 /Content/Vendor/
 /Plugins/AdvancedSessions.rar
+
+# Debug-Symbole der Plugins nicht versionieren (LFS sparen, 05.11.)
+Plugins/*/Binaries/**/*.pdb
