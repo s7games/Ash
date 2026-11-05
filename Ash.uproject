@@ -21,6 +21,14 @@
 			"Enabled": true
 		},
 		{
+			"Name": "Oceanology_Plugin",
+			"Enabled": true
+		},
+		{
+			"Name": "Riverology_Plugin",
+			"Enabled": true
+		},
+		{
 			"Name": "ChaosVehiclesPlugin",
 			"Enabled": true
 		},
