@@ -15,6 +15,9 @@
 #include "Widgets/SNullWidget.h"
 #include "Widgets/SOverlay.h"
 #include "Widgets/Text/STextBlock.h"
+#include "Widgets/Layout/SBox.h"
+#include "Engine/Texture2D.h"
+#include "ULSLoadingScreenSettings.h"
 
 namespace
 {
@@ -100,8 +103,25 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 	const float InitialScreenAlpha = (Mode == EMode::Loading && FadeDuration > 0.f) ? 0.f : 1.f;
 	SetColorAndOpacity(FLinearColor(1.f, 1.f, 1.f, InitialScreenAlpha));
 
-	const FSlateFontInfo TitleFont = FCoreStyle::GetDefaultFontStyle("Bold",    FMath::Max(InArgs._TitleFontSize, 6));
-	const FSlateFontInfo TipFont   = FCoreStyle::GetDefaultFontStyle("Regular", FMath::Max(InArgs._TipFontSize,  6));
+	// Ash: own font asset and seal image from the settings (loaded here on the game thread, kept alive by strong pointers).
+	const UULSLoadingScreenSettings* AshSettings = GetDefault<UULSLoadingScreenSettings>();
+	UObject* AshFont = AshSettings->TipFont.IsValid() ? AshSettings->TipFont.TryLoad() : nullptr;
+	AshFontObject.Reset(AshFont);
+	UObject* AshSeal = AshSettings->ThrobberImage.IsValid() ? AshSettings->ThrobberImage.TryLoad() : nullptr;
+	AshThrobberTexture.Reset(AshSeal);
+	if (AshSeal)
+	{
+		AshThrobberBrush.SetResourceObject(AshSeal);
+		AshThrobberBrush.ImageSize = FVector2D(AshSettings->ThrobberImageSize, AshSettings->ThrobberImageSize);
+		AshThrobberBrush.DrawAs = ESlateBrushDrawType::Image;
+	}
+
+	const FSlateFontInfo TitleFont = AshFont
+		? FSlateFontInfo(AshFont, FMath::Max(InArgs._TitleFontSize, 6), AshSettings->TitleFontTypeface)
+		: FCoreStyle::GetDefaultFontStyle("Bold",    FMath::Max(InArgs._TitleFontSize, 6));
+	const FSlateFontInfo TipFont = AshFont
+		? FSlateFontInfo(AshFont, FMath::Max(InArgs._TipFontSize, 6), AshSettings->TipFontTypeface)
+		: FCoreStyle::GetDefaultFontStyle("Regular", FMath::Max(InArgs._TipFontSize,  6));
 
 	const bool bVideo = Backdrop == EULSLoadingBackdrop::Video;
 
@@ -198,13 +218,55 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 	}
 
 	// Dark tint over the (optionally blurred) backdrop, for text legibility.
-	BottomBar->AddSlot()
-	[
-		SNew(SBorder)
-		.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
-		.BorderBackgroundColor(FLinearColor(0.f, 0.f, 0.f, 0.55f))
-		.Padding(0.f)
-	];
+	// Ash: optionally a vertical gradient (transparent at the top, dark at the bottom) made of thin bands.
+	if (AshSettings->bGradientShade)
+	{
+		constexpr int32 NumBands = 32;
+		const float BandHeight = AshSettings->GradientShadeHeight / NumBands;
+		TSharedRef<SVerticalBox> Bands = SNew(SVerticalBox);
+		for (int32 Band = 0; Band < NumBands; ++Band)
+		{
+			const float T = (Band + 0.5f) / NumBands;
+			Bands->AddSlot()
+			.AutoHeight()
+			[
+				SNew(SBox)
+				.HeightOverride(BandHeight)
+				[
+					SNew(SBorder)
+					.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+					.BorderBackgroundColor(FLinearColor(0.012f, 0.010f, 0.008f, 0.85f * T * T))
+					.Padding(0.f)
+				]
+			];
+		}
+		BottomBar->AddSlot()
+		.VAlign(VAlign_Bottom)
+		[
+			Bands
+		];
+	}
+	else
+	{
+		BottomBar->AddSlot()
+		[
+			SNew(SBorder)
+			.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+			.BorderBackgroundColor(FLinearColor(0.f, 0.f, 0.f, 0.55f))
+			.Padding(0.f)
+		];
+	}
+
+	// Ash: seal image (turned in Tick) or the circular throbber of the package.
+	TSharedRef<SWidget> ThrobberWidget = AshSeal
+		? StaticCastSharedRef<SWidget>(SAssignNew(AshThrobberImage, SImage)
+			.Image(&AshThrobberBrush)
+			.RenderTransformPivot(FVector2D(0.5f, 0.5f)))
+		: StaticCastSharedRef<SWidget>(SNew(SCircularThrobber)
+			.Radius(ThrobberRadius)
+			.NumPieces(ThrobberNumPieces)
+			.Period(ThrobberPeriod)
+			.ColorAndOpacity(ThrobberColor));
 
 	// Tip block: the title above the single-line (non-wrapping), fading tip. Null
 	// when there are no tips so the throbber sits alone.
@@ -233,6 +295,30 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 			];
 	}
 
+	if (AshSettings->bCenterTips)
+	{
+		// Ash: tip centered at the bottom, seal at the bottom right.
+		BottomBar->AddSlot()
+		.VAlign(VAlign_Bottom)
+		.Padding(FMargin(ULSBar_SidePadding, ULSBar_VerticalPadding, ULSBar_SidePadding, ULSBar_VerticalPadding + 12.f))
+		[
+			SNew(SOverlay)
+			+ SOverlay::Slot()
+			.HAlign(HAlign_Center)
+			.VAlign(VAlign_Center)
+			[
+				TipBlock
+			]
+			+ SOverlay::Slot()
+			.HAlign(HAlign_Right)
+			.VAlign(VAlign_Center)
+			[
+				ThrobberWidget
+			]
+		];
+	}
+	else
+	{
 	// Content row: throbber first (left), then the tip block, both vertically
 	// centered. The vertical padding sets the bar height (content plus 2x padding).
 	BottomBar->AddSlot()
@@ -246,11 +332,7 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 		.VAlign(VAlign_Center)
 		.Padding(FMargin(ULSBar_SidePadding, 0.f, 0.f, 0.f))
 		[
-			SNew(SCircularThrobber)
-			.Radius(ThrobberRadius)
-			.NumPieces(ThrobberNumPieces)
-			.Period(ThrobberPeriod)
-			.ColorAndOpacity(ThrobberColor)
+			ThrobberWidget
 		]
 
 		+ SHorizontalBox::Slot()
@@ -262,6 +344,7 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 			TipBlock
 		]
 	];
+	}
 
 	Root->AddSlot()
 	.VAlign(VAlign_Bottom)
@@ -285,6 +368,13 @@ void SULSLoadingScreenWidget::Tick(const FGeometry& AllottedGeometry,
 	const float DeltaTime = FMath::Min(InDeltaTime, ULSMaxAnimationDelta);
 
 	TotalTime += DeltaTime;
+
+	// Ash: the seal turns once per ThrobberPeriod.
+	if (AshThrobberImage.IsValid())
+	{
+		const float Angle = FMath::Fmod(TotalTime / ThrobberPeriod, 1.f) * 2.f * PI;
+		AshThrobberImage->SetRenderTransform(FSlateRenderTransform(FQuat2D(Angle)));
+	}
 
 	// Whole-screen fade. Only touch ColorAndOpacity while the value actually
 	// changes - steady-state repaints are not free on the loading thread.

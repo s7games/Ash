@@ -200,4 +200,38 @@ public:
 	/** Tint of the throbber. */
 	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Throbber")
 	FLinearColor ThrobberColor = FLinearColor::White;
+
+	// --- Ash additions (U4b, 08.11.): own font, rotating seal instead of the circle, centered tip on a dark gradient ---
+
+	/** Font asset for title and tip (empty = engine default font). */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Tips", meta = (AllowedClasses = "/Script/Engine.Font"))
+	FSoftObjectPath TipFont;
+
+	/** Typeface of TipFont used for the tip text. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Tips")
+	FName TipFontTypeface = TEXT("Regular");
+
+	/** Typeface of TipFont used for the title. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Tips")
+	FName TitleFontTypeface = TEXT("Regular");
+
+	/** Center the tip block at the bottom; the throbber then sits at the bottom right. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Tips")
+	bool bCenterTips = false;
+
+	/** Image shown instead of the circular throbber; turns once per ThrobberPeriod. Empty = circle. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Throbber", meta = (AllowedClasses = "/Script/Engine.Texture2D"))
+	FSoftObjectPath ThrobberImage;
+
+	/** Edge length (px) of ThrobberImage. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Throbber", meta = (ClampMin = "8.0", ClampMax = "256.0"))
+	float ThrobberImageSize = 64.f;
+
+	/** Dark vertical gradient (transparent to dark) behind the bottom bar instead of the flat strip. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Background")
+	bool bGradientShade = false;
+
+	/** Height (px) of the gradient shade. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Background", meta = (ClampMin = "40.0", ClampMax = "1080.0"))
+	float GradientShadeHeight = 360.f;
 };

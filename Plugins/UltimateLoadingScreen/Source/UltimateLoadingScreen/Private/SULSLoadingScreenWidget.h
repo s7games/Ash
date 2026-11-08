@@ -4,6 +4,8 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Styling/SlateBrush.h"
+#include "UObject/StrongObjectPtr.h"
 #include "Slate/DeferredCleanupSlateBrush.h"
 #include "Widgets/Layout/SScaleBox.h"
 #include "Widgets/SCompoundWidget.h"
@@ -207,4 +209,10 @@ private:
 	float TotalTime    = 0.f;
 	float ScreenAlpha  = -1.f;
 	bool  bFadeOutDone = false;
+
+	// Ash additions: font object and seal image kept alive while the widget lives; the seal turns in Tick.
+	TStrongObjectPtr<UObject>  AshFontObject;
+	TStrongObjectPtr<UObject>  AshThrobberTexture;
+	FSlateBrush                AshThrobberBrush;
+	TSharedPtr<SImage>         AshThrobberImage;
 };
