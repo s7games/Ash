@@ -15,6 +15,7 @@
 #include "Engine/UserInterfaceSettings.h"
 #include "Engine/World.h"
 #include "MoviePlayer.h"
+#include "Misc/PackageName.h"
 #include "Slate/DeferredCleanupSlateBrush.h"
 #include "TimerManager.h"
 #include "Widgets/Layout/SDPIScaler.h"
@@ -109,6 +110,12 @@ void UULSLoadingScreenSubsystem::Initialize(FSubsystemCollectionBase& Collection
 	MovieFinishedHandle = GetMoviePlayer()->OnMoviePlaybackFinished().AddUObject(
 		this, &UULSLoadingScreenSubsystem::HandleMoviePlaybackFinished);
 
+	// Ash: seamless travel (needed for Steam listen servers) bypasses the MoviePlayer.
+	SeamlessStartHandle = FWorldDelegates::OnSeamlessTravelStart.AddUObject(
+		this, &UULSLoadingScreenSubsystem::HandleSeamlessTravelStart);
+	PostLoadMapHandle = FCoreUObjectDelegates::PostLoadMapWithWorld.AddUObject(
+		this, &UULSLoadingScreenSubsystem::HandlePostLoadMapWithWorld);
+
 	// Preload slideshow textures so they are resident before the first transition.
 	// Skipped when disabled at startup; HandlePreLoadMap requests them lazily if the
 	// screen is enabled later via SetLoadingScreenEnabled.
@@ -188,6 +195,14 @@ void UULSLoadingScreenSubsystem::Deinitialize()
 		GetMoviePlayer()->OnMoviePlaybackFinished().Remove(MovieFinishedHandle);
 		MovieFinishedHandle.Reset();
 	}
+
+	FWorldDelegates::OnSeamlessTravelStart.Remove(SeamlessStartHandle);
+	FCoreUObjectDelegates::PostLoadMapWithWorld.Remove(PostLoadMapHandle);
+	if (SeamlessRoot.IsValid() && SeamlessViewport.IsValid())
+	{
+		SeamlessViewport->RemoveViewportWidgetContent(SeamlessRoot.ToSharedRef());
+	}
+	SeamlessRoot.Reset();
 
 	// Deliver any End still owed so Begin/End listeners are balanced at shutdown.
 	if (bEndPending)
@@ -506,4 +521,87 @@ void UULSLoadingScreenSubsystem::RemoveFadeOutOverlay()
 	}
 	FadeOutRoot.Reset();
 	FadeOutViewport.Reset();
+}
+
+void UULSLoadingScreenSubsystem::HandleSeamlessTravelStart(UWorld* /*World*/, const FString& LevelName)
+{
+	if (!bEnabled)
+	{
+		return;
+	}
+	UGameViewportClient* Viewport = GetGameInstance() ? GetGameInstance()->GetGameViewportClient() : nullptr;
+	if (!Viewport)
+	{
+		return;
+	}
+
+	// Same data as a normal load (tips, preloaded slides, shared state); the MoviePlayer setup it also
+	// does is harmless - the next blocking load sets it up again.
+	HandlePreLoadMap(LevelName);
+	const UULSLoadingScreenSettings* Settings = UULSLoadingScreenSettings::Get();
+
+	// Cancel the game DPI scale like the fade-out overlay, so the screen looks the same as during a normal load.
+	float InverseDPIScale = 1.f;
+	FVector2D ViewportSize = FVector2D::ZeroVector;
+	Viewport->GetViewportSize(ViewportSize);
+	if (ViewportSize.X >= 1.f && ViewportSize.Y >= 1.f)
+	{
+		const float DPIScale = GetDefault<UUserInterfaceSettings>()->GetDPIScaleBasedOnSize(
+			FIntPoint(FMath::RoundToInt(ViewportSize.X), FMath::RoundToInt(ViewportSize.Y)));
+		if (DPIScale > KINDA_SMALL_NUMBER)
+		{
+			InverseDPIScale = 1.f / DPIScale;
+		}
+	}
+
+	if (SeamlessRoot.IsValid() && SeamlessViewport.IsValid())
+	{
+		SeamlessViewport->RemoveViewportWidgetContent(SeamlessRoot.ToSharedRef());
+	}
+	SeamlessRoot =
+		SNew(SDPIScaler)
+		.DPIScale(InverseDPIScale)
+		[
+			SNew(SULSLoadingScreenWidget)
+			.Mode(SULSLoadingScreenWidget::EMode::Loading)
+			.Tips(ShownTips)
+			.TipTitle(Settings->TipTitle)
+			.Images(ShownBrushes)
+			.SharedState(SharedState)
+			.TipCycleInterval(Settings->TipCycleInterval)
+			.TipFadeDuration(Settings->TipFadeDuration)
+			.ImageSlideInterval(Settings->ImageSlideInterval)
+			.CrossfadeDuration(Settings->CrossfadeDuration)
+			.ImageZoomRate(Settings->ImageZoomRate)
+			.FadeDuration(Settings->FadeInDuration)
+			.TitleFontSize(Settings->TitleFontSize)
+			.TipFontSize(Settings->TipFontSize)
+			.Backdrop(EULSLoadingBackdrop::Image)
+			.bBlur(Settings->bBlurBackground)
+			.ThrobberRadius(Settings->ThrobberRadius)
+			.ThrobberNumPieces(Settings->ThrobberNumPieces)
+			.ThrobberPeriod(Settings->ThrobberPeriod)
+			.ThrobberColor(Settings->ThrobberColor)
+			.ImageStretch(ToSlateStretch(Settings->ImageStretch))
+		];
+	SeamlessViewport = Viewport;
+	SeamlessTarget = FPackageName::GetShortName(LevelName);
+	Viewport->AddViewportWidgetContent(SeamlessRoot.ToSharedRef(), ULSLoadingScreen_OverlayZOrder);
+}
+
+void UULSLoadingScreenSubsystem::HandlePostLoadMapWithWorld(UWorld* World)
+{
+	// Only the destination of a running seamless travel ends the overlay (the transition map loads first).
+	if (!SeamlessRoot.IsValid() || !World || UWorld::RemovePIEPrefix(World->GetMapName()) != SeamlessTarget)
+	{
+		return;
+	}
+	if (SeamlessViewport.IsValid())
+	{
+		SeamlessViewport->RemoveViewportWidgetContent(SeamlessRoot.ToSharedRef());
+	}
+	SeamlessRoot.Reset();
+	SeamlessViewport.Reset();
+	// Fade out from the same slide and tip, exactly like after a MoviePlayer load.
+	HandleMoviePlaybackFinished();
 }

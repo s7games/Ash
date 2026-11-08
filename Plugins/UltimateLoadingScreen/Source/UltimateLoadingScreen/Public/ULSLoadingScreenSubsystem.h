@@ -84,6 +84,12 @@ private:
 	/** PreLoadMap handler - builds the widget and registers it with the MoviePlayer. */
 	void HandlePreLoadMap(const FString& MapName);
 
+	/** Ash: seamless travel loads without the MoviePlayer; show the same widget as a viewport overlay instead. */
+	void HandleSeamlessTravelStart(UWorld* World, const FString& LevelName);
+
+	/** Ash: destination of a seamless travel loaded - remove the overlay and fade out like after a normal load. */
+	void HandlePostLoadMapWithWorld(UWorld* World);
+
 	/**
 	 * Fired on the game thread when the MoviePlayer stops. Hands the screen
 	 * over to a viewport-overlay copy that fades out from the same visual
@@ -114,6 +120,13 @@ private:
 
 	FDelegateHandle PreLoadMapHandle;
 	FDelegateHandle MovieFinishedHandle;
+	FDelegateHandle SeamlessStartHandle;
+	FDelegateHandle PostLoadMapHandle;
+
+	/** Ash: overlay shown during a seamless travel, the viewport it went on, and the map it waits for. */
+	TSharedPtr<class SWidget> SeamlessRoot;
+	TWeakObjectPtr<UGameViewportClient> SeamlessViewport;
+	FString SeamlessTarget;
 
 	/** Keeps slideshow textures resident for the game instance lifetime. */
 	TSharedPtr<FStreamableHandle> ImagePreloadHandle;
