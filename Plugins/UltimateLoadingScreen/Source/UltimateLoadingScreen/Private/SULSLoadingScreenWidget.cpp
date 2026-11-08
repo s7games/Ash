@@ -18,6 +18,9 @@
 #include "Widgets/Layout/SBox.h"
 #include "Engine/Texture2D.h"
 #include "ULSLoadingScreenSettings.h"
+#if WITH_EDITOR
+#include "TextureCompiler.h"
+#endif
 
 namespace
 {
@@ -111,6 +114,10 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 	AshThrobberTexture.Reset(AshSeal);
 	if (AshSeal)
 	{
+		#if WITH_EDITOR
+		// Ash: im ungekochten Spielstart (-game) wird das Siegel erst nach dem Laden übersetzt; sonst fehlt es beim ersten Ladebild.
+		if (UTexture* AshSealTex = Cast<UTexture>(AshSeal)) { FTextureCompilingManager::Get().FinishCompilation({AshSealTex}); }
+		#endif
 		AshThrobberBrush.SetResourceObject(AshSeal);
 		AshThrobberBrush.ImageSize = FVector2D(AshSettings->ThrobberImageSize, AshSettings->ThrobberImageSize);
 		AshThrobberBrush.DrawAs = ESlateBrushDrawType::Image;
