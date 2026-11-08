@@ -218,33 +218,58 @@ void SULSLoadingScreenWidget::Construct(const FArguments& InArgs)
 	}
 
 	// Dark tint over the (optionally blurred) backdrop, for text legibility.
-	// Ash: optionally a vertical gradient (transparent at the top, dark at the bottom) made of thin bands.
+	// Ash: optionally a soft vertical gradient (transparent above, dark at the bottom) made of thin bands. Its height is a
+	// share of the screen height (GradientShadeHeight <= 1, e.g. 0.17) or, above 1, a fixed height in px. It lies on the
+	// image itself (full-screen slot), so the image keeps filling the screen and there is no hard edge.
 	if (AshSettings->bGradientShade)
 	{
-		constexpr int32 NumBands = 32;
-		const float BandHeight = AshSettings->GradientShadeHeight / NumBands;
+		constexpr int32 NumBands = 48;
+		const float Share = AshSettings->GradientShadeHeight <= 1.f ? FMath::Clamp(AshSettings->GradientShadeHeight, 0.02f, 1.f) : 0.f;
 		TSharedRef<SVerticalBox> Bands = SNew(SVerticalBox);
 		for (int32 Band = 0; Band < NumBands; ++Band)
 		{
 			const float T = (Band + 0.5f) / NumBands;
-			Bands->AddSlot()
-			.AutoHeight()
+			auto BandSlot = Bands->AddSlot();
+			if (Share > 0.f)
+			{
+				BandSlot.FillHeight(1.f);
+			}
+			else
+			{
+				BandSlot.AutoHeight();
+			}
+			BandSlot
 			[
 				SNew(SBox)
-				.HeightOverride(BandHeight)
+				.HeightOverride(Share > 0.f ? FOptionalSize() : FOptionalSize(AshSettings->GradientShadeHeight / NumBands))
 				[
 					SNew(SBorder)
 					.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
-					.BorderBackgroundColor(FLinearColor(0.012f, 0.010f, 0.008f, 0.85f * T * T))
+					.BorderBackgroundColor(FLinearColor(0.012f, 0.010f, 0.008f, 0.88f * T * T))
 					.Padding(0.f)
 				]
 			];
 		}
-		BottomBar->AddSlot()
-		.VAlign(VAlign_Bottom)
-		[
-			Bands
-		];
+		if (Share > 0.f)
+		{
+			Root->AddSlot()
+			[
+				SNew(SVerticalBox)
+				+ SVerticalBox::Slot().FillHeight(1.f - Share)
+				+ SVerticalBox::Slot().FillHeight(Share)
+				[
+					Bands
+				]
+			];
+		}
+		else
+		{
+			Root->AddSlot()
+			.VAlign(VAlign_Bottom)
+			[
+				Bands
+			];
+		}
 	}
 	else
 	{

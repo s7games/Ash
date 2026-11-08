@@ -231,7 +231,7 @@ public:
 	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Background")
 	bool bGradientShade = false;
 
-	/** Height (px) of the gradient shade. */
-	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Background", meta = (ClampMin = "40.0", ClampMax = "1080.0"))
+	/** Height of the gradient shade: up to 1 a share of the screen height (Ash: 0.17), above 1 a fixed height in px. */
+	UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category = "Loading Screen|Background", meta = (ClampMin = "0.02", ClampMax = "1080.0"))
 	float GradientShadeHeight = 360.f;
 };

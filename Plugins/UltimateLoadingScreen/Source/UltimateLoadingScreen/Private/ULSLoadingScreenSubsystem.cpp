@@ -21,6 +21,9 @@
 #include "Widgets/Layout/SDPIScaler.h"
 #include "Widgets/Layout/SScaleBox.h"
 #include "UObject/UObjectGlobals.h"
+#if WITH_EDITOR
+#include "TextureCompiler.h"
+#endif
 
 DEFINE_LOG_CATEGORY_STATIC(LogUltimateLoadingScreen, Log, All);
 
@@ -175,6 +178,10 @@ void UULSLoadingScreenSubsystem::ForceTextureResident(UTexture2D* Texture)
 {
 	if (Texture)
 	{
+		#if WITH_EDITOR
+		// Ash: im ungekochten Spielstart (-game) wird die Textur erst nach dem Laden übersetzt; ohne Warten bleibt die erste Folie schwarz.
+		FTextureCompilingManager::Get().FinishCompilation({Texture});
+		#endif
 		SetTextureFullyResident(Texture, true);
 		// Track each forced texture so Deinitialize clears exactly these, even if the
 		// settings image list changes at runtime.
