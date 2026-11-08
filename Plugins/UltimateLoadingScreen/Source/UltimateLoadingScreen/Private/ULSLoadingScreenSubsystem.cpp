@@ -105,6 +105,12 @@ void UULSLoadingScreenSubsystem::Initialize(FSubsystemCollectionBase& Collection
 	const UULSLoadingScreenSettings* Settings = UULSLoadingScreenSettings::Get();
 	bEnabled = Settings->bEnabled;
 
+	// Ash: Engine-Bildschirmmeldungen (z. B. "Preparing SoundWaves") im Spiel aus, im Editor-Play bleiben sie für die Fehlersuche.
+	if (!GIsEditor)
+	{
+		GAreScreenMessagesEnabled = false;
+	}
+
 	// Always subscribe (on non-dedicated-server instances) so the screen can be
 	// toggled on at runtime; HandlePreLoadMap gates the actual setup on bEnabled.
 	PreLoadMapHandle = FCoreUObjectDelegates::PreLoadMap.AddUObject(
