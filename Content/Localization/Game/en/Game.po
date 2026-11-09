@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 13:17\n"
-"PO-Revision-Date: 2026-11-09 13:17\n"
+"POT-Creation-Date: 2026-11-09 13:33\n"
+"PO-Revision-Date: 2026-11-09 13:33\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -9120,6 +9120,13 @@ msgctxt "ST_AshUI,hud.attack_wear_wear"
 msgid "Attack Wear: {wear}"
 msgstr ""
 
+#. Key:	hud.being_revived
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hud.being_revived"
+msgid "Being revived"
+msgstr ""
+
 #. Key:	hud.controls_input_bindings
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9160,6 +9167,13 @@ msgstr ""
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,hud.give_item_amount_items"
 msgid "GIVE ITEM\n({amount}) Items"
+msgstr ""
+
+#. Key:	hud.knocked_out
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hud.knocked_out"
+msgid "Knocked out"
 msgstr ""
 
 #. Key:	hud.pinned
@@ -16941,18 +16955,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr ""
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr ""
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr ""
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr ""
 
 #. Key:	src:Crafting
@@ -17696,18 +17710,18 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr ""
 
-#. Key:	src:full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:full"
-msgid "full"
-msgstr ""
-
 #. Key:	src:Full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Full"
 msgid "Full"
+msgstr ""
+
+#. Key:	src:full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:full"
+msgid "full"
 msgstr ""
 
 #. Key:	src:Fullscreen
@@ -20548,18 +20562,18 @@ msgctxt "ST_AshUI,src:Remove “{0}” from the camp?"
 msgid "Remove “{0}” from the camp?"
 msgstr ""
 
-#. Key:	src:Repair
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Repair"
-msgid "Repair"
-msgstr ""
-
 #. Key:	src:REPAIR
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:REPAIR"
 msgid "REPAIR"
+msgstr ""
+
+#. Key:	src:Repair
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Repair"
+msgid "Repair"
 msgstr ""
 
 #. Key:	src:Repair all
@@ -27244,20 +27258,6 @@ msgstr ""
 #: /Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Toggle Restricted Area [Script Bytecode]
 msgctxt ",494DDAE041CE849A2965689D4A937BEA"
 msgid "YOU ARE IN A RESTRICTED AREA"
-msgstr ""
-
-#. Key:	1E55621C44C81B17C411C6A45E63CF88
-#. SourceLocation:	/Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-#: /Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-msgctxt ",1E55621C44C81B17C411C6A45E63CF88"
-msgid "YOU ARE KNOCKED"
-msgstr ""
-
-#. Key:	CCE91D2F4B9C361E4D94F5B4F0AF976D
-#. SourceLocation:	/Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-#: /Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-msgctxt ",CCE91D2F4B9C361E4D94F5B4F0AF976D"
-msgid "BEING REVIVED!"
 msgstr ""
 
 #. Key:	2418AB2848143F4A0220449FF59069DB

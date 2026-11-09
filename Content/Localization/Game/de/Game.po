@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 13:17\n"
-"PO-Revision-Date: 2026-11-09 13:17\n"
+"POT-Creation-Date: 2026-11-09 13:33\n"
+"PO-Revision-Date: 2026-11-09 13:33\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -9120,6 +9120,13 @@ msgctxt "ST_AshUI,hud.attack_wear_wear"
 msgid "Attack Wear: {wear}"
 msgstr "Abnutzung je Angriff: {wear}"
 
+#. Key:	hud.being_revived
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hud.being_revived"
+msgid "Being revived"
+msgstr "Wirst wiederbelebt"
+
 #. Key:	hud.controls_input_bindings
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9161,6 +9168,13 @@ msgstr "Gamepad"
 msgctxt "ST_AshUI,hud.give_item_amount_items"
 msgid "GIVE ITEM\n({amount}) Items"
 msgstr "GEGENSTAND GEBEN\n({amount}) Stück"
+
+#. Key:	hud.knocked_out
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hud.knocked_out"
+msgid "Knocked out"
+msgstr "Niedergeschlagen"
 
 #. Key:	hud.pinned
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17696,19 +17710,19 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr "Brennstoff · brennt noch {0}:{1}"
 
-#. Key:	src:Full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Full"
-msgid "Full"
-msgstr "Voll"
-
 #. Key:	src:full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:full"
 msgid "full"
 msgstr "voll"
+
+#. Key:	src:Full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Full"
+msgid "Full"
+msgstr "Voll"
 
 #. Key:	src:Fullscreen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19703,19 +19717,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
 
-#. Key:	src:Open storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open storage"
-msgid "Open storage"
-msgstr "Lager öffnen"
-
 #. Key:	src:Open Storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open Storage"
 msgid "Open Storage"
 msgstr "Kiste öffnen"
+
+#. Key:	src:Open storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open storage"
+msgid "Open storage"
+msgstr "Lager öffnen"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -27245,20 +27259,6 @@ msgstr "DU BIST IN SICHERHEIT"
 msgctxt ",494DDAE041CE849A2965689D4A937BEA"
 msgid "YOU ARE IN A RESTRICTED AREA"
 msgstr "DU BIST IM SPERRGEBIET"
-
-#. Key:	1E55621C44C81B17C411C6A45E63CF88
-#. SourceLocation:	/Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-#: /Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-msgctxt ",1E55621C44C81B17C411C6A45E63CF88"
-msgid "YOU ARE KNOCKED"
-msgstr "DU BIST NIEDERGESCHLAGEN"
-
-#. Key:	CCE91D2F4B9C361E4D94F5B4F0AF976D
-#. SourceLocation:	/Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-#: /Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Knocked State [Script Bytecode]
-msgctxt ",CCE91D2F4B9C361E4D94F5B4F0AF976D"
-msgid "BEING REVIVED!"
-msgstr "DU WIRST WIEDERBELEBT!"
 
 #. Key:	2418AB2848143F4A0220449FF59069DB
 #. SourceLocation:	/Game/Ash/UI/W_PlayerStats.W_PlayerStats_C:Update Short Stats [Script Bytecode]
