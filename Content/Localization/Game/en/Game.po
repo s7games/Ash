@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 12:10\n"
-"PO-Revision-Date: 2026-11-09 12:10\n"
+"POT-Creation-Date: 2026-11-09 13:17\n"
+"PO-Revision-Date: 2026-11-09 13:17\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -12900,6 +12900,13 @@ msgctxt "ST_AshUI,key.craft"
 msgid "Craft"
 msgstr ""
 
+#. Key:	key.delete
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,key.delete"
+msgid "Del"
+msgstr ""
+
 #. Key:	key.drop
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -14732,13 +14739,6 @@ msgstr ""
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,shop.how_many"
 msgid "How many?"
-msgstr ""
-
-#. Key:	shop.item_each
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,shop.item_each"
-msgid "{0} (each {1})"
 msgstr ""
 
 #. Key:	shop.price_coins
@@ -16941,18 +16941,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr ""
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr ""
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
+msgstr ""
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
 msgstr ""
 
 #. Key:	src:Crafting
@@ -19703,18 +19703,18 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr ""
 
-#. Key:	src:Open Storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open Storage"
-msgid "Open Storage"
-msgstr ""
-
 #. Key:	src:Open storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open storage"
 msgid "Open storage"
+msgstr ""
+
+#. Key:	src:Open Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Storage"
+msgid "Open Storage"
 msgstr ""
 
 #. Key:	src:Open Stuck Hood
@@ -23926,13 +23926,6 @@ msgstr ""
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Zoom"
 msgid "Zoom"
-msgstr ""
-
-#. Key:	src:{0} (each {1})
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:{0} (each {1})"
-msgid "{0} (each {1})"
 msgstr ""
 
 #. Key:	src:{0} h {1} min

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 12:10\n"
-"PO-Revision-Date: 2026-11-09 12:10\n"
+"POT-Creation-Date: 2026-11-09 13:17\n"
+"PO-Revision-Date: 2026-11-09 13:17\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -12900,6 +12900,13 @@ msgctxt "ST_AshUI,key.craft"
 msgid "Craft"
 msgstr "Herstellen"
 
+#. Key:	key.delete
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,key.delete"
+msgid "Del"
+msgstr "Entf"
+
 #. Key:	key.drop
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -14733,13 +14740,6 @@ msgstr "Handel abschließen"
 msgctxt "ST_AshUI,shop.how_many"
 msgid "How many?"
 msgstr "Wie viele?"
-
-#. Key:	shop.item_each
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,shop.item_each"
-msgid "{0} (each {1})"
-msgstr "{0} (je {1})"
 
 #. Key:	shop.price_coins
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23927,13 +23927,6 @@ msgstr "Deine Welt läuft als Steam-Sitzung für bis zu vier Spieler. Freunde tr
 msgctxt "ST_AshUI,src:Zoom"
 msgid "Zoom"
 msgstr "Zoomen"
-
-#. Key:	src:{0} (each {1})
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:{0} (each {1})"
-msgid "{0} (each {1})"
-msgstr "{0} (je {1})"
 
 #. Key:	src:{0} h {1} min
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
