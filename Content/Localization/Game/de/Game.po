@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 11:31\n"
-"PO-Revision-Date: 2026-11-09 11:31\n"
+"POT-Creation-Date: 2026-11-09 11:48\n"
+"PO-Revision-Date: 2026-11-09 11:48\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -15603,6 +15603,20 @@ msgctxt "ST_AshUI,src:ACOG Scope"
 msgid "ACOG Scope"
 msgstr "ACOG Scope"
 
+#. Key:	src:Activate
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Activate"
+msgid "Activate"
+msgstr "Aktivieren"
+
+#. Key:	src:Activate Camp
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Activate Camp"
+msgid "Activate Camp"
+msgstr "Lager aktivieren"
+
 #. Key:	src:Add to basket
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16583,6 +16597,20 @@ msgctxt "ST_AshUI,src:Close"
 msgid "Close"
 msgstr "Schliessen"
 
+#. Key:	src:Close Door
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Close Door"
+msgid "Close Door"
+msgstr "Tür schließen"
+
+#. Key:	src:Close Gate
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Close Gate"
+msgid "Close Gate"
+msgstr "Tor schließen"
+
 #. Key:	src:Close map
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17070,6 +17098,13 @@ msgctxt "ST_AshUI,src:Day {0}\\, {1}"
 msgid "Day {0}, {1}"
 msgstr "Tag {0}, {1}"
 
+#. Key:	src:Deactivate
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Deactivate"
+msgid "Deactivate"
+msgstr "Deaktivieren"
+
 #. Key:	src:Decorated Stool
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17265,6 +17300,13 @@ msgstr "Doppelklick"
 msgctxt "ST_AshUI,src:Drag"
 msgid "Drag"
 msgstr "Ziehen"
+
+#. Key:	src:Drink Water
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Drink Water"
+msgid "Drink Water"
+msgstr "Wasser trinken"
 
 #. Key:	src:Drop
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17654,19 +17696,19 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr "Brennstoff · brennt noch {0}:{1}"
 
-#. Key:	src:full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:full"
-msgid "full"
-msgstr "voll"
-
 #. Key:	src:Full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Full"
 msgid "Full"
 msgstr "Voll"
+
+#. Key:	src:full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:full"
+msgid "full"
+msgstr "voll"
 
 #. Key:	src:Fullscreen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18266,6 +18308,34 @@ msgctxt "ST_AshUI,src:Ingredients"
 msgid "Ingredients"
 msgstr "Zutaten"
 
+#. Key:	src:Interact
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Interact"
+msgid "Interact"
+msgstr "Benutzen"
+
+#. Key:	src:Interact Doors
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Interact Doors"
+msgid "Interact Doors"
+msgstr "Tür bedienen"
+
+#. Key:	src:Interact Garage Doors
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Interact Garage Doors"
+msgid "Interact Garage Doors"
+msgstr "Tor bedienen"
+
+#. Key:	src:Interact window
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Interact window"
+msgid "Interact window"
+msgstr "Fenster bedienen"
+
 #. Key:	src:Interface
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18771,6 +18841,20 @@ msgstr "Freunde werden geladen …"
 msgctxt "ST_AshUI,src:Lockpick"
 msgid "Lockpick"
 msgstr "Lockpick"
+
+#. Key:	src:Loot Dead Body
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Loot Dead Body"
+msgid "Loot Dead Body"
+msgstr "Leiche durchsuchen"
+
+#. Key:	src:Loot toolbox
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Loot toolbox"
+msgid "Loot toolbox"
+msgstr "Werkzeugkiste durchsuchen"
 
 #. Key:	src:Low
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19563,12 +19647,96 @@ msgctxt "ST_AshUI,src:Only the host saves. The world keeps saving itself."
 msgid "Only the host saves. The world keeps saving itself."
 msgstr "Nur der Gastgeber speichert. Die Welt sichert sich laufend selbst."
 
+#. Key:	src:Open Campfire
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Campfire"
+msgid "Open Campfire"
+msgstr "Lagerfeuer öffnen"
+
+#. Key:	src:Open Container
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Container"
+msgid "Open Container"
+msgstr "Behälter öffnen"
+
+#. Key:	src:Open Door
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Door"
+msgid "Open Door"
+msgstr "Tür öffnen"
+
+#. Key:	src:Open Furnace
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Furnace"
+msgid "Open Furnace"
+msgstr "Ofen öffnen"
+
+#. Key:	src:Open Gate
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Gate"
+msgid "Open Gate"
+msgstr "Tor öffnen"
+
+#. Key:	src:Open Shop
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Shop"
+msgid "Open Shop"
+msgstr "Handeln"
+
+#. Key:	src:Open Stash
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Stash"
+msgid "Open Stash"
+msgstr "Versteck öffnen"
+
 #. Key:	src:Open Steam friends
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
+
+#. Key:	src:Open Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Storage"
+msgid "Open Storage"
+msgstr "Kiste öffnen"
+
+#. Key:	src:Open storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open storage"
+msgid "Open storage"
+msgstr "Lager öffnen"
+
+#. Key:	src:Open Stuck Hood
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Stuck Hood"
+msgid "Open Stuck Hood"
+msgstr "Klemmende Klappe öffnen"
+
+#. Key:	src:Open Trunk
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Trunk"
+msgid "Open Trunk"
+msgstr "Truhe öffnen"
+
+#. Key:	src:Open Turret Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Turret Storage"
+msgid "Open Turret Storage"
+msgstr "Geschützlager öffnen"
 
 #. Key:	src:Open windows
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19828,6 +19996,20 @@ msgstr "Zum Fleischbraten, Wärmen und als Licht."
 msgctxt "ST_AshUI,src:Pickaxe"
 msgid "Pickaxe"
 msgstr "Pickaxe"
+
+#. Key:	src:Pickup Arrow
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Pickup Arrow"
+msgid "Pickup Arrow"
+msgstr "Pfeil aufheben"
+
+#. Key:	src:Pickup Spear
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Pickup Spear"
+msgid "Pickup Spear"
+msgstr "Speer aufheben"
 
 #. Key:	src:Pig Feeder
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20430,6 +20612,13 @@ msgctxt "ST_AshUI,src:Resume"
 msgid "Resume"
 msgstr "Weiter"
 
+#. Key:	src:Revive
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Revive"
+msgid "Revive"
+msgstr "Aufhelfen"
+
 #. Key:	src:Ring
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20619,12 +20808,26 @@ msgctxt "ST_AshUI,src:Seal Chain"
 msgid "Seal Chain"
 msgstr "Seal Chain"
 
+#. Key:	src:Search Airdrop
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Search Airdrop"
+msgid "Search Airdrop"
+msgstr "Abwurf durchsuchen"
+
 #. Key:	src:Search recipe …
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Search recipe …"
 msgid "Search recipe …"
 msgstr "Rezept suchen …"
+
+#. Key:	src:Search trash bin
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Search trash bin"
+msgid "Search trash bin"
+msgstr "Mülltonne durchsuchen"
 
 #. Key:	src:Search unavailable (Steam not connected).
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
