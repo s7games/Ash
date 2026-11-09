@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 11:04\n"
-"PO-Revision-Date: 2026-11-09 11:04\n"
+"POT-Creation-Date: 2026-11-09 11:12\n"
+"PO-Revision-Date: 2026-11-09 11:12\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -368,7 +368,7 @@ msgstr "Frisches Obst, stillt ein wenig Hunger."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Arrow.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",C9F4B3C14402289C638B6FA96F3EAC1E"
 msgid "Ammunition used with bows."
-msgstr ""
+msgstr "Munition für Bögen."
 
 #. Key:	Ash_AncientKnowledge.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_AncientKnowledge.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -403,14 +403,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Arrow_Wood.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Arrow_Wood.Desc"
 msgid "A sharpened stick. Cheap and weak."
-msgstr ""
+msgstr "Ein angespitzter Stock. Billig und schwach."
 
 #. Key:	Ash_Axe_Metal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Axe_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Axe_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Axe_Metal.Desc"
 msgid "Reliable and very heavy metal boarding axe."
-msgstr ""
+msgstr "Verlässliche, sehr schwere Enteraxt aus Metall."
 
 #. Key:	Ash_Backpack.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Backpack.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -459,14 +459,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Beet.Desc"
 msgid "Juicy and tasty beets that can be eaten raw or cooked."
-msgstr ""
+msgstr "Saftige Rüben, roh oder gekocht essbar."
 
 #. Key:	Ash_Berries.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Berries.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Berries.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Berries.Desc"
 msgid "Sweet berries from the forest edge. Ease hunger a little and spoil quickly."
-msgstr ""
+msgstr "Süße Beeren vom Waldrand. Stillen etwas Hunger und verderben schnell."
 
 #. Key:	Ash_Berries_Blueberry.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Berries_Blueberry.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -487,14 +487,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bolt.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Bolt.Desc"
 msgid "A basic bolt with a metal arrowhead. If it doesn't break, you can recover your ammo."
-msgstr ""
+msgstr "Ein einfacher Bolzen mit Metallspitze. Bricht er nicht, kannst du ihn wieder aufsammeln."
 
 #. Key:	Ash_Bone.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bone.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bone.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Bone.Desc"
 msgid "Animal bone. Material for knives and tools."
-msgstr ""
+msgstr "Tierknochen. Stoff für Messer und Werkzeug."
 
 #. Key:	Ash_BookOfKnowledge.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_BookOfKnowledge.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -508,14 +508,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bow.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Bow.Desc"
 msgid "A master of the bow is often more dangerous than a man with a rifle."
-msgstr ""
+msgstr "Wer den Bogen beherrscht, ist oft gefährlicher als mancher Schütze."
 
 #. Key:	Ash_Bow_Hunter.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bow_Hunter.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bow_Hunter.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Bow_Hunter.Desc"
 msgid "A bow of tough hardwood with a sinew wrap. Draws stiffer and hits harder than the wooden bow."
-msgstr ""
+msgstr "Ein Bogen aus zähem Hartholz mit Sehnenwicklung. Zieht schwerer und trifft härter als der Holzbogen."
 
 #. Key:	Ash_Bow_Legend.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bow_Legend.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -557,7 +557,7 @@ msgstr "Strohkorb auf einem alten Baumstumpf. Gib den Bienen Schafgarbe, dann ma
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Bellows.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_Bellows.Desc"
 msgid "Fans the fire. Next to the anvil: steel tier."
-msgstr ""
+msgstr "Facht das Feuer an. Neben dem Amboss: Stufe Stahl."
 
 #. Key:	Ash_Build_Campfire.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Campfire.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -641,7 +641,7 @@ msgstr "Bauteil aus Balken und Brettern."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_DoorLock_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_DoorLock_Metal.Desc"
 msgid "Restricts the door to authorized players. Better than a simple lock."
-msgstr ""
+msgstr "Lässt nur Berechtigte durch die Tür. Besser als ein einfaches Schloss."
 
 #. Key:	Ash_Build_DoorLock_Simple.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_DoorLock_Simple.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -690,7 +690,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Grindstone.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_Grindstone.Desc"
 msgid "Sharpens blades: +10 % damage for the next 50 hits."
-msgstr ""
+msgstr "Schärft Klingen: +10 % Schaden für die nächsten 50 Treffer."
 
 #. Key:	Ash_Build_Larder.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Larder.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -704,7 +704,7 @@ msgstr "Regal mit Säcken, Tonkrügen und Zwiebelzöpfen. Essen verdirbt hier vi
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Mannequin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_Mannequin.Desc"
 msgid "A wooden mannequin for clothes. Are you not planning to open a store? Hm?"
-msgstr ""
+msgstr "Eine hölzerne Kleiderpuppe. Willst du etwa einen Laden aufmachen?"
 
 #. Key:	Ash_Build_MasonBench.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_MasonBench.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1068,7 +1068,7 @@ msgstr "Einfaches Bauteil aus Ästen, Seil und Stroh."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_QuenchTrough.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_QuenchTrough.Desc"
 msgid "A tub of water for quenching. Next to the anvil: iron tier."
-msgstr ""
+msgstr "Ein Wassertrog zum Abschrecken. Neben dem Amboss: Stufe Eisen."
 
 #. Key:	Ash_Build_Ramp.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Ramp.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1523,7 +1523,7 @@ msgstr "Bauteil aus Balken und Brettern."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_Trap.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_Trap.Desc"
 msgid "Metal trap. It's a great trap if you hide it in thick grass!"
-msgstr ""
+msgstr "Metallfalle. Im hohen Gras versteckt besonders tückisch."
 
 #. Key:	Ash_Build_TriangleCeiling.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_TriangleCeiling.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1663,7 +1663,7 @@ msgstr "Drei Meter breites Tor im Steinzaun. Steht es offen, gilt das Gehege als
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cabbage.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cabbage.Desc"
 msgid "A vitamin-rich vegetable. The least favourite treat of little pirates!"
-msgstr ""
+msgstr "Ein Gemüse voller Kraft. Kinder mögen es am wenigsten."
 
 #. Key:	Ash_Charcoal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Charcoal.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1677,21 +1677,21 @@ msgstr "Bleibt übrig, wenn Holz verbrennt."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Clay.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Clay.Desc"
 msgid "Fresh clay. Take a shovel and dig up grass to get clay."
-msgstr ""
+msgstr "Frischer Lehm. Mit der Schaufel Gras umgraben, dann findest du Lehm."
 
 #. Key:	Ash_ClayJug.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_ClayJug.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_ClayJug.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_ClayJug.Desc"
 msgid "A fired clay jug. Holds 5 sips."
-msgstr ""
+msgstr "Ein gebrannter Tonkrug. Fasst 5 Schlucke."
 
 #. Key:	Ash_ClayJug_Raw.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_ClayJug_Raw.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_ClayJug_Raw.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_ClayJug_Raw.Desc"
 msgid "Shaped from clay. Fire it at a campfire or in a kiln."
-msgstr ""
+msgstr "Aus Lehm geformt. Am Lagerfeuer oder im Ofen brennen."
 
 #. Key:	Ash_Cloth_Bandana_Red.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Bandana_Red.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1824,14 +1824,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Leather_Body.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Leather_Body.Desc"
 msgid "A doublet of tanned leather. Warms, protects and keeps out the rain."
-msgstr ""
+msgstr "Ein Wams aus gegerbtem Leder. Wärmt, schützt und hält den Regen ab."
 
 #. Key:	Ash_Cloth_Leather_Feet.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Leather_Feet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Leather_Feet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Leather_Feet.Desc"
 msgid "Sturdy boots of tanned leather. Dry and warm."
-msgstr ""
+msgstr "Feste Stiefel aus gegerbtem Leder. Trocken und warm."
 
 #. Key:	Ash_Cloth_Leather_Hands.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Leather_Hands.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1852,7 +1852,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Leather_Legs.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Leather_Legs.Desc"
 msgid "Trousers of tanned leather. Tough and weatherproof."
-msgstr ""
+msgstr "Eine Hose aus gegerbtem Leder. Zäh und wetterfest."
 
 #. Key:	Ash_Cloth_Leather_Shoes.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Leather_Shoes.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1894,7 +1894,7 @@ msgstr "Ein schlichtes Leinenhemd. Luftig, wärmt kaum."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Linen_Feet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Linen_Feet.Desc"
 msgid "Simple shoes of linen and leather."
-msgstr ""
+msgstr "Einfache Schuhe aus Leinen und Leder."
 
 #. Key:	Ash_Cloth_Linen_Head.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Linen_Head.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -1915,14 +1915,14 @@ msgstr "Eine schlichte Leinenhose. Luftig, wärmt kaum."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Metal_Body.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Metal_Body.Desc"
 msgid "Fastened tight against the cold sea air, this armor is practical and reliable."
-msgstr ""
+msgstr "Fest verschnürt gegen die kalte Luft. Praktisch und verlässlich."
 
 #. Key:	Ash_Cloth_Metal_Head.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Metal_Head.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Metal_Head.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Metal_Head.Desc"
 msgid "This one is as stylish as your effortless kills. Plus, it keeps blood off your hair."
-msgstr ""
+msgstr "So schneidig wie deine Hiebe. Und es hält das Blut aus den Haaren."
 
 #. Key:	Ash_Cloth_Paladin_Body.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Paladin_Body.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2062,7 +2062,7 @@ msgstr "Kein schöner Hut. Aber der Kopf ist wichtiger, nicht wahr?"
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Wool_Body.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Wool_Body.Desc"
 msgid "A thick wool doublet. Keeps you warm even on cold nights."
-msgstr ""
+msgstr "Ein dickes Wollwams. Hält auch in kalten Nächten warm."
 
 #. Key:	Ash_Cloth_Wool_Feet.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Wool_Feet.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2083,7 +2083,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Cloth_Wool_Legs.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Cloth_Wool_Legs.Desc"
 msgid "Wool trousers. Keep you warm."
-msgstr ""
+msgstr "Eine Wollhose. Hält warm."
 
 #. Key:	Ash_Club_BoneArm.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Club_BoneArm.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2118,28 +2118,28 @@ msgstr "Einfache Holzkeule."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Copper_Ingot.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Copper_Ingot.Desc"
 msgid "Forged copper for copper-tier tools."
-msgstr ""
+msgstr "Geschmiedetes Kupfer für Werkzeuge der Kupferstufe."
 
 #. Key:	Ash_Copper_Lump.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Copper_Lump.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Copper_Lump.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Copper_Lump.Desc"
 msgid "Smelted from copper ore in the furnace. Forge it into an ingot at the anvil."
-msgstr ""
+msgstr "Im Ofen aus Kupfererz geschmolzen. Am Amboss zu einem Barren schmieden."
 
 #. Key:	Ash_Corn.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Corn.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Corn.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Corn.Desc"
 msgid "This grain plant grows best in open, fertile areas. It can be eaten by the cob but more clever chefs will think of other options."
-msgstr ""
+msgstr "Dieses Getreide wächst am besten auf offenem, fruchtbarem Boden. Man kann den Kolben essen, kluge Köche machen mehr daraus."
 
 #. Key:	Ash_Corn_Shredded.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Corn_Shredded.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Corn_Shredded.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Corn_Shredded.Desc"
 msgid "Shredded corn. Perfect food for chickens."
-msgstr ""
+msgstr "Geschroteter Mais. Bestes Futter für Hühner."
 
 #. Key:	Ash_Crossbow_Bone.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Crossbow_Bone.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2153,7 +2153,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Crossbow_Heavy.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Crossbow_Heavy.Desc"
 msgid "Heavy metal crossbow. Cannot be reloaded while moving. Much stronger than a bow, but slow to fire."
-msgstr ""
+msgstr "Schwere Metallarmbrust. Lässt sich nicht im Laufen nachladen. Viel stärker als ein Bogen, aber langsam."
 
 #. Key:	Ash_Deco_Carpet_001.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Carpet_001.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2293,21 +2293,21 @@ msgstr "Schmückt dein Haus."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Pot_001.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Deco_Pot_001.Desc"
 msgid "A pot of flowers. The best way to decorate your house!"
-msgstr ""
+msgstr "Ein Topf mit Blumen. Schmückt jedes Haus."
 
 #. Key:	Ash_Deco_Pot_002.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Pot_002.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Pot_002.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Deco_Pot_002.Desc"
 msgid "A pot of flowers. The best way to decorate your house!"
-msgstr ""
+msgstr "Ein Topf mit Blumen. Schmückt jedes Haus."
 
 #. Key:	Ash_Deco_Pot_003.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Pot_003.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Pot_003.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Deco_Pot_003.Desc"
 msgid "A pot of flowers. The best way to decorate your house!"
-msgstr ""
+msgstr "Ein Topf mit Blumen. Schmückt jedes Haus."
 
 #. Key:	Ash_Deco_Shelf_001.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Deco_Shelf_001.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2391,35 +2391,35 @@ msgstr "Eine Fackel an einem Holzhalter, erhellt die nahe Umgebung. Gehört an e
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Drink_Blue.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Drink_Blue.Desc"
 msgid "A drink made from blue flowers. Restores stamina."
-msgstr ""
+msgstr "Ein Trank aus blauen Blumen. Gibt Ausdauer zurück."
 
 #. Key:	Ash_Drink_Red.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Drink_Red.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Drink_Red.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Drink_Red.Desc"
 msgid "A drink made from red flowers. Restores health."
-msgstr ""
+msgstr "Ein Trank aus roten Blumen. Gibt Leben zurück."
 
 #. Key:	Ash_Egg.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Egg.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Egg.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Egg.Desc"
 msgid "Chicken egg. A chicken can grow out of it under certain conditions."
-msgstr ""
+msgstr "Hühnerei. Unter den richtigen Umständen schlüpft ein Küken."
 
 #. Key:	Ash_Egg_Cooked.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Egg_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Egg_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Egg_Cooked.Desc"
 msgid "Egg cooked over the fire. Eases hunger and restores some health while digesting."
-msgstr ""
+msgstr "Über dem Feuer gekocht. Stillt Hunger und gibt beim Verdauen etwas Leben zurück."
 
 #. Key:	Ash_Essence_Distilled.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Essence_Distilled.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Essence_Distilled.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Essence_Distilled.Desc"
 msgid "A purified herbal concentrate. Highly reactive - used with caution in alchemy."
-msgstr ""
+msgstr "Ein gereinigter Kräuterauszug. Sehr reaktiv, in der Alchemie mit Vorsicht verwenden."
 
 #. Key:	Ash_Farm_ChickenCoop.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_ChickenCoop.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2433,35 +2433,35 @@ msgstr "Hühnerstall aus Holz. Hier werden aus Eiern Hühner."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_ChickenFeeder.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_ChickenFeeder.Desc"
 msgid "A feeder that is used to feed the chickens. For feed, it is best to use shredded corn, which is made in a mortar and pestle."
-msgstr ""
+msgstr "Ein Futterkasten für Hühner. Am besten mit Maisschrot füllen, den du im Mörser machst."
 
 #. Key:	Ash_Farm_CropPlot_Large.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_CropPlot_Large.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_CropPlot_Large.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_CropPlot_Large.Desc"
 msgid "A large garden plot, with a fence to keep out vermin."
-msgstr ""
+msgstr "Ein großes Beet mit Zaun gegen Ungeziefer."
 
 #. Key:	Ash_Farm_CropPlot_Medium.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_CropPlot_Medium.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_CropPlot_Medium.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_CropPlot_Medium.Desc"
 msgid "A medium garden plot, with a fence to keep out vermin."
-msgstr ""
+msgstr "Ein mittleres Beet mit Zaun gegen Ungeziefer."
 
 #. Key:	Ash_Farm_CropPlot_Small.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_CropPlot_Small.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_CropPlot_Small.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_CropPlot_Small.Desc"
 msgid "A small garden plot, with a fence to keep out vermin."
-msgstr ""
+msgstr "Ein kleines Beet mit Zaun gegen Ungeziefer."
 
 #. Key:	Ash_Farm_Fence_Gate_001.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_Fence_Gate_001.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_Fence_Gate_001.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_Fence_Gate_001.Desc"
 msgid "A regular low wooden gate."
-msgstr ""
+msgstr "Ein gewöhnliches niedriges Holztor."
 
 #. Key:	Ash_Farm_Fence_Large_001.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_Fence_Large_001.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2503,7 +2503,7 @@ msgstr "Ein gewöhnlicher Holzzaun."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_MudPile.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_MudPile.Desc"
 msgid "Pigs' favorite place to be. Make your pigs happy!"
-msgstr ""
+msgstr "Der Lieblingsplatz der Schweine. Mach deine Schweine glücklich."
 
 #. Key:	Ash_Farm_PigCoop.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_PigCoop.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2517,7 +2517,7 @@ msgstr "Hier werden aus zwei Schweinen drei."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Farm_PigFeeder.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Farm_PigFeeder.Desc"
 msgid "Put food in here to feed the pigs. Pigs eat beets."
-msgstr ""
+msgstr "Hier kommt Futter für die Schweine hinein. Schweine fressen Rüben."
 
 #. Key:	Ash_Feather.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Feather.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2545,63 +2545,63 @@ msgstr "Sorgsam gesammelte Pflanzenfasern. Gut für Garn, Stoff oder Seil."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Blue.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Fish_Blue.Desc"
 msgid "Eating raw fish will sate hunger, but is unhealthy for humans."
-msgstr ""
+msgstr "Roher Fisch stillt Hunger, ist aber ungesund."
 
 #. Key:	Ash_Fish_Blue_Cooked.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Blue_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Blue_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Fish_Blue_Cooked.Desc"
 msgid "Sates your hunger and provides health while being digested."
-msgstr ""
+msgstr "Stillt Hunger und gibt beim Verdauen Leben zurück."
 
 #. Key:	Ash_Fish_Orange.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Orange.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Orange.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Fish_Orange.Desc"
 msgid "Eating raw fish will sate hunger, but is unhealthy for humans."
-msgstr ""
+msgstr "Roher Fisch stillt Hunger, ist aber ungesund."
 
 #. Key:	Ash_Fish_Orange_Cooked.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Orange_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Orange_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Fish_Orange_Cooked.Desc"
 msgid "Sates your hunger and provides health while being digested."
-msgstr ""
+msgstr "Stillt Hunger und gibt beim Verdauen Leben zurück."
 
 #. Key:	Ash_FishingRod.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_FishingRod.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_FishingRod.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_FishingRod.Desc"
 msgid "Wooden rod. Use to catch fish. Don't forget to dig up worms!"
-msgstr ""
+msgstr "Eine Holzangel zum Fischen. Vergiss nicht, Würmer auszugraben."
 
 #. Key:	Ash_Flax.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flax.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flax.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Flax.Desc"
 msgid "Long, tough stalks. Made into linen and cord."
-msgstr ""
+msgstr "Lange, zähe Halme. Daraus werden Leinen und Schnur."
 
 #. Key:	Ash_Flint.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flint.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flint.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Flint.Desc"
 msgid "Very sharp stone."
-msgstr ""
+msgstr "Sehr scharfer Stein."
 
 #. Key:	Ash_Flower_Blue.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flower_Blue.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flower_Blue.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Flower_Blue.Desc"
 msgid "Used in alchemy."
-msgstr ""
+msgstr "Für die Alchemie."
 
 #. Key:	Ash_Flower_Red.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flower_Red.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flower_Red.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Flower_Red.Desc"
 msgid "Used in alchemy."
-msgstr ""
+msgstr "Für die Alchemie."
 
 #. Key:	Ash_Food_FishSoup.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Food_FishSoup.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2615,14 +2615,14 @@ msgstr "Im Topf gekochter Fisch. Lindert den Hunger und heilt, solange er verdau
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Food_Stew.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Food_Stew.Desc"
 msgid "Hearty stew of meat and cabbage, cooked in a pot over the fire. Filling, and restores health while digesting."
-msgstr ""
+msgstr "Kräftiger Eintopf aus Fleisch und Kohl, im Topf über dem Feuer gekocht. Macht satt und gibt beim Verdauen Leben zurück."
 
 #. Key:	Ash_Food_VegSoup.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Food_VegSoup.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Food_VegSoup.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Food_VegSoup.Desc"
 msgid "Thin soup of cabbage and beets. Eases hunger and warms."
-msgstr ""
+msgstr "Dünne Suppe aus Kohl und Rüben. Stillt Hunger und wärmt."
 
 #. Key:	Ash_Fuel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fuel.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2636,14 +2636,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fur.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Fur.Desc"
 msgid "A thick animal hide. Warm, but must be tanned for leather."
-msgstr ""
+msgstr "Ein dickes Tierfell. Warm, für Leder muss es gegerbt werden."
 
 #. Key:	Ash_Glass.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Glass.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Glass.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Glass.Desc"
 msgid "Transparent. A product of sand melting in a furnace. Used in crafting."
-msgstr ""
+msgstr "Durchsichtig. Entsteht, wenn Sand im Ofen schmilzt. Zum Herstellen."
 
 #. Key:	Ash_GlassBottle.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_GlassBottle.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2671,42 +2671,42 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Bone.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hammer_Bone.Desc"
 msgid "Sometimes you can use someone's skull and a rotten stick to defend against enemies."
-msgstr ""
+msgstr "Manchmal reichen ein Schädel und ein morscher Stock, um sich zu wehren."
 
 #. Key:	Ash_Hammer_Copper.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hammer_Copper.Desc"
 msgid "A hammer with a copper head for building and repairing."
-msgstr ""
+msgstr "Ein Hammer mit Kupferkopf zum Bauen und Reparieren."
 
 #. Key:	Ash_Hammer_Iron.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hammer_Iron.Desc"
 msgid "A heavy hammer with an iron head for building and repairing."
-msgstr ""
+msgstr "Ein schwerer Hammer mit Eisenkopf zum Bauen und Reparieren."
 
 #. Key:	Ash_Hammer_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hammer_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hammer_Steel.Desc"
 msgid "A hammer with a steel head for building and repairing."
-msgstr ""
+msgstr "Ein Hammer mit Stahlkopf zum Bauen und Reparieren."
 
 #. Key:	Ash_Handle_Ash.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Handle_Ash.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Handle_Ash.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Handle_Ash.Desc"
 msgid "A tough ash-wood handle for steel-tier tools."
-msgstr ""
+msgstr "Ein zäher Griff aus Eschenholz für Werkzeuge der Stahlstufe."
 
 #. Key:	Ash_Handle_Oak.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Handle_Oak.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Handle_Oak.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Handle_Oak.Desc"
 msgid "A hard oak handle for iron-tier tools."
-msgstr ""
+msgstr "Ein harter Eichengriff für Werkzeuge der Eisenstufe."
 
 #. Key:	Ash_Handle_Wood.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Handle_Wood.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2720,21 +2720,21 @@ msgstr "Ein geschnitzter Griff für Kupferwerkzeuge."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hatchet_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hatchet_Copper.Desc"
 msgid "A hatchet with a copper blade. Fells trees faster than stone."
-msgstr ""
+msgstr "Ein Beil mit Kupferklinge. Fällt Bäume schneller als Stein."
 
 #. Key:	Ash_Hatchet_Metal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hatchet_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hatchet_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hatchet_Metal.Desc"
 msgid "A sharp metal hatchet for harvesting wood from trees."
-msgstr ""
+msgstr "Ein scharfes Metallbeil zum Holzschlagen."
 
 #. Key:	Ash_Hatchet_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hatchet_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hatchet_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hatchet_Steel.Desc"
 msgid "A hatchet with a steel blade. Fells trees fastest."
-msgstr ""
+msgstr "Ein Beil mit Stahlklinge. Fällt Bäume am schnellsten."
 
 #. Key:	Ash_Hatchet_Stone.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hatchet_Stone.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2748,21 +2748,21 @@ msgstr "Ein scharfes Steinbeil zum Holzschlagen."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HealthPotion_2.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_HealthPotion_2.Desc"
 msgid "Strong extract of yarrow. Heals a lot of health at once."
-msgstr ""
+msgstr "Starker Auszug aus Schafgarbe. Heilt viel Leben auf einmal."
 
 #. Key:	Ash_HealthPotion_3.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HealthPotion_3.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HealthPotion_3.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_HealthPotion_3.Desc"
 msgid "The strongest healing potion. Closes almost any wound at once."
-msgstr ""
+msgstr "Der stärkste Heiltrank. Schließt fast jede Wunde auf einmal."
 
 #. Key:	Ash_Hemp.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hemp.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hemp.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hemp.Desc"
 msgid "Tough hemp stalks. Their fibres make strong cords and ropes."
-msgstr ""
+msgstr "Zähe Hanfhalme. Ihre Fasern geben feste Schnüre und Seile."
 
 #. Key:	Ash_Herb_Aconite.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Herb_Aconite.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2776,98 +2776,98 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Herb_Moss.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Herb_Moss.Desc"
 msgid "Soft forest moss. Soaks up blood and water."
-msgstr ""
+msgstr "Weiches Waldmoos. Saugt Blut und Wasser auf."
 
 #. Key:	Ash_Herb_Nettle.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Herb_Nettle.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Herb_Nettle.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Herb_Nettle.Desc"
 msgid "Stings the skin but strengthens the body. Its fibres can be spun."
-msgstr ""
+msgstr "Brennt auf der Haut, stärkt aber den Körper. Ihre Fasern lassen sich spinnen."
 
 #. Key:	Ash_Herb_Yarrow.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Herb_Yarrow.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Herb_Yarrow.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Herb_Yarrow.Desc"
 msgid "A healing herb with white umbels. Stops bleeding."
-msgstr ""
+msgstr "Ein Heilkraut mit weißen Dolden. Stillt Blutungen."
 
 #. Key:	Ash_HerbalBase.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalBase.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalBase.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_HerbalBase.Desc"
 msgid "A fermented mix of palm leaves and plant fiber. Used as a base in alchemy."
-msgstr ""
+msgstr "Eine vergorene Mischung aus Palmblättern und Pflanzenfasern. Grundlage in der Alchemie."
 
 #. Key:	Ash_HerbalPotion_1.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalPotion_1.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalPotion_1.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_HerbalPotion_1.Desc"
 msgid "A warming drink made from forest herbs. Restores health and quenches thirst."
-msgstr ""
+msgstr "Ein wärmender Trank aus Waldkräutern. Gibt Leben zurück und löscht Durst."
 
 #. Key:	Ash_HerbalPotion_2.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalPotion_2.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalPotion_2.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_HerbalPotion_2.Desc"
 msgid "A richer blend of herbs. Restores even more health and thirst."
-msgstr ""
+msgstr "Eine stärkere Kräutermischung. Gibt noch mehr Leben zurück und löscht Durst."
 
 #. Key:	Ash_HerbalPotion_3.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalPotion_3.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_HerbalPotion_3.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_HerbalPotion_3.Desc"
 msgid "The strongest herbal mixture. Heals, strengthens and quenches thirst for a while."
-msgstr ""
+msgstr "Die stärkste Kräutermischung. Heilt, stärkt und löscht eine Weile den Durst."
 
 #. Key:	Ash_Hoe_Copper.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hoe_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hoe_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hoe_Copper.Desc"
 msgid "A hoe with a copper blade. Loosens the soil."
-msgstr ""
+msgstr "Eine Hacke mit Kupferblatt. Lockert den Boden."
 
 #. Key:	Ash_Hoe_Iron.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hoe_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hoe_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hoe_Iron.Desc"
 msgid "A hoe with an iron blade. Loosens the soil."
-msgstr ""
+msgstr "Eine Hacke mit Eisenblatt. Lockert den Boden."
 
 #. Key:	Ash_Hoe_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hoe_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Hoe_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Hoe_Steel.Desc"
 msgid "A hoe with a steel blade. Loosens the soil."
-msgstr ""
+msgstr "Eine Hacke mit Stahlblatt. Lockert den Boden."
 
 #. Key:	Ash_Honey.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Honey.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Honey.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Honey.Desc"
 msgid "Golden honey from the bee skep. Filling, restores some health while digesting and never spoils."
-msgstr ""
+msgstr "Goldener Honig aus dem Bienenkorb. Macht satt, gibt beim Verdauen etwas Leben zurück und verdirbt nie."
 
 #. Key:	Ash_Iron_Ingot.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Iron_Ingot.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Iron_Ingot.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Iron_Ingot.Desc"
 msgid "Created by refining metal ore in a furnace."
-msgstr ""
+msgstr "Entsteht, wenn Erz im Ofen veredelt wird."
 
 #. Key:	Ash_Iron_Lump.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Iron_Lump.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Iron_Lump.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Iron_Lump.Desc"
 msgid "Smelted from iron ore in the furnace. Forge it into an ingot at the anvil."
-msgstr ""
+msgstr "Im Ofen aus Eisenerz geschmolzen. Am Amboss zu einem Barren schmieden."
 
 #. Key:	Ash_Jar.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Jar.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Jar.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Jar.Desc"
 msgid "Simple jar."
-msgstr ""
+msgstr "Ein einfaches Glas."
 
 #. Key:	Ash_Key.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Key.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2888,28 +2888,28 @@ msgstr "Ein geschärfter Stein an einem Holzgriff. Zum Zerlegen erlegter Tiere."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Knife_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Knife_Copper.Desc"
 msgid "A knife with a copper blade. Sharper and more durable than the stone knife."
-msgstr ""
+msgstr "Ein Messer mit Kupferklinge. Schärfer und haltbarer als das Steinmesser."
 
 #. Key:	Ash_Knife_Iron.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Knife_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Knife_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Knife_Iron.Desc"
 msgid "A knife with an iron blade."
-msgstr ""
+msgstr "Ein Messer mit Eisenklinge."
 
 #. Key:	Ash_Knife_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Knife_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Knife_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Knife_Steel.Desc"
 msgid "A knife with a steel blade. Sharp and hard to dull."
-msgstr ""
+msgstr "Ein Messer mit Stahlklinge. Scharf und wird kaum stumpf."
 
 #. Key:	Ash_Leather.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Leather.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Leather.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Leather.Desc"
 msgid "Tanned hide. Tough and weatherproof."
-msgstr ""
+msgstr "Gegerbtes Fell. Zäh und wetterfest."
 
 #. Key:	Ash_Linen.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Linen.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2937,21 +2937,21 @@ msgstr "Stabiler Holzhammer. Repariert und verbessert Bauten."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Burned.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Meat_Burned.Desc"
 msgid "Crispy crust. Inedible."
-msgstr ""
+msgstr "Knusprige Kruste. Ungenießbar."
 
 #. Key:	Ash_Meat_Cooked.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Meat_Cooked.Desc"
 msgid "Sates your hunger and provides health while being digested."
-msgstr ""
+msgstr "Stillt Hunger und gibt beim Verdauen Leben zurück."
 
 #. Key:	Ash_Meat_Raw.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Raw.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Raw.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Meat_Raw.Desc"
 msgid "Eating raw food will sate hunger, but is unhealthy for humans."
-msgstr ""
+msgstr "Rohes Essen stillt Hunger, ist aber ungesund."
 
 #. Key:	Ash_MetalLock.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_MetalLock.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2986,14 +2986,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Ore_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Ore_Copper.Desc"
 msgid "Greenish tarnished ore. Smelted in the furnace."
-msgstr ""
+msgstr "Grünlich angelaufenes Erz. Wird im Ofen geschmolzen."
 
 #. Key:	Ash_Ore_Iron.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Ore_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Ore_Iron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Ore_Iron.Desc"
 msgid "A piece of ore extracted from a vein. It can be melted in a furnace."
-msgstr ""
+msgstr "Ein Stück Erz aus einer Ader. Lässt sich im Ofen schmelzen."
 
 #. Key:	Ash_PalmLeaf.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_PalmLeaf.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3014,21 +3014,21 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pickaxe_Copper.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Pickaxe_Copper.Desc"
 msgid "A pickaxe with a copper head. Breaks stone and ore faster than stone."
-msgstr ""
+msgstr "Eine Spitzhacke mit Kupferkopf. Bricht Stein und Erz schneller als Stein."
 
 #. Key:	Ash_Pickaxe_Metal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pickaxe_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pickaxe_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Pickaxe_Metal.Desc"
 msgid "A large metal pickaxe for mining stone, flint, ore and more."
-msgstr ""
+msgstr "Eine große Metallspitzhacke für Stein, Feuerstein, Erz und mehr."
 
 #. Key:	Ash_Pickaxe_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pickaxe_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pickaxe_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Pickaxe_Steel.Desc"
 msgid "A pickaxe with a steel head. Breaks stone and ore fastest."
-msgstr ""
+msgstr "Eine Spitzhacke mit Stahlkopf. Bricht Stein und Erz am schnellsten."
 
 #. Key:	Ash_Pickaxe_Stone.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pickaxe_Stone.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3049,21 +3049,21 @@ msgstr "Wertvolles Baumaterial aus Holz."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_PlantString.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_PlantString.Desc"
 msgid "Twisted cord of hemp or flax. Replaces sinew for bows and bindings."
-msgstr ""
+msgstr "Gedrehte Schnur aus Hanf oder Flachs. Ersetzt Sehne für Bögen und Bindungen."
 
 #. Key:	Ash_Polearm_Bone.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Polearm_Bone.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Polearm_Bone.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Polearm_Bone.Desc"
 msgid "It looks unreliable, but some kind of sinister magic gives this weapon unprecedented power."
-msgstr ""
+msgstr "Sieht unzuverlässig aus, doch eine düstere Kraft macht diese Waffe ungewöhnlich stark."
 
 #. Key:	Ash_Polearm_Metal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Polearm_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Polearm_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Polearm_Metal.Desc"
 msgid "A dangerous and sharp weapon. A rarity in the hands of a pirate."
-msgstr ""
+msgstr "Eine gefährliche, scharfe Waffe. Selten zu sehen."
 
 #. Key:	Ash_Pumpkin.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pumpkin.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3091,7 +3091,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sand.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sand.Desc"
 msgid "Ordinary sand. Use it to make glass: put sand in the furnace and wait."
-msgstr ""
+msgstr "Gewöhnlicher Sand. Daraus wird Glas: Sand in den Ofen legen und warten."
 
 #. Key:	Ash_Seeds_Beet.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Seeds_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3140,14 +3140,14 @@ msgstr "Ein scharfer Stein zum Sammeln von Rohstoffen."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Shovel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Shovel.Desc"
 msgid "Handy old shovel. To get clay and worms for fishing, dig grass. To get sand, dig sand."
-msgstr ""
+msgstr "Handliche alte Schaufel. Gras umgraben gibt Lehm und Würmer zum Angeln, Sand umgraben gibt Sand."
 
 #. Key:	Ash_Shovel_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Shovel_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Shovel_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Shovel_Steel.Desc"
 msgid "A shovel with a steel blade."
-msgstr ""
+msgstr "Eine Schaufel mit Stahlblatt."
 
 #. Key:	Ash_Shovel_Stone.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Shovel_Stone.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3168,14 +3168,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sinew.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sinew.Desc"
 msgid "Tough animal sinew. For bowstrings and bindings."
-msgstr ""
+msgstr "Zähe Tiersehne. Für Bogensehnen und Bindungen."
 
 #. Key:	Ash_Spear_Metal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Spear_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Spear_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Spear_Metal.Desc"
 msgid "A powerful spear tipped with metal."
-msgstr ""
+msgstr "Ein kräftiger Speer mit Metallspitze."
 
 #. Key:	Ash_Spear_Wood.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Spear_Wood.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3189,28 +3189,28 @@ msgstr "Einfacher Holzspeer. Eine leicht gemachte Nahkampfwaffe."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_StaminaPotion_2.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_StaminaPotion_2.Desc"
 msgid "Strong extract of nettle. Restores a lot of stamina at once."
-msgstr ""
+msgstr "Starker Auszug aus Brennnessel. Gibt viel Ausdauer auf einmal zurück."
 
 #. Key:	Ash_StaminaPotion_3.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_StaminaPotion_3.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_StaminaPotion_3.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_StaminaPotion_3.Desc"
 msgid "The strongest stamina potion. Refills your strength almost completely."
-msgstr ""
+msgstr "Der stärkste Ausdauertrank. Füllt deine Kraft fast ganz auf."
 
 #. Key:	Ash_Steel_Ingot.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Steel_Ingot.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Steel_Ingot.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Steel_Ingot.Desc"
 msgid "Hard steel for the best tools."
-msgstr ""
+msgstr "Harter Stahl für die besten Werkzeuge."
 
 #. Key:	Ash_Steel_Lump.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Steel_Lump.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Steel_Lump.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Steel_Lump.Desc"
 msgid "Iron smelted with charcoal. Forge it into an ingot at the anvil."
-msgstr ""
+msgstr "Eisen, mit Holzkohle geschmolzen. Am Amboss zu einem Barren schmieden."
 
 #. Key:	Ash_Stick.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Stick.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3252,14 +3252,14 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Curved.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sword_Curved.Desc"
 msgid "Metal curved sword. The undisputed ruler of short-range combat."
-msgstr ""
+msgstr "Krummschwert aus Metall. Unangefochten im Nahkampf."
 
 #. Key:	Ash_Sword_Cutlass.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Cutlass.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Cutlass.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sword_Cutlass.Desc"
 msgid "An elegant two-handed cutlass. This one will cut through pirates like a knife through butter (or banana)."
-msgstr ""
+msgstr "Ein edler Zweihandsäbel. Schneidet durch Gegner wie ein Messer durch Butter."
 
 #. Key:	Ash_Sword_Legend.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Legend.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3280,35 +3280,35 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_RoughIron.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sword_RoughIron.Desc"
 msgid "A massive two-handed sword. Peel back for a mighty swing and take a bite out of your enemies."
-msgstr ""
+msgstr "Ein wuchtiges Zweihandschwert. Weit ausholen und kräftig zuschlagen."
 
 #. Key:	Ash_Sword_Steel.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Steel.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sword_Steel.Desc"
 msgid "Forged steel blade with a leather wrap. Sharp, balanced and tough."
-msgstr ""
+msgstr "Geschmiedete Stahlklinge mit Lederwicklung. Scharf, ausgewogen und zäh."
 
 #. Key:	Ash_Sword_Wood.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Wood.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Sword_Wood.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Sword_Wood.Desc"
 msgid "Training sword of hardwood. Strikes blunt, but better than a bare fist."
-msgstr ""
+msgstr "Übungsschwert aus Hartholz. Schlägt stumpf, aber besser als die bloße Faust."
 
 #. Key:	Ash_Tea_Herbal.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Tea_Herbal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Tea_Herbal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Tea_Herbal.Desc"
 msgid "Infusion of yarrow. Quenches thirst and heals a little."
-msgstr ""
+msgstr "Aufguss aus Schafgarbe. Löscht Durst und heilt ein wenig."
 
 #. Key:	Ash_ThrowingBlade.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_ThrowingBlade.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_ThrowingBlade.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_ThrowingBlade.Desc"
 msgid "The taverns tell that the first such blade was brought from somewhere far away, from a land of high green mountains."
-msgstr ""
+msgstr "In den Schenken erzählt man, die erste solche Klinge kam von weit her, aus einem Land hoher grüner Berge."
 
 #. Key:	Ash_Torch.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Torch.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3322,7 +3322,7 @@ msgstr "Dein bester Freund im Dunkeln. Von Hand gemacht, spendet Licht."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Warhammer_Metal.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Warhammer_Metal.Desc"
 msgid "Heavy metal hammer. Can drive large nails. Or smash skeletal skulls."
-msgstr ""
+msgstr "Schwerer Metallhammer. Treibt große Nägel ein. Oder zertrümmert Schädel."
 
 #. Key:	Ash_Water_Boiled.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Water_Boiled.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3357,28 +3357,28 @@ msgstr "Festes Holz vom Baum. Zum Herstellen und ein guter Brennstoff."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Wood_Ash.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Wood_Ash.Desc"
 msgid "The tough, pale wood of the ash tree. Does not splinter and makes good tool handles."
-msgstr ""
+msgstr "Das zähe, helle Holz der Esche. Splittert nicht und gibt gute Werkzeuggriffe."
 
 #. Key:	Ash_Wood_Oak.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Wood_Oak.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Wood_Oak.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Wood_Oak.Desc"
 msgid "The hard wood of the oak. Its tannins turn hide into leather."
-msgstr ""
+msgstr "Das harte Holz der Eiche. Seine Gerbstoffe machen aus Fell Leder."
 
 #. Key:	Ash_Wool.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Wool.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Wool.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Wool.Desc"
 msgid "Spun wool. Keeps you warm even when damp."
-msgstr ""
+msgstr "Gesponnene Wolle. Hält auch feucht noch warm."
 
 #. Key:	211392E149B6812CB62AE7B4E7CF3A63
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Axe.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Axe.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",211392E149B6812CB62AE7B4E7CF3A63"
 msgid "A tool used to chop trees and gather wood."
-msgstr ""
+msgstr "Ein Werkzeug zum Bäumefällen und Holzsammeln."
 
 #. Key:	E0DD64C546A17C9CD85A6E8AC47B8B2B
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Backpack.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3630,7 +3630,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Cupboard.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",092DBE684D3018778C57BE8D73FE3F37"
 msgid "A storage unit for organizing supplies."
-msgstr ""
+msgstr "Ein Schrank für Vorräte."
 
 #. Key:	39A8B002488072927673799889678A2A
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryHelmet.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3665,7 +3665,7 @@ msgstr "Holz-Türrahmen."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Doors.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",660141FC4FF9E60151864F9B4DC72016"
 msgid "Modular wooden doors."
-msgstr ""
+msgstr "Holztüren zum Zusammensetzen."
 
 #. Key:	E0B176F0417138E2DC3898BB94CDCBA9
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Dummy.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3721,14 +3721,14 @@ msgstr "Holz-Schrägfundament."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.GarageDoors.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",D057D8D54EA5FC41E5FB1C9438E9C9D0"
 msgid "Modular wooden garage doors."
-msgstr ""
+msgstr "Ein Holztor zum Zusammensetzen."
 
 #. Key:	4E0C62A44D67728762C5C3BE2C891388
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.GarageFrame.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.GarageFrame.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",4E0C62A44D67728762C5C3BE2C891388"
 msgid "Modular wooden garage frame."
-msgstr ""
+msgstr "Ein hölzerner Torrahmen zum Zusammensetzen."
 
 #. Key:	92C89B904D0FD8A37FD666B057A9369D
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.GasMask.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4148,7 +4148,7 @@ msgstr "Stein-Schrägfundament."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.StoneGarageFrame.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",0A89D19640F0F30057DE7A8C61AC404E"
 msgid "Modular stone garage frame."
-msgstr ""
+msgstr "Ein steinerner Torrahmen zum Zusammensetzen."
 
 #. Key:	3DF9A2604E90010233C285B50F89D47E
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.StoneHalfWall.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4239,7 +4239,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Turret.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",0AB853114AC12EC5ED9AED9542BC786F"
 msgid "An automated defense system that targets enemies."
-msgstr ""
+msgstr "Eine selbsttätige Abwehr, die auf Gegner zielt."
 
 #. Key:	667377B34760E61FC73E628E22DA904D
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WallEdge.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4337,14 +4337,14 @@ msgstr "Steinwand."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WoodenPlank.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",55E77CEC403F635C856C40B3020ADDD0"
 msgid "Processed wood used in advanced crafting recipes."
-msgstr ""
+msgstr "Bearbeitetes Holz für bessere Rezepte."
 
 #. Key:	8C83BB9D41ED3732AC7FE1B9BCCF311F
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WoodenStick.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WoodenStick.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",8C83BB9D41ED3732AC7FE1B9BCCF311F"
 msgid "A simple crafting component used in basic recipes."
-msgstr ""
+msgstr "Ein einfaches Bauteil für Grundrezepte."
 
 #. Key:	847EE1FA4A7D4D9F79878A9A5C1F4201
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WoodenTable.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -5961,14 +5961,14 @@ msgstr ""
 #: /Game/Ash/Core/Enums/E_HoldableType.E_HoldableType.DisplayNameMap(4 - Value).DisplayNameMap
 msgctxt ",F6200B564FFA0D45429AFF8919B5F56E"
 msgid "Bow"
-msgstr ""
+msgstr "Bogen"
 
 #. Key:	F27BF5AC4E925BF749DB3C81E46F4BE3
 #. SourceLocation:	/Game/Ash/Core/Enums/E_HoldableType.E_HoldableType.DisplayNameMap(5 - Value).DisplayNameMap
 #: /Game/Ash/Core/Enums/E_HoldableType.E_HoldableType.DisplayNameMap(5 - Value).DisplayNameMap
 msgctxt ",F27BF5AC4E925BF749DB3C81E46F4BE3"
 msgid "Fishing Rod"
-msgstr ""
+msgstr "Angel"
 
 #. Key:	0EC855784954532D5A8B5EA9F6D825BD
 #. SourceLocation:	/Game/Ash/Core/Enums/E_HoldableType.E_HoldableType.DisplayNameMap(6 - Value).DisplayNameMap
@@ -15713,7 +15713,7 @@ msgstr "Gebiet"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Arrow"
 msgid "Arrow"
-msgstr "Arrow"
+msgstr "Pfeil"
 
 #. Key:	src:Aschtal
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15734,14 +15734,14 @@ msgstr "Ash"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Ash Handle"
 msgid "Ash Handle"
-msgstr "Ash Handle"
+msgstr "Eschengriff"
 
 #. Key:	src:Ash Wood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Ash Wood"
 msgid "Ash Wood"
-msgstr "Ash Wood"
+msgstr "Eschenholz"
 
 #. Key:	src:Assassin's Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15825,7 +15825,7 @@ msgstr "Autospeichern"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Axe"
 msgid "Axe"
-msgstr "Axe"
+msgstr "Axt"
 
 #. Key:	src:Back to the main menu?
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15902,7 +15902,7 @@ msgstr "Beeswax"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Beet"
 msgid "Beet"
-msgstr "Beet"
+msgstr "Rübe"
 
 #. Key:	src:Beet Seeds
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15923,7 +15923,7 @@ msgstr "Hinweise für Einsteiger"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bellows"
 msgid "Bellows"
-msgstr "Bellows"
+msgstr "Blasebalg"
 
 #. Key:	src:Bett
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15937,7 +15937,7 @@ msgstr "Bett"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Big Pot"
 msgid "Big Pot"
-msgstr "Big Pot"
+msgstr "Großer Blumentopf"
 
 #. Key:	src:Black Jacket
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15979,28 +15979,28 @@ msgstr "Schläge, Schritte, Werkzeuge. Wirkt sofort."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blue Drink"
 msgid "Blue Drink"
-msgstr "Blue Drink"
+msgstr "Blauer Trank"
 
 #. Key:	src:Blue Fish
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blue Fish"
 msgid "Blue Fish"
-msgstr "Blue Fish"
+msgstr "Blauer Fisch"
 
 #. Key:	src:Blue Flower Pot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blue Flower Pot"
 msgid "Blue Flower Pot"
-msgstr "Blue Flower Pot"
+msgstr "Blauer Blumentopf"
 
 #. Key:	src:Blue Flowers
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blue Flowers"
 msgid "Blue Flowers"
-msgstr "Blue Flowers"
+msgstr "Blaue Blumen"
 
 #. Key:	src:Blue Pants
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16021,7 +16021,7 @@ msgstr "Blueberries"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Boiled Egg"
 msgid "Boiled Egg"
-msgstr "Boiled Egg"
+msgstr "Gekochtes Ei"
 
 #. Key:	src:Boiled Water
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16035,14 +16035,14 @@ msgstr "Abgekochtes Wasser"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bolt"
 msgid "Bolt"
-msgstr "Bolt"
+msgstr "Bolzen"
 
 #. Key:	src:Bone
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bone"
 msgid "Bone"
-msgstr "Bone"
+msgstr "Knochen"
 
 #. Key:	src:Bone Arm
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16063,7 +16063,7 @@ msgstr "Bone Crossbow"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bone Hammer"
 msgid "Bone Hammer"
-msgstr "Bone Hammer"
+msgstr "Knochenhammer"
 
 #. Key:	src:Bone Leg
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16077,7 +16077,7 @@ msgstr "Bone Leg"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bone Polearm"
 msgid "Bone Polearm"
-msgstr "Bone Polearm"
+msgstr "Knochen-Stangenwaffe"
 
 #. Key:	src:Book of Knowledge
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16105,7 +16105,7 @@ msgstr "Randloses Fenster"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bow"
 msgid "Bow"
-msgstr "Bow"
+msgstr "Bogen"
 
 #. Key:	src:Bow & Arrow
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16196,7 +16196,7 @@ msgstr "Burgher's Trousers"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Burned Meat"
 msgid "Burned Meat"
-msgstr "Burned Meat"
+msgstr "Verbranntes Fleisch"
 
 #. Key:	src:Burnt Chicken Meat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16238,7 +16238,7 @@ msgstr "aus der Hand"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cabbage"
 msgid "Cabbage"
-msgstr "Cabbage"
+msgstr "Kohl"
 
 #. Key:	src:Cabbage Seeds
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16483,7 +16483,7 @@ msgstr "Hühnerstall"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Chicken Feeder"
 msgid "Chicken Feeder"
-msgstr "Chicken Feeder"
+msgstr "Hühnerfutterkasten"
 
 #. Key:	src:Chocolate Bar
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16511,14 +16511,14 @@ msgstr "Cinzel"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Clay"
 msgid "Clay"
-msgstr "Clay"
+msgstr "Lehm"
 
 #. Key:	src:Clay Jug
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Clay Jug"
 msgid "Clay Jug"
-msgstr "Clay Jug"
+msgstr "Tonkrug"
 
 #. Key:	src:Clear
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16778,7 +16778,7 @@ msgstr "Kochen"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Blue Fish"
 msgid "Cooked Blue Fish"
-msgstr "Cooked Blue Fish"
+msgstr "Gebratener blauer Fisch"
 
 #. Key:	src:Cooked Chicken Meat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16792,14 +16792,14 @@ msgstr "Cooked Chicken Meat"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Meat"
 msgid "Cooked Meat"
-msgstr "Cooked Meat"
+msgstr "Gebratenes Fleisch"
 
 #. Key:	src:Cooked Orange Fish
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Orange Fish"
 msgid "Cooked Orange Fish"
-msgstr "Cooked Orange Fish"
+msgstr "Gebratener oranger Fisch"
 
 #. Key:	src:Cooked Pork
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16827,63 +16827,63 @@ msgstr "Cool Bow"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Hammer"
 msgid "Copper Hammer"
-msgstr "Copper Hammer"
+msgstr "Kupferhammer"
 
 #. Key:	src:Copper Hatchet
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Hatchet"
 msgid "Copper Hatchet"
-msgstr "Copper Hatchet"
+msgstr "Kupferbeil"
 
 #. Key:	src:Copper Hoe
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Hoe"
 msgid "Copper Hoe"
-msgstr "Copper Hoe"
+msgstr "Kupferhacke"
 
 #. Key:	src:Copper Ingot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Ingot"
 msgid "Copper Ingot"
-msgstr "Copper Ingot"
+msgstr "Kupferbarren"
 
 #. Key:	src:Copper Knife
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Knife"
 msgid "Copper Knife"
-msgstr "Copper Knife"
+msgstr "Kupfermesser"
 
 #. Key:	src:Copper Lump
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Lump"
 msgid "Copper Lump"
-msgstr "Copper Lump"
+msgstr "Kupferklumpen"
 
 #. Key:	src:Copper Ore
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Ore"
 msgid "Copper Ore"
-msgstr "Copper Ore"
+msgstr "Kupfererz"
 
 #. Key:	src:Copper Pickaxe
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Copper Pickaxe"
 msgid "Copper Pickaxe"
-msgstr "Copper Pickaxe"
+msgstr "Kupferspitzhacke"
 
 #. Key:	src:Corn
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Corn"
 msgid "Corn"
-msgstr "Corn"
+msgstr "Mais"
 
 #. Key:	src:Corn Seeds
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16963,7 +16963,7 @@ msgstr "Strg oder C: ducken.\nY: hinlegen.\nAlt: ausweichen (Rolle).\nV: Ansicht
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cupboard"
 msgid "Cupboard"
-msgstr "Cupboard"
+msgstr "Schrank"
 
 #. Key:	src:Curved Stairs
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16984,7 +16984,7 @@ msgstr "Stein-Wendeltreppe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Curved Sword"
 msgid "Curved Sword"
-msgstr "Curved Sword"
+msgstr "Krummschwert"
 
 #. Key:	src:Damage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17215,7 +17215,7 @@ msgstr "Bildschirm"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Distilled Essence"
 msgid "Distilled Essence"
-msgstr "Distilled Essence"
+msgstr "Destillierte Essenz"
 
 #. Key:	src:Done
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17309,14 +17309,14 @@ msgstr "Effekte"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Egg"
 msgid "Egg"
-msgstr "Egg"
+msgstr "Ei"
 
 #. Key:	src:Elegant Cutlass
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Elegant Cutlass"
 msgid "Elegant Cutlass"
-msgstr "Elegant Cutlass"
+msgstr "Edler Säbel"
 
 #. Key:	src:Enemy camp
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17400,7 +17400,7 @@ msgstr "Fertilizer"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Festive Table"
 msgid "Festive Table"
-msgstr "Festive Table"
+msgstr "Festtafel"
 
 #. Key:	src:Fiber
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17491,7 +17491,7 @@ msgstr "Fischsuppe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Fishing Rod"
 msgid "Fishing Rod"
-msgstr "Fishing Rod"
+msgstr "Angel"
 
 #. Key:	src:Flag
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17512,14 +17512,14 @@ msgstr "Flashlight"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Flax"
 msgid "Flax"
-msgstr "Flax"
+msgstr "Flachs"
 
 #. Key:	src:Flint
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Flint"
 msgid "Flint"
-msgstr "Flint"
+msgstr "Feuerstein"
 
 #. Key:	src:Flint Arrow
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17568,7 +17568,7 @@ msgstr "Für alle, die Planken unter den Füßen und Sand zwischen den Zehen sp�
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Fortified Herbal Drink"
 msgid "Fortified Herbal Drink"
-msgstr "Fortified Herbal Drink"
+msgstr "Starker Kräutertrank"
 
 #. Key:	src:Fortified Spiked Wall
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17723,7 +17723,7 @@ msgstr "GEGENSTAND GEBEN\n({amount}) Stück"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Glass"
 msgid "Glass"
-msgstr "Glass"
+msgstr "Glas"
 
 #. Key:	src:Glass Bottle
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17786,28 +17786,28 @@ msgstr "Grab"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Greater Healing Potion"
 msgid "Greater Healing Potion"
-msgstr "Greater Healing Potion"
+msgstr "Großer Heiltrank"
 
 #. Key:	src:Greater Herbal Potion
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Greater Herbal Potion"
 msgid "Greater Herbal Potion"
-msgstr "Greater Herbal Potion"
+msgstr "Großer Kräutertrank"
 
 #. Key:	src:Greater Stamina Potion
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Greater Stamina Potion"
 msgid "Greater Stamina Potion"
-msgstr "Greater Stamina Potion"
+msgstr "Großer Ausdauertrank"
 
 #. Key:	src:Grindstone
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Grindstone"
 msgid "Grindstone"
-msgstr "Grindstone"
+msgstr "Schleifstein"
 
 #. Key:	src:Group
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17870,7 +17870,7 @@ msgstr "Hände"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Hardwood Bow"
 msgid "Hardwood Bow"
-msgstr "Hardwood Bow"
+msgstr "Hartholzbogen"
 
 #. Key:	src:Hat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17891,7 +17891,7 @@ msgstr "Kopf"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Healing Potion"
 msgid "Healing Potion"
-msgstr "Healing Potion"
+msgstr "Heiltrank"
 
 #. Key:	src:Health
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17912,7 +17912,7 @@ msgstr "Lebensanzeige"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Heavy Crossbow"
 msgid "Heavy Crossbow"
-msgstr "Heavy Crossbow"
+msgstr "Schwere Armbrust"
 
 #. Key:	src:Heavy workbench with drawers. Linen, wool and leather are sewn into clothing here.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17933,7 +17933,7 @@ msgstr "Hilfe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Hemp"
 msgid "Hemp"
-msgstr "Hemp"
+msgstr "Hanf"
 
 #. Key:	src:Herb Seeds
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17947,28 +17947,28 @@ msgstr "Herb Seeds"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Herbal Base"
 msgid "Herbal Base"
-msgstr "Herbal Base"
+msgstr "Kräutergrundlage"
 
 #. Key:	src:Herbal Drink
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Herbal Drink"
 msgid "Herbal Drink"
-msgstr "Herbal Drink"
+msgstr "Kräutertrank"
 
 #. Key:	src:Herbal Tea
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Herbal Tea"
 msgid "Herbal Tea"
-msgstr "Herbal Tea"
+msgstr "Kräutertee"
 
 #. Key:	src:Hide
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Hide"
 msgid "Hide"
-msgstr "Hide"
+msgstr "Fell"
 
 #. Key:	src:High
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18004,7 +18004,7 @@ msgstr "Holographic Scope"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Honey"
 msgid "Honey"
-msgstr "Honey"
+msgstr "Honig"
 
 #. Key:	src:Honey Fungus
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18341,42 +18341,42 @@ msgstr "Iron Arrow"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Iron Hammer"
 msgid "Iron Hammer"
-msgstr "Iron Hammer"
+msgstr "Eisenhammer"
 
 #. Key:	src:Iron Hoe
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Iron Hoe"
 msgid "Iron Hoe"
-msgstr "Iron Hoe"
+msgstr "Eisenhacke"
 
 #. Key:	src:Iron Ingot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Iron Ingot"
 msgid "Iron Ingot"
-msgstr "Iron Ingot"
+msgstr "Eisenbarren"
 
 #. Key:	src:Iron Knife
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Iron Knife"
 msgid "Iron Knife"
-msgstr "Iron Knife"
+msgstr "Eisenmesser"
 
 #. Key:	src:Iron Lump
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Iron Lump"
 msgid "Iron Lump"
-msgstr "Iron Lump"
+msgstr "Eisenklumpen"
 
 #. Key:	src:Iron Ore
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Iron Ore"
 msgid "Iron Ore"
-msgstr "Iron Ore"
+msgstr "Eisenerz"
 
 #. Key:	src:J
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18397,7 +18397,7 @@ msgstr "Jacket"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Jar"
 msgid "Jar"
-msgstr "Jar"
+msgstr "Glas mit Deckel"
 
 #. Key:	src:Jeans
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18509,14 +18509,14 @@ msgstr "Large Backpack"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Large Crop Plot"
 msgid "Large Crop Plot"
-msgstr "Large Crop Plot"
+msgstr "Großes Beet"
 
 #. Key:	src:Large Fence
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Large Fence"
 msgid "Large Fence"
-msgstr "Large Fence"
+msgstr "Hoher Zaun"
 
 #. Key:	src:Large Fence I
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18565,14 +18565,14 @@ msgstr "zuletzt {0}"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Leather"
 msgid "Leather"
-msgstr "Leather"
+msgstr "Leder"
 
 #. Key:	src:Leather Boots
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Leather Boots"
 msgid "Leather Boots"
-msgstr "Leather Boots"
+msgstr "Lederstiefel"
 
 #. Key:	src:Leather Cap
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18586,7 +18586,7 @@ msgstr "Leather Cap"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Leather Doublet"
 msgid "Leather Doublet"
-msgstr "Leather Doublet"
+msgstr "Lederwams"
 
 #. Key:	src:Leather Gloves
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18607,7 +18607,7 @@ msgstr "Leather Shoes"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Leather Trousers"
 msgid "Leather Trousers"
-msgstr "Leather Trousers"
+msgstr "Lederhose"
 
 #. Key:	src:Leave
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18812,7 +18812,7 @@ msgstr "Holzhammer"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Mannequin"
 msgid "Mannequin"
-msgstr "Mannequin"
+msgstr "Kleiderpuppe"
 
 #. Key:	src:Map
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18889,7 +18889,7 @@ msgstr "Wie viele Spieler die Welt höchstens hat."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Meat Stew"
 msgid "Meat Stew"
-msgstr "Meat Stew"
+msgstr "Fleischeintopf"
 
 #. Key:	src:Medieval water Bag
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18910,7 +18910,7 @@ msgstr "Mittel"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Medium Crop Plot"
 msgid "Medium Crop Plot"
-msgstr "Medium Crop Plot"
+msgstr "Mittleres Beet"
 
 #. Key:	src:Menu
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18924,42 +18924,42 @@ msgstr "Menü"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Axe"
 msgid "Metal Axe"
-msgstr "Metal Axe"
+msgstr "Metallaxt"
 
 #. Key:	src:Metal Door Lock
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Door Lock"
 msgid "Metal Door Lock"
-msgstr "Metal Door Lock"
+msgstr "Metall-Türschloss"
 
 #. Key:	src:Metal Hammer
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Hammer"
 msgid "Metal Hammer"
-msgstr "Metal Hammer"
+msgstr "Metallhammer"
 
 #. Key:	src:Metal Hat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Hat"
 msgid "Metal Hat"
-msgstr "Metal Hat"
+msgstr "Metallhut"
 
 #. Key:	src:Metal Hatchet
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Hatchet"
 msgid "Metal Hatchet"
-msgstr "Metal Hatchet"
+msgstr "Metallbeil"
 
 #. Key:	src:Metal Jacket
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Jacket"
 msgid "Metal Jacket"
-msgstr "Metal Jacket"
+msgstr "Metalljacke"
 
 #. Key:	src:Metal Lock
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18973,28 +18973,28 @@ msgstr "Metal Lock"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Pickaxe"
 msgid "Metal Pickaxe"
-msgstr "Metal Pickaxe"
+msgstr "Metallspitzhacke"
 
 #. Key:	src:Metal Polearm
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Polearm"
 msgid "Metal Polearm"
-msgstr "Metal Polearm"
+msgstr "Metall-Stangenwaffe"
 
 #. Key:	src:Metal Spear
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Spear"
 msgid "Metal Spear"
-msgstr "Metal Spear"
+msgstr "Metallspeer"
 
 #. Key:	src:Metal Trap
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Metal Trap"
 msgid "Metal Trap"
-msgstr "Metal Trap"
+msgstr "Metallfalle"
 
 #. Key:	src:Military Boots
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19218,7 +19218,7 @@ msgstr "Mörser"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Moss"
 msgid "Moss"
-msgstr "Moss"
+msgstr "Moos"
 
 #. Key:	src:Motion
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19267,7 +19267,7 @@ msgstr "MRE"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Mud Pile"
 msgid "Mud Pile"
-msgstr "Mud Pile"
+msgstr "Schlammhaufen"
 
 #. Key:	src:Music
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19344,7 +19344,7 @@ msgstr "Hals"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Nettle"
 msgid "Nettle"
-msgstr "Nettle"
+msgstr "Brennnessel"
 
 #. Key:	src:New game
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19463,14 +19463,14 @@ msgstr "Zahlen an den Leisten"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Oak Handle"
 msgid "Oak Handle"
-msgstr "Oak Handle"
+msgstr "Eichengriff"
 
 #. Key:	src:Oak Wood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Oak Wood"
 msgid "Oak Wood"
-msgstr "Oak Wood"
+msgstr "Eichenholz"
 
 #. Key:	src:Off
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19575,7 +19575,7 @@ msgstr "Offene Welten ohne Passwort. Volle Welten sind gedimmt."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Orange Fish"
 msgid "Orange Fish"
-msgstr "Orange Fish"
+msgstr "Oranger Fisch"
 
 #. Key:	src:Oswald
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19813,7 +19813,7 @@ msgstr "Pickaxe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Pig Feeder"
 msgid "Pig Feeder"
-msgstr "Pig Feeder"
+msgstr "Schweinetrog"
 
 #. Key:	src:Pig Pen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19848,7 +19848,7 @@ msgstr "Angeheftet"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Pirate's Shelf"
 msgid "Pirate's Shelf"
-msgstr "Pirate's Shelf"
+msgstr "Piratenregal"
 
 #. Key:	src:Pistol Extended Magazine
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19897,7 +19897,7 @@ msgstr "Brett"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Plant Cord"
 msgid "Plant Cord"
-msgstr "Plant Cord"
+msgstr "Pflanzenschnur"
 
 #. Key:	src:Planter
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20126,7 +20126,7 @@ msgstr "Qualität"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Quench Trough"
 msgid "Quench Trough"
-msgstr "Quench Trough"
+msgstr "Abschrecktrog"
 
 #. Key:	src:Quest
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20224,7 +20224,7 @@ msgstr "Raw Chicken Meat"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Raw Meat"
 msgid "Raw Meat"
-msgstr "Raw Meat"
+msgstr "Rohes Fleisch"
 
 #. Key:	src:Raw Pork
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20287,21 +20287,21 @@ msgstr "Roter Teppich"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Red Drink"
 msgid "Red Drink"
-msgstr "Red Drink"
+msgstr "Roter Trank"
 
 #. Key:	src:Red Flower Pot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Red Flower Pot"
 msgid "Red Flower Pot"
-msgstr "Red Flower Pot"
+msgstr "Roter Blumentopf"
 
 #. Key:	src:Red Flowers
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Red Flowers"
 msgid "Red Flowers"
-msgstr "Red Flowers"
+msgstr "Rote Blumen"
 
 #. Key:	src:Red Mushroom
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20498,7 +20498,7 @@ msgstr "Seilschuhe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Rough Iron Sword"
 msgid "Rough Iron Sword"
-msgstr "Rough Iron Sword"
+msgstr "Grobes Eisenschwert"
 
 #. Key:	src:Round Exquisite Carpet
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20659,7 +20659,7 @@ msgstr "Verkaufen"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Sentry"
 msgid "Sentry"
-msgstr "Sentry"
+msgstr "Selbstschussanlage"
 
 #. Key:	src:Set out
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20767,7 +20767,7 @@ msgstr "Schindeldach"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Shoes"
 msgid "Shoes"
-msgstr "Shoes"
+msgstr "Schuhe"
 
 #. Key:	src:Shop camera
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20781,7 +20781,7 @@ msgstr "Laden-Kamera"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Short Fence"
 msgid "Short Fence"
-msgstr "Short Fence"
+msgstr "Niedriger Zaun"
 
 #. Key:	src:Short Fence I
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20837,7 +20837,7 @@ msgstr "ShotgunShells"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Shovel"
 msgid "Shovel"
-msgstr "Shovel"
+msgstr "Schaufel"
 
 #. Key:	src:Show frame rate
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20872,7 +20872,7 @@ msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer. Gespeichert; im Spiel
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Shredded Corn"
 msgid "Shredded Corn"
-msgstr "Shredded Corn"
+msgstr "Maisschrot"
 
 #. Key:	src:Silencer
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20907,7 +20907,7 @@ msgstr "Einfaches Türschloss"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Simple Fence Gate"
 msgid "Simple Fence Gate"
-msgstr "Simple Fence Gate"
+msgstr "Einfaches Zauntor"
 
 #. Key:	src:Simple linen trousers. Airy and hardly warm.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20963,7 +20963,7 @@ msgstr "Einfacher Holztisch"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Sinew"
 msgid "Sinew"
-msgstr "Sinew"
+msgstr "Sehne"
 
 #. Key:	src:Size of text in windows and the HUD.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21061,7 +21061,7 @@ msgstr "Kleiner Teppich"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Small Crop Plot"
 msgid "Small Crop Plot"
-msgstr "Small Crop Plot"
+msgstr "Kleines Beet"
 
 #. Key:	src:Small map at the edge of the screen.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21264,7 +21264,7 @@ msgstr "Ausdauer"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Stamina Potion"
 msgid "Stamina Potion"
-msgstr "Stamina Potion"
+msgstr "Ausdauertrank"
 
 #. Key:	src:Standing Torch
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21320,63 +21320,63 @@ msgstr "Steel Arrow"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Hammer"
 msgid "Steel Hammer"
-msgstr "Steel Hammer"
+msgstr "Stahlhammer"
 
 #. Key:	src:Steel Hatchet
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Hatchet"
 msgid "Steel Hatchet"
-msgstr "Steel Hatchet"
+msgstr "Stahlbeil"
 
 #. Key:	src:Steel Hoe
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Hoe"
 msgid "Steel Hoe"
-msgstr "Steel Hoe"
+msgstr "Stahlhacke"
 
 #. Key:	src:Steel Ingot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Ingot"
 msgid "Steel Ingot"
-msgstr "Steel Ingot"
+msgstr "Stahlbarren"
 
 #. Key:	src:Steel Knife
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Knife"
 msgid "Steel Knife"
-msgstr "Steel Knife"
+msgstr "Stahlmesser"
 
 #. Key:	src:Steel Lump
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Lump"
 msgid "Steel Lump"
-msgstr "Steel Lump"
+msgstr "Stahlklumpen"
 
 #. Key:	src:Steel Pickaxe
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Pickaxe"
 msgid "Steel Pickaxe"
-msgstr "Steel Pickaxe"
+msgstr "Stahlspitzhacke"
 
 #. Key:	src:Steel Shovel
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Shovel"
 msgid "Steel Shovel"
-msgstr "Steel Shovel"
+msgstr "Stahlschaufel"
 
 #. Key:	src:Steel Sword
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Steel Sword"
 msgid "Steel Sword"
-msgstr "Steel Sword"
+msgstr "Stahlschwert"
 
 #. Key:	src:Stick
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21411,7 +21411,7 @@ msgstr "Stein-Schrägfundament"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Stone Arched Door"
 msgid "Stone Arched Door"
-msgstr "Stone Arched Door"
+msgstr "Steinbogentür"
 
 #. Key:	src:Stone Arched Door Frame
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21467,7 +21467,7 @@ msgstr "Steindecke"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Stone Door"
 msgid "Stone Door"
-msgstr "Stone Door"
+msgstr "Steintür"
 
 #. Key:	src:Stone Door Frame
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22494,7 +22494,7 @@ msgstr "Drei Meter Steinzaun mit Pfosten, rastet am nächsten Stück ein."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Throwing Blade"
 msgid "Throwing Blade"
-msgstr "Throwing Blade"
+msgstr "Wurfklinge"
 
 #. Key:	src:Timber Wall
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22641,7 +22641,7 @@ msgstr "Ungewöhnlich /"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Unfired Clay Jug"
 msgid "Unfired Clay Jug"
-msgstr "Unfired Clay Jug"
+msgstr "Ungebrannter Tonkrug"
 
 #. Key:	src:unknown place
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22704,7 +22704,7 @@ msgstr "Wert"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Vegetable Soup"
 msgid "Vegetable Soup"
-msgstr "Vegetable Soup"
+msgstr "Gemüsesuppe"
 
 #. Key:	src:Vegetation
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22979,7 +22979,7 @@ msgstr "Wer an Ash mitgewirkt hat und unter welcher Lizenz Modelle, Musik und Sc
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wild Berries"
 msgid "Wild Berries"
-msgstr "Wild Berries"
+msgstr "Wildbeeren"
 
 #. Key:	src:Wind, animals, water and other sounds of the world.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23091,7 +23091,7 @@ msgstr "Holz-Bogenfensterwand"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Arrow"
 msgid "Wooden Arrow"
-msgstr "Wooden Arrow"
+msgstr "Holzpfeil"
 
 #. Key:	src:Wooden Beam 1 m
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23161,7 +23161,7 @@ msgstr "Holz-Türrahmen"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Doors"
 msgid "Wooden Doors"
-msgstr "Wooden Doors"
+msgstr "Holztüren"
 
 #. Key:	src:Wooden Double Ramp
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23224,14 +23224,14 @@ msgstr "Holzrahmen mit Schnüren. Hier gerbst du Häute zu Leder; währenddessen
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Garage Doors"
 msgid "Wooden Garage Doors"
-msgstr "Wooden Garage Doors"
+msgstr "Holztor"
 
 #. Key:	src:Wooden Garage Frame
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Garage Frame"
 msgid "Wooden Garage Frame"
-msgstr "Wooden Garage Frame"
+msgstr "Torrahmen"
 
 #. Key:	src:Wooden Gate
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23308,7 +23308,7 @@ msgstr "Holzsäule"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Plank"
 msgid "Wooden Plank"
-msgstr "Wooden Plank"
+msgstr "Holzbrett"
 
 #. Key:	src:Wooden Railing
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23392,14 +23392,14 @@ msgstr "Holztreppe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Stick"
 msgid "Wooden Stick"
-msgstr "Wooden Stick"
+msgstr "Holzstock"
 
 #. Key:	src:Wooden Sword
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wooden Sword"
 msgid "Wooden Sword"
-msgstr "Wooden Sword"
+msgstr "Holzschwert"
 
 #. Key:	src:Wooden Table
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23476,7 +23476,7 @@ msgstr "Holz-Fensterladen rechts"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wool"
 msgid "Wool"
-msgstr "Wool"
+msgstr "Wolle"
 
 #. Key:	src:Wool Boots
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23497,14 +23497,14 @@ msgstr "Wool Cap"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wool Doublet"
 msgid "Wool Doublet"
-msgstr "Wool Doublet"
+msgstr "Wollwams"
 
 #. Key:	src:Wool Trousers
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wool Trousers"
 msgid "Wool Trousers"
-msgstr "Wool Trousers"
+msgstr "Wollhose"
 
 #. Key:	src:Workbench
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23553,7 +23553,7 @@ msgstr "Worms"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Yarrow"
 msgid "Yarrow"
-msgstr "Yarrow"
+msgstr "Schafgarbe"
 
 #. Key:	src:Years of not-so-honest hard work has worn away these once pristine gloves.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
