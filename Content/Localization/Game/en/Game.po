@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 11:12\n"
-"PO-Revision-Date: 2026-11-09 11:12\n"
+"POT-Creation-Date: 2026-11-09 11:31\n"
+"PO-Revision-Date: 2026-11-09 11:31\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -9267,6 +9267,20 @@ msgctxt "ST_AshUI,inv.shield"
 msgid "Shield"
 msgstr ""
 
+#. Key:	inv.slots_n
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.slots_n"
+msgid "{0} slots"
+msgstr ""
+
+#. Key:	inv.slots_used
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.slots_used"
+msgid "{0} of {1} slots used"
+msgstr ""
+
 #. Key:	inv.uncommon
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16899,18 +16913,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr ""
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr ""
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr ""
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr ""
 
 #. Key:	src:Crafting
@@ -17640,18 +17654,18 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr ""
 
-#. Key:	src:Full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Full"
-msgid "Full"
-msgstr ""
-
 #. Key:	src:full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:full"
 msgid "full"
+msgstr ""
+
+#. Key:	src:Full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Full"
+msgid "Full"
 msgstr ""
 
 #. Key:	src:Fullscreen
@@ -19246,6 +19260,13 @@ msgstr ""
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Move"
 msgid "Move"
+msgstr ""
+
+#. Key:	src:Movement
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Movement"
+msgid "Movement"
 msgstr ""
 
 #. Key:	src:Movement and jumping
@@ -22587,6 +22608,13 @@ msgctxt "ST_AshUI,src:Trader"
 msgid "Trader"
 msgstr ""
 
+#. Key:	src:Traders
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Traders"
+msgid "Traders"
+msgstr ""
+
 #. Key:	src:Trading
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23732,11 +23760,25 @@ msgctxt "ST_AshUI,src:{0} missing {1}"
 msgid "{0} missing {1}"
 msgstr ""
 
+#. Key:	src:{0} of {1} slots used
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:{0} of {1} slots used"
+msgid "{0} of {1} slots used"
+msgstr ""
+
 #. Key:	src:{0} running · Click an order to cancel it
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:{0} running · Click an order to cancel it"
 msgid "{0} running · Click an order to cancel it"
+msgstr ""
+
+#. Key:	src:{0} slots
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:{0} slots"
+msgid "{0} slots"
 msgstr ""
 
 #. Key:	src:{0} · buys and sells

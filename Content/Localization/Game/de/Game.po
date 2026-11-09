@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 11:12\n"
-"PO-Revision-Date: 2026-11-09 11:12\n"
+"POT-Creation-Date: 2026-11-09 11:31\n"
+"PO-Revision-Date: 2026-11-09 11:31\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -9267,6 +9267,20 @@ msgctxt "ST_AshUI,inv.shield"
 msgid "Shield"
 msgstr "Schild"
 
+#. Key:	inv.slots_n
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.slots_n"
+msgid "{0} slots"
+msgstr "{0} Fächer"
+
+#. Key:	inv.slots_used
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.slots_used"
+msgid "{0} of {1} slots used"
+msgstr "{0} von {1} Fächern belegt"
+
 #. Key:	inv.uncommon
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16899,18 +16913,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr "Herstellen"
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr "Herstellen"
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -18502,7 +18516,7 @@ msgstr "Groß"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Large Backpack"
 msgid "Large Backpack"
-msgstr "Large Backpack"
+msgstr "Großer Rucksack"
 
 #. Key:	src:Large Crop Plot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18544,7 +18558,7 @@ msgstr "Hoher Zaun III"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Large Storage Chest"
 msgid "Large Storage Chest"
-msgstr "Large Storage Chest"
+msgstr "Große Vorratskiste"
 
 #. Key:	src:Laser
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19247,6 +19261,13 @@ msgstr "Mausempfindlichkeit"
 msgctxt "ST_AshUI,src:Move"
 msgid "Move"
 msgstr "Laufen"
+
+#. Key:	src:Movement
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Movement"
+msgid "Movement"
+msgstr "Bewegung"
 
 #. Key:	src:Movement and jumping
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21047,7 +21068,7 @@ msgstr "Klein"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Small Backpack"
 msgid "Small Backpack"
-msgstr "Small Backpack"
+msgstr "Kleiner Rucksack"
 
 #. Key:	src:Small Carpet
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22587,6 +22608,13 @@ msgctxt "ST_AshUI,src:Trader"
 msgid "Trader"
 msgstr "Händler"
 
+#. Key:	src:Traders
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Traders"
+msgid "Traders"
+msgstr "Händler"
+
 #. Key:	src:Trading
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23732,12 +23760,26 @@ msgctxt "ST_AshUI,src:{0} missing {1}"
 msgid "{0} missing {1}"
 msgstr "{0} fehlt {1}"
 
+#. Key:	src:{0} of {1} slots used
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:{0} of {1} slots used"
+msgid "{0} of {1} slots used"
+msgstr "{0} von {1} Fächern belegt"
+
 #. Key:	src:{0} running · Click an order to cancel it
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:{0} running · Click an order to cancel it"
 msgid "{0} running · Click an order to cancel it"
 msgstr "{0} laufen · Klick auf einen Auftrag bricht ihn ab"
+
+#. Key:	src:{0} slots
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:{0} slots"
+msgid "{0} slots"
+msgstr "{0} Fächer"
 
 #. Key:	src:{0} · buys and sells
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -26019,7 +26061,7 @@ msgstr "Reparieren"
 #: /Game/Ash/UI/W_Crafting.W_Crafting_C:Update Crafting Information [Script Bytecode]
 msgctxt ",61ADB394493D5FE0161196AF997BAD5F"
 msgid "NOT ENOUGH ITEMS"
-msgstr "NICHT GENUG MATERIAL"
+msgstr "MATERIAL FEHLT"
 
 #. Key:	7EE9267D4D24340E69426F9758E51A61
 #. SourceLocation:	/Game/Ash/UI/W_Crafting.W_Crafting_C:Update Crafting Information [Script Bytecode]
