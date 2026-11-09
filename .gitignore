@@ -19,3 +19,7 @@ Plugins/*/Intermediate/
 
 # Debug-Symbole der Plugins nicht versionieren (LFS sparen, 05.11.)
 Plugins/*/Binaries/**/*.pdb
+
+# U5 Figur (09.11.2026): Köpfe und Grooms des Ash-MetaHuman, 2,1 GB, Sicherung H:/ASH_Sicherung/Ash/Characters/MetaHumans/ – siehe WIEDERHERSTELLEN.md
+/Content/Ash/Characters/MetaHumans/Koepfe/
+/Content/Ash/Characters/MetaHumans/Grooms/
