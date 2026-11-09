@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 11:58\n"
-"PO-Revision-Date: 2026-11-09 11:58\n"
+"POT-Creation-Date: 2026-11-09 12:10\n"
+"PO-Revision-Date: 2026-11-09 12:10\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -16941,18 +16941,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr ""
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr ""
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr ""
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr ""
 
 #. Key:	src:Crafting
@@ -20548,18 +20548,18 @@ msgctxt "ST_AshUI,src:Remove “{0}” from the camp?"
 msgid "Remove “{0}” from the camp?"
 msgstr ""
 
-#. Key:	src:REPAIR
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:REPAIR"
-msgid "REPAIR"
-msgstr ""
-
 #. Key:	src:Repair
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Repair"
 msgid "Repair"
+msgstr ""
+
+#. Key:	src:REPAIR
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:REPAIR"
+msgid "REPAIR"
 msgstr ""
 
 #. Key:	src:Repair all
@@ -24989,7 +24989,7 @@ msgstr ""
 #. SourceLocation:	/Game/Ash/UI/Mission/W_QuestInformation.W_QuestInformation_C:Set Reward Widgets [Script Bytecode]
 #: /Game/Ash/UI/Mission/W_QuestInformation.W_QuestInformation_C:Set Reward Widgets [Script Bytecode]
 msgctxt ",1244DEE7414716BEF40B2F9A0560BA01"
-msgid "Surivor Points"
+msgid "Survivor Points"
 msgstr ""
 
 #. Key:	275B19084AA3DF14F6245281CC2DD034

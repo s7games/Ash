@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 11:48\n"
-"PO-Revision-Date: 2026-11-09 11:48\n"
+"POT-Creation-Date: 2026-11-09 12:10\n"
+"PO-Revision-Date: 2026-11-09 12:10\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -19703,19 +19703,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
 
-#. Key:	src:Open Storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open Storage"
-msgid "Open Storage"
-msgstr "Kiste öffnen"
-
 #. Key:	src:Open storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open storage"
 msgid "Open storage"
 msgstr "Lager öffnen"
+
+#. Key:	src:Open Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Storage"
+msgid "Open Storage"
+msgstr "Kiste öffnen"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -24989,7 +24989,7 @@ msgstr "NEBENQUEST"
 #. SourceLocation:	/Game/Ash/UI/Mission/W_QuestInformation.W_QuestInformation_C:Set Reward Widgets [Script Bytecode]
 #: /Game/Ash/UI/Mission/W_QuestInformation.W_QuestInformation_C:Set Reward Widgets [Script Bytecode]
 msgctxt ",1244DEE7414716BEF40B2F9A0560BA01"
-msgid "Surivor Points"
+msgid "Survivor Points"
 msgstr "Überlebenspunkte"
 
 #. Key:	275B19084AA3DF14F6245281CC2DD034
