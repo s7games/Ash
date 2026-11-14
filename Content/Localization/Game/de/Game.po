@@ -2,7 +2,16 @@
 # Copyright S7 Games. All Rights Reserved.
 # 
 msgid ""
-msgstr "Project-Id-Version: Game\nPOT-Creation-Date: 2026-11-14 11:49\nPO-Revision-Date: 2026-11-14 11:49\nLanguage-Team: \nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr ""
+"Project-Id-Version: Game\n"
+"POT-Creation-Date: 2026-11-14 18:48\n"
+"PO-Revision-Date: 2026-11-14 18:48\n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Key:	5F43B8DC4F5B07C47915658CE3C21C9B
 #. SourceLocation:	/Game/Ash/Buildings/Blueprints/Harvestable/BP_Harvestable_Carrot.Default__BP_Harvestable_Carrot_C.Name
@@ -456,8 +465,8 @@ msgstr ""
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Beet.Desc"
-msgid "Juicy and tasty beets that can be eaten raw or cooked."
-msgstr "Saftige, leckere Rüben, roh oder gekocht."
+msgid "Juicy and tasty turnips that can be eaten raw or cooked."
+msgstr ""
 
 #. Key:	Ash_Berries.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Berries.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -596,8 +605,8 @@ msgstr "Stabile Kiste aus Brettern und Balken. Fasst zwanzig Fächer."
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_CompostBin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_CompostBin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_CompostBin.Desc"
-msgid "A large bin for increasing the rate of food decay."
-msgstr "Macht aus verdorbenem Fleisch oder Fasern mit der Zeit Dünger. Essen verdirbt darin schneller."
+msgid "Turns spoiled meat or fibres into fertiliser over time. Food spoils faster inside."
+msgstr ""
 
 #. Key:	Ash_Build_CookingPot.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_CookingPot.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2934,8 +2943,8 @@ msgstr "Fester Holzhammer zum Reparieren und Ausbauen von Gebäuden."
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Burned.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Burned.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Meat_Burned.Desc"
-msgid "Crispy crust. Inedible."
-msgstr "Verkohlt. Stillt kaum den Hunger und schadet dem Magen."
+msgid "Charred. Barely sates hunger and upsets the stomach."
+msgstr ""
 
 #. Key:	Ash_Meat_Cooked.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3067,8 +3076,8 @@ msgstr "Eine gefährliche, scharfe Waffe. Selten in Piratenhand."
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pumpkin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pumpkin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Pumpkin.Desc"
-msgid "Comes in handy for Halloween and cooking. But you can also eat it raw."
-msgstr "Hält sich lange. Gekocht am besten, man kann ihn aber auch roh essen."
+msgid "Keeps for a long time. Best cooked, but it can also be eaten raw."
+msgstr ""
 
 #. Key:	Ash_RepairKit.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_RepairKit.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3095,8 +3104,8 @@ msgstr "Gewöhnlicher Sand. Daraus wird Glas: Sand in den Ofen legen und warten.
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Seeds_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Seeds_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Seeds_Beet.Desc"
-msgid "Beet seeds. Used in farming."
-msgstr "Rübensamen. Für den Anbau."
+msgid "Turnip seeds. Used in farming."
+msgstr ""
 
 #. Key:	Ash_Seeds_Cabbage.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Seeds_Cabbage.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -6274,7 +6283,7 @@ msgstr ""
 #: /Game/Ash/Core/Enums/E_MovementMode.E_MovementMode.DisplayNameMap(0 - Value).DisplayNameMap
 msgctxt ",5B1910134FDAD988BFEF0694171044C6"
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #. Key:	B57A90BE43BBEF87B4ED1CBC3E3BC94A
 #. SourceLocation:	/Game/Ash/Core/Enums/E_MovementMode.E_MovementMode.DisplayNameMap(1 - Value).DisplayNameMap
@@ -9228,7 +9237,7 @@ msgstr "Zurückgekämmt"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,figv.haarfarbe_blond"
 msgid "Blond"
-msgstr ""
+msgstr "Blond"
 
 #. Key:	figv.haarfarbe_braun
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9788,7 +9797,7 @@ msgstr "Kraft"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,frame.quest"
 msgid "Quest"
-msgstr ""
+msgstr "Quest"
 
 #. Key:	frame.queue
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9944,6 +9953,13 @@ msgctxt "ST_AshUI,hm.b.empty"
 msgid "No backups yet."
 msgstr "Noch keine Sicherung."
 
+#. Key:	hm.b.empty_info
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.empty_info"
+msgid "Backups are copies of this world and your character at one moment. Make one from the pause menu while you play (Create backup). It appears here, and you can bring it back later."
+msgstr "Sicherungen sind Kopien dieser Welt und deines Charakters zu einem Zeitpunkt. Lege eine im Pausenmenü an, während du spielst (Sicherung anlegen). Sie erscheint hier, und du kannst sie später zurückholen."
+
 #. Key:	hm.b.line
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9978,6 +9994,13 @@ msgstr "Benannt"
 msgctxt "ST_AshUI,hm.b.restore"
 msgid "Restore"
 msgstr "Zurückholen"
+
+#. Key:	hm.b.title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.title"
+msgid "Backups · {0}"
+msgstr "Sicherungen · {0}"
 
 #. Key:	hm.b.today
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10221,8 +10244,8 @@ msgstr "Noch kein Charakter."
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,hm.ch.last"
-msgid "Last in {0} · {1} h played"
-msgstr "Zuletzt in {0} · {1} h gespielt"
+msgid "Last in {0} · {1} played"
+msgstr "Zuletzt in {0} · {1} gespielt"
 
 #. Key:	hm.ch.lastworld
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10242,8 +10265,8 @@ msgstr "Stufe {0}"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,hm.ch.level_played"
-msgid "Level {0} · {1} h played"
-msgstr "Stufe {0} · {1} h gespielt"
+msgid "Level {0} · {1} played"
+msgstr "Stufe {0} · {1} gespielt"
 
 #. Key:	hm.ch.max
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10404,7 +10427,7 @@ msgstr "Klicke, um fortzufahren"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,hm.landing.title"
 msgid "ASH"
-msgstr ""
+msgstr "ASH"
 
 #. Key:	hm.mark.code
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10461,6 +10484,20 @@ msgstr "Welt-Einstellungen"
 msgctxt "ST_AshUI,hm.nw.create"
 msgid "Create"
 msgstr "Anlegen"
+
+#. Key:	hm.nw.default
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.default"
+msgid "New World {0}"
+msgstr "Neue Welt {0}"
+
+#. Key:	hm.nw.default_id
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.default_id"
+msgid "New World {id}"
+msgstr "Neue Welt {id}"
 
 #. Key:	hm.nw.err_dup
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10803,7 +10840,7 @@ msgstr "Spieler"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,host.start"
 msgid "Start"
-msgstr ""
+msgstr "Start"
 
 #. Key:	hud.area
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -11138,8 +11175,8 @@ msgstr "Truhe"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,item.ash_build_compostbin.desc"
-msgid "A large bin for increasing the rate of food decay."
-msgstr "Macht aus verdorbenem Fleisch oder Fasern mit der Zeit Dünger. Essen verdirbt darin schneller."
+msgid "Turns spoiled meat or fibres into fertiliser over time. Food spoils faster inside."
+msgstr ""
 
 #. Key:	item.ash_build_compostbin.name
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15199,21 +15236,21 @@ msgstr "Arbeitstitel · Slice 0.1"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,me.version"
 msgid "Slice 0.1 · Unreal Engine 5.8"
-msgstr ""
+msgstr "Slice 0.1 · Unreal Engine 5.8"
 
 #. Key:	opt.de
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,opt.de"
 msgid "Deutsch"
-msgstr ""
+msgstr "Deutsch"
 
 #. Key:	opt.en
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,opt.en"
 msgid "English"
-msgstr ""
+msgstr "English"
 
 #. Key:	opt.full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15493,7 +15530,7 @@ msgstr "{0} h {1} min"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,save.duration_m"
 msgid "{0} min"
-msgstr ""
+msgstr "{0} min"
 
 #. Key:	save.group
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15549,7 +15586,7 @@ msgstr "Spielzeit"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,save.row"
 msgid "{0} · {1}"
-msgstr ""
+msgstr "{0} · {1}"
 
 #. Key:	save.saved
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16635,7 +16672,7 @@ msgstr "1 bis 9: Platz der Schnellleiste nehmen.\nF: Licht."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:10"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 #. Key:	src:10 %
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16663,7 +16700,7 @@ msgstr "100"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:100 %"
 msgid "100 %"
-msgstr ""
+msgstr "100 %"
 
 #. Key:	src:105
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16852,7 +16889,7 @@ msgstr "5 min"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:50 %"
 msgid "50 %"
-msgstr ""
+msgstr "50 %"
 
 #. Key:	src:55 %
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16915,7 +16952,7 @@ msgstr "70"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:70 %"
 msgid "70 %"
-msgstr ""
+msgstr "70 %"
 
 #. Key:	src:75
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16964,7 +17001,7 @@ msgstr "85"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:85 %"
 msgid "85 %"
-msgstr ""
+msgstr "85 %"
 
 #. Key:	src:9
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17075,8 +17112,8 @@ msgstr "Ein schweres Stück Holz für zwei Hände. Zuschlagen! Wenn das nicht hi
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:A large bin for increasing the rate of food decay."
-msgid "A large bin for increasing the rate of food decay."
-msgstr "Macht aus verdorbenem Fleisch oder Fasern mit der Zeit Dünger. Essen verdirbt darin schneller."
+msgid "Turns spoiled meat or fibres into fertiliser over time. Food spoils faster inside."
+msgstr ""
 
 #. Key:	src:A large farming container for growing crops.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17642,7 +17679,7 @@ msgstr "Autospeichern (nur Host)"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Autospeichern"
-msgid "Autospeichern"
+msgid "Autosave"
 msgstr ""
 
 #. Key:	src:Axe
@@ -17726,15 +17763,15 @@ msgstr "Beeswax"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Beet"
-msgid "Beet"
-msgstr "Rübe"
+msgid "Turnip"
+msgstr ""
 
 #. Key:	src:Beet Seeds
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Beet Seeds"
-msgid "Beet Seeds"
-msgstr "Rübensamen"
+msgid "Turnip Seeds"
+msgstr ""
 
 #. Key:	src:Beginner hints
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17754,7 +17791,7 @@ msgstr "Blasebalg"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Bett"
-msgid "Bett"
+msgid "Bed"
 msgstr ""
 
 #. Key:	src:Big Pot
@@ -17817,8 +17854,8 @@ msgstr "Blauer Trank"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blue Fish"
-msgid "Blue Fish"
-msgstr "Forelle"
+msgid "Trout"
+msgstr ""
 
 #. Key:	src:Blue Flower Pot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18637,8 +18674,8 @@ msgstr "Kochen"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Blue Fish"
-msgid "Cooked Blue Fish"
-msgstr "Gebratene Forelle"
+msgid "Cooked Trout"
+msgstr ""
 
 #. Key:	src:Cooked Chicken Meat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18658,8 +18695,8 @@ msgstr "Gebratenes Fleisch"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Orange Fish"
-msgid "Cooked Orange Fish"
-msgstr "Gebratener Barsch"
+msgid "Cooked Perch"
+msgstr ""
 
 #. Key:	src:Cooked Pork
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18759,18 +18796,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "Herstellen"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
+msgstr "Herstellen"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -19054,7 +19091,7 @@ msgstr "Zerstören?"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Deutsch"
 msgid "Deutsch"
-msgstr ""
+msgstr "Deutsch"
 
 #. Key:	src:Diamonds when needed
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19109,7 +19146,7 @@ msgstr "Türrahmen"
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Dorf"
-msgid "Dorf"
+msgid "Village"
 msgstr ""
 
 #. Key:	src:Double-click
@@ -19218,7 +19255,7 @@ msgstr "Engine"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:English"
 msgid "English"
-msgstr ""
+msgstr "English"
 
 #. Key:	src:Epic
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20109,7 +20146,7 @@ msgstr "Riesige Keule"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Hunger"
 msgid "Hunger"
-msgstr ""
+msgstr "Hunger"
 
 #. Key:	src:Image effects such as blur, bloom and colour grading.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20874,7 +20911,7 @@ msgstr "Gleicht die Bildrate an den Bildschirm an und verhindert Risse im Bild. 
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Material"
-msgid "Material"
+msgid "Materials"
 msgstr ""
 
 #. Key:	src:Maximum frames per second. Takes effect after Apply.
@@ -21626,19 +21663,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
 
-#. Key:	src:Open Storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open Storage"
-msgid "Open Storage"
-msgstr "Kiste öffnen"
-
 #. Key:	src:Open storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open storage"
 msgid "Open storage"
 msgstr "Lager öffnen"
+
+#. Key:	src:Open Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Storage"
+msgid "Open Storage"
+msgstr "Kiste öffnen"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21686,8 +21723,8 @@ msgstr "Offene Welten ohne Passwort. Volle Welten sind gedimmt."
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Orange Fish"
-msgid "Orange Fish"
-msgstr "Barsch"
+msgid "Perch"
+msgstr ""
 
 #. Key:	src:Oswald
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21890,7 +21927,7 @@ msgstr "Paul D. Hunt, Adobe, SIL Open Font License 1.1"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Pause"
 msgid "Pause"
-msgstr ""
+msgstr "Pause"
 
 #. Key:	src:Pepper
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22259,7 +22296,7 @@ msgstr "Abschrecktrog"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Quest"
 msgid "Quest"
-msgstr ""
+msgstr "Quest"
 
 #. Key:	src:Quest objective
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22315,7 +22352,7 @@ msgstr "Das Spiel beenden?"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Rapier"
 msgid "Rapier"
-msgstr ""
+msgstr "Rapier"
 
 #. Key:	src:Rare /
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22673,7 +22710,7 @@ msgstr "Gleiche Einstellung wie unter Spiel. Gespeichert; im Spiel wirkt es mit 
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Sand"
 msgid "Sand"
-msgstr ""
+msgstr "Sand"
 
 #. Key:	src:Save
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23180,7 +23217,7 @@ msgstr "Fertigkeiten"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Slice 0.1 · Unreal Engine 5.8"
 msgid "Slice 0.1 · Unreal Engine 5.8"
-msgstr ""
+msgstr "Slice 0.1 · Unreal Engine 5.8"
 
 #. Key:	src:Slim
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23460,7 +23497,7 @@ msgstr "Standfackel"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Start"
 msgid "Start"
-msgstr ""
+msgstr "Start"
 
 #. Key:	src:Start loads your latest save; without one, a new world begins.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -25947,7 +25984,7 @@ msgstr "{0} arbeitet hier"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:{0} min"
 msgid "{0} min"
-msgstr ""
+msgstr "{0} min"
 
 #. Key:	src:{0} missing {1}
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -25996,7 +26033,7 @@ msgstr "{0} · je {1}"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:{0} · {1}"
 msgid "{0} · {1}"
-msgstr ""
+msgstr "{0} · {1}"
 
 #. Key:	src:{0} · {1} m
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -26332,7 +26369,7 @@ msgstr "Deine Welt läuft als Steam-Sitzung für bis zu vier Spieler. Freunde tr
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,val.hunger"
 msgid "Hunger"
-msgstr ""
+msgstr "Hunger"
 
 #. Key:	val.insulation
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -26395,7 +26432,7 @@ msgstr "Inventar"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,win.pause"
 msgid "Pause"
-msgstr ""
+msgstr "Pause"
 
 #. Key:	win.skills
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -26479,14 +26516,14 @@ msgstr "nur der Host"
 #: /Game/Ash/UI/Menus/WBP_AshMainMenu.WBP_AshMainMenu_C:ExecuteUbergraph_WBP_AshMainMenu [Script Bytecode]
 msgctxt ",1FED7EF14B66751F48DE7290E1AF4028"
 msgid "no saved game"
-msgstr ""
+msgstr "kein Spielstand"
 
 #. Key:	304B6F95497B0FAB1268DE9125E82B50
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:ExecuteUbergraph_WBP_AshPauseMenu [Script Bytecode]
 #: /Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:ExecuteUbergraph_WBP_AshPauseMenu [Script Bytecode]
 msgctxt ",304B6F95497B0FAB1268DE9125E82B50"
 msgid "host only"
-msgstr ""
+msgstr "nur der Host"
 
 #. Key:	330707DC4632F5F61EB4C99C1EE1DC2F
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:ExecuteUbergraph_WBP_AshPauseMenu [Script Bytecode]
@@ -26500,21 +26537,21 @@ msgstr "nur im Bett oder im Dorf"
 #: /Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:ExecuteUbergraph_WBP_AshPauseMenu [Script Bytecode]
 msgctxt ",33BD8F1C408F756D1B3D67A30FFD300C"
 msgid "host only"
-msgstr ""
+msgstr "nur der Host"
 
 #. Key:	0B7EDC434F48287D723E8F87AD82FEBF
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
 #: /Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
 msgctxt ",0B7EDC434F48287D723E8F87AD82FEBF"
 msgid "Free slot"
-msgstr ""
+msgstr "Platz frei"
 
 #. Key:	0FF6DDF44F6D2AD279868C80B77582A1
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
 #: /Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
 msgctxt ",0FF6DDF44F6D2AD279868C80B77582A1"
 msgid "Free slot"
-msgstr ""
+msgstr "Platz frei"
 
 #. Key:	282AD25B4C9997D6B86E05A790B27F28
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
@@ -26535,7 +26572,7 @@ msgstr ""
 #: /Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
 msgctxt ",5B2E5C704DDED3D77C1AAA9D5445567F"
 msgid "Free slot"
-msgstr ""
+msgstr "Platz frei"
 
 #. Key:	73C93F3A4F78ECF6C388EFB7243C761C
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
@@ -26570,7 +26607,7 @@ msgstr ""
 #: /Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
 msgctxt ",DE71D2E64E022FC58663CA8A016F9C1F"
 msgid "Free slot"
-msgstr ""
+msgstr "Platz frei"
 
 #. Key:	EBCC7FF849B1BA2B1450EFA959E28A31
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshPauseMenu.WBP_AshPauseMenu_C:Gruppe [Script Bytecode]
@@ -29447,13 +29484,6 @@ msgstr "WARNUNG"
 #: /Game/Ash/UI/W_SaveSelector.W_SaveSelector_C:ExecuteUbergraph_W_SaveSelector [Script Bytecode]
 msgctxt ",551532F1454868E9FC43378B54CF4B19"
 msgid "NEW SAVE ID: {gen_id}"
-msgstr ""
-
-#. Key:	D44D71C3462E143021E63CBFA5B535BB
-#. SourceLocation:	/Game/Ash/UI/W_SaveSelector.W_SaveSelector_C:ExecuteUbergraph_W_SaveSelector [Script Bytecode]
-#: /Game/Ash/UI/W_SaveSelector.W_SaveSelector_C:ExecuteUbergraph_W_SaveSelector [Script Bytecode]
-msgctxt ",D44D71C3462E143021E63CBFA5B535BB"
-msgid "My New Save {id}"
 msgstr ""
 
 #. Key:	E2A5B93445285716334F4390109AFDF7
