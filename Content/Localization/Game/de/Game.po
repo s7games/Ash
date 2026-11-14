@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-09 13:33\n"
-"PO-Revision-Date: 2026-11-09 13:33\n"
+"POT-Creation-Date: 2026-11-14 03:49\n"
+"PO-Revision-Date: 2026-11-14 03:49\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -138,6 +138,13 @@ msgstr "{Player} ist der Welt beigetreten."
 msgctxt ",B7CE1375485DA050D7D7D08EBCEE4429"
 msgid "{Player} has left the game."
 msgstr "{Player} hat die Welt verlassen."
+
+#. Key:	3B9A6E4842C03F5DC5755D9477823BAC
+#. SourceLocation:	/Game/Ash/Core/Components/AC_AshCharakterClient.AC_AshCharakterClient_C:CharakterAnmelden [Script Bytecode]
+#: /Game/Ash/Core/Components/AC_AshCharakterClient.AC_AshCharakterClient_C:CharakterAnmelden [Script Bytecode]
+msgctxt ",3B9A6E4842C03F5DC5755D9477823BAC"
+msgid "Player"
+msgstr "Spieler"
 
 #. Key:	4250F17F4A5F8F89D05C64A53E5173D5
 #. SourceLocation:	/Game/Ash/Core/Components/BPC_LobbyComponent.BPC_LobbyComponent_C:ExecuteUbergraph_BPC_LobbyComponent [Script Bytecode]
@@ -8826,12 +8833,824 @@ msgctxt "ST_AshUI,eq.legs"
 msgid "Legs"
 msgstr "Beine"
 
+#. Key:	fig.age
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.age"
+msgid "Age"
+msgstr "Alter"
+
+#. Key:	fig.appearance
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.appearance"
+msgid "Appearance"
+msgstr "Aussehen"
+
+#. Key:	fig.back
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.back"
+msgid "Back"
+msgstr "Zurück"
+
+#. Key:	fig.beard
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.beard"
+msgid "Beard"
+msgstr "Bart"
+
+#. Key:	fig.beard_color
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.beard_color"
+msgid "Beard color"
+msgstr "Bartfarbe"
+
+#. Key:	fig.brows
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.brows"
+msgid "Brows"
+msgstr "Brauen"
+
+#. Key:	fig.color
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.color"
+msgid "Color"
+msgstr "Farbe"
+
+#. Key:	fig.discard
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.discard"
+msgid "Discard changes?"
+msgstr "Änderungen verwerfen?"
+
+#. Key:	fig.discard_no
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.discard_no"
+msgid "Keep editing"
+msgstr "Weiter bearbeiten"
+
+#. Key:	fig.discard_yes
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.discard_yes"
+msgid "Discard"
+msgstr "Verwerfen"
+
+#. Key:	fig.done
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.done"
+msgid "Done"
+msgstr "Fertig"
+
+#. Key:	fig.eyes
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.eyes"
+msgid "Eyes"
+msgstr "Augen"
+
+#. Key:	fig.face
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.face"
+msgid "Face"
+msgstr "Gesicht"
+
+#. Key:	fig.freckles
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.freckles"
+msgid "Freckles"
+msgstr "Sommersprossen"
+
+#. Key:	fig.full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.full"
+msgid "Full"
+msgstr "Ganz"
+
+#. Key:	fig.grime
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.grime"
+msgid "Grime"
+msgstr "Schmutz"
+
+#. Key:	fig.hair
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.hair"
+msgid "Hair"
+msgstr "Haar"
+
+#. Key:	fig.hair_color
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.hair_color"
+msgid "Hair color"
+msgstr "Haarfarbe"
+
+#. Key:	fig.head
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.head"
+msgid "Head"
+msgstr "Kopf"
+
+#. Key:	fig.hide_clothing
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.hide_clothing"
+msgid "Hide clothing"
+msgstr "Kleidung ausblenden"
+
+#. Key:	fig.random
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.random"
+msgid "Random"
+msgstr "Zufall"
+
+#. Key:	fig.scar
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.scar"
+msgid "Scar"
+msgstr "Narbe"
+
+#. Key:	fig.show_clothing
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.show_clothing"
+msgid "Show clothing"
+msgstr "Kleidung einblenden"
+
+#. Key:	fig.skin
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.skin"
+msgid "Skin"
+msgstr "Haut"
+
+#. Key:	fig.tab_body
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.tab_body"
+msgid "Body"
+msgstr "Körper"
+
+#. Key:	fig.tab_hair
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.tab_hair"
+msgid "Hair"
+msgstr "Haar"
+
+#. Key:	fig.tab_marks
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.tab_marks"
+msgid "Marks"
+msgstr "Zeichen"
+
+#. Key:	fig.tattoo1
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.tattoo1"
+msgid "Tattoo 1"
+msgstr "Tätowierung 1"
+
+#. Key:	fig.tattoo2
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.tattoo2"
+msgid "Tattoo 2"
+msgstr "Tätowierung 2"
+
+#. Key:	fig.tattoo3
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,fig.tattoo3"
+msgid "Tattoo 3"
+msgstr "Tätowierung 3"
+
+#. Key:	figv.alter_alt
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.alter_alt"
+msgid "Old"
+msgstr "Alt"
+
+#. Key:	figv.alter_jung
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.alter_jung"
+msgid "Young"
+msgstr "Jung"
+
+#. Key:	figv.alter_mittel
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.alter_mittel"
+msgid "Middle-aged"
+msgstr "Mittel"
+
+#. Key:	figv.alter_reif
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.alter_reif"
+msgid "Mature"
+msgstr "Reif"
+
+#. Key:	figv.augen_blau
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.augen_blau"
+msgid "Blue"
+msgstr "Blau"
+
+#. Key:	figv.augen_braun
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.augen_braun"
+msgid "Brown"
+msgstr "Braun"
+
+#. Key:	figv.augen_dunkel
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.augen_dunkel"
+msgid "Dark"
+msgstr "Dunkel"
+
+#. Key:	figv.augen_grau
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.augen_grau"
+msgid "Grey"
+msgstr "Grau"
+
+#. Key:	figv.augen_gruen
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.augen_gruen"
+msgid "Green"
+msgstr "Grün"
+
+#. Key:	figv.augen_haselnuss
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.augen_haselnuss"
+msgid "Hazel"
+msgstr "Haselnuss"
+
+#. Key:	figv.bart_curly
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.bart_curly"
+msgid "Curly"
+msgstr "Lockig"
+
+#. Key:	figv.bart_keiner
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.bart_keiner"
+msgid "Shaved"
+msgstr "Rasiert"
+
+#. Key:	figv.bart_kinn
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.bart_kinn"
+msgid "Goatee"
+msgstr "Kinnbart"
+
+#. Key:	figv.bart_kurz
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.bart_kurz"
+msgid "Short"
+msgstr "Kurz"
+
+#. Key:	figv.bart_stoppeln
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.bart_stoppeln"
+msgid "Stubble"
+msgstr "Stoppeln"
+
+#. Key:	figv.bart_voll
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.bart_voll"
+msgid "Full beard"
+msgstr "Vollbart"
+
+#. Key:	figv.brauen_dense
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.brauen_dense"
+msgid "Dense"
+msgstr "Dicht"
+
+#. Key:	figv.brauen_flatthick
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.brauen_flatthick"
+msgid "Thick"
+msgstr "Kräftig"
+
+#. Key:	figv.brauen_shaded
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.brauen_shaded"
+msgid "Fine"
+msgstr "Fein"
+
+#. Key:	figv.haar_balding
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_balding"
+msgid "Balding"
+msgstr "Schütter"
+
+#. Key:	figv.haar_brushcut
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_brushcut"
+msgid "Brush cut"
+msgstr "Bürstenschnitt"
+
+#. Key:	figv.haar_buzzcut
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_buzzcut"
+msgid "Buzz cut"
+msgstr "Stoppeln"
+
+#. Key:	figv.haar_keins
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_keins"
+msgid "Bald"
+msgstr "Kahl"
+
+#. Key:	figv.haar_lang
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_lang"
+msgid "Long"
+msgstr "Lang"
+
+#. Key:	figv.haar_layered
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_layered"
+msgid "Layered"
+msgstr "Halblang"
+
+#. Key:	figv.haar_messy
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_messy"
+msgid "Messy"
+msgstr "Zerzaust"
+
+#. Key:	figv.haar_pulledback
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haar_pulledback"
+msgid "Pulled back"
+msgstr "Zurückgekämmt"
+
+#. Key:	figv.haarfarbe_blond
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_blond"
+msgid "Blond"
+msgstr "Blond"
+
+#. Key:	figv.haarfarbe_braun
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_braun"
+msgid "Brown"
+msgstr "Braun"
+
+#. Key:	figv.haarfarbe_dunkelblond
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_dunkelblond"
+msgid "Dark blond"
+msgstr "Dunkelblond"
+
+#. Key:	figv.haarfarbe_dunkelbraun
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_dunkelbraun"
+msgid "Dark brown"
+msgstr "Dunkelbraun"
+
+#. Key:	figv.haarfarbe_grau
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_grau"
+msgid "Grey"
+msgstr "Grau"
+
+#. Key:	figv.haarfarbe_kastanie
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_kastanie"
+msgid "Chestnut"
+msgstr "Kastanie"
+
+#. Key:	figv.haarfarbe_rot
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_rot"
+msgid "Red"
+msgstr "Rot"
+
+#. Key:	figv.haarfarbe_schwarz
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haarfarbe_schwarz"
+msgid "Black"
+msgstr "Schwarz"
+
+#. Key:	figv.haut_blass
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haut_blass"
+msgid "Pale"
+msgstr "Blass"
+
+#. Key:	figv.haut_braun
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haut_braun"
+msgid "Brown"
+msgstr "Braun"
+
+#. Key:	figv.haut_dunkel
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haut_dunkel"
+msgid "Dark"
+msgstr "Dunkel"
+
+#. Key:	figv.haut_gebraeunt
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haut_gebraeunt"
+msgid "Tanned"
+msgstr "Gebräunt"
+
+#. Key:	figv.haut_hell
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.haut_hell"
+msgid "Fair"
+msgstr "Hell"
+
 #. Key:	figv.haut_mittel
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,figv.haut_mittel"
 msgid "Medium"
 msgstr "Mittel"
+
+#. Key:	figv.kopf_k1
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.kopf_k1"
+msgid "Head 1"
+msgstr "Kopf 1"
+
+#. Key:	figv.kopf_k2
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.kopf_k2"
+msgid "Head 2"
+msgstr "Kopf 2"
+
+#. Key:	figv.kopf_k3
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.kopf_k3"
+msgid "Head 3"
+msgstr "Kopf 3"
+
+#. Key:	figv.kopf_k4
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.kopf_k4"
+msgid "Head 4"
+msgstr "Kopf 4"
+
+#. Key:	figv.narbe_braue
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.narbe_braue"
+msgid "Brow"
+msgstr "Braue"
+
+#. Key:	figv.narbe_keine
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.narbe_keine"
+msgid "None"
+msgstr "Keine"
+
+#. Key:	figv.narbe_lippe
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.narbe_lippe"
+msgid "Lip"
+msgstr "Lippe"
+
+#. Key:	figv.narbe_wange
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.narbe_wange"
+msgid "Cheek"
+msgstr "Wange"
+
+#. Key:	figv.schmutz_leicht
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.schmutz_leicht"
+msgid "Light"
+msgstr "Leicht"
+
+#. Key:	figv.schmutz_sauber
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.schmutz_sauber"
+msgid "Clean"
+msgstr "Sauber"
+
+#. Key:	figv.schmutz_stark
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.schmutz_stark"
+msgid "Heavy"
+msgstr "Stark"
+
+#. Key:	figv.sommersprossen_keine
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.sommersprossen_keine"
+msgid "None"
+msgstr "Keine"
+
+#. Key:	figv.sommersprossen_leicht
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.sommersprossen_leicht"
+msgid "Light"
+msgstr "Leicht"
+
+#. Key:	figv.sommersprossen_stark
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.sommersprossen_stark"
+msgid "Strong"
+msgstr "Stark"
+
+#. Key:	figv.taetowierung_aermelbeide
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_aermelbeide"
+msgid "Both sleeves"
+msgstr "Beide Ärmel"
+
+#. Key:	figv.taetowierung_aermellinks
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_aermellinks"
+msgid "Left sleeve"
+msgstr "Ärmel links"
+
+#. Key:	figv.taetowierung_aermelrechts
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_aermelrechts"
+msgid "Right sleeve"
+msgstr "Ärmel rechts"
+
+#. Key:	figv.taetowierung_armbaender
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_armbaender"
+msgid "Arm bands"
+msgstr "Armbänder"
+
+#. Key:	figv.taetowierung_bartrunen
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_bartrunen"
+msgid "Jaw runes"
+msgstr "Kieferrunen"
+
+#. Key:	figv.taetowierung_brustknoten
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_brustknoten"
+msgid "Chest knot"
+msgstr "Brustknoten"
+
+#. Key:	figv.taetowierung_brustrabe
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_brustrabe"
+msgid "Chest raven"
+msgstr "Brust-Rabe"
+
+#. Key:	figv.taetowierung_hals
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_hals"
+msgid "Neck knot"
+msgstr "Halsknoten"
+
+#. Key:	figv.taetowierung_keine
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_keine"
+msgid "None"
+msgstr "Keine"
+
+#. Key:	figv.taetowierung_kinn
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_kinn"
+msgid "Chin runes"
+msgstr "Kinnrunen"
+
+#. Key:	figv.taetowierung_krieger
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_krieger"
+msgid "Warrior"
+msgstr "Krieger"
+
+#. Key:	figv.taetowierung_kriegsbemalung
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_kriegsbemalung"
+msgid "War paint"
+msgstr "Kriegsbemalung"
+
+#. Key:	figv.taetowierung_rabe
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_rabe"
+msgid "Raven wing"
+msgstr "Rabenschwinge"
+
+#. Key:	figv.taetowierung_rippen
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_rippen"
+msgid "Rib runes"
+msgstr "Rippenrunen"
+
+#. Key:	figv.taetowierung_runenaermel
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_runenaermel"
+msgid "Rune sleeves"
+msgstr "Runenärmel"
+
+#. Key:	figv.taetowierung_runenganz
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_runenganz"
+msgid "Rune lines (full)"
+msgstr "Runenlinien (ganz)"
+
+#. Key:	figv.taetowierung_runenkreis
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_runenkreis"
+msgid "Rune circle"
+msgstr "Runenkreis"
+
+#. Key:	figv.taetowierung_schlaefen
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_schlaefen"
+msgid "Temple knots"
+msgstr "Schläfenknoten"
+
+#. Key:	figv.taetowierung_schulter
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_schulter"
+msgid "Shoulder runes"
+msgstr "Schulterrunen"
+
+#. Key:	figv.taetowierung_stirn
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_stirn"
+msgid "Brow knot"
+msgstr "Stirnknoten"
+
+#. Key:	figv.taetowierung_triskele
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_triskele"
+msgid "Spiral"
+msgstr "Spirale"
+
+#. Key:	figv.taetowierung_waid
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_waid"
+msgid "Woad stripe"
+msgstr "Waidstreifen"
+
+#. Key:	figv.taetowierung_wange
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_wange"
+msgid "Claws"
+msgstr "Krallen"
+
+#. Key:	figv.taetowierung_weltenbaum
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.taetowierung_weltenbaum"
+msgid "World tree (back)"
+msgstr "Weltenbaum (Rücken)"
+
+#. Key:	figv.tattoo_asche
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_asche"
+msgid "Ash grey"
+msgstr "Aschgrau"
+
+#. Key:	figv.tattoo_erde
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_erde"
+msgid "Earth brown"
+msgstr "Erdbraun"
+
+#. Key:	figv.tattoo_moos
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_moos"
+msgid "Moss green"
+msgstr "Moosgrün"
+
+#. Key:	figv.tattoo_ocker
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_ocker"
+msgid "Ochre"
+msgstr "Ocker"
+
+#. Key:	figv.tattoo_roetel
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_roetel"
+msgid "Red ochre"
+msgstr "Rötel"
+
+#. Key:	figv.tattoo_schwarz
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_schwarz"
+msgid "Black"
+msgstr "Schwarz"
+
+#. Key:	figv.tattoo_tinte
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_tinte"
+msgid "Ink"
+msgstr "Tinte"
+
+#. Key:	figv.tattoo_waid
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,figv.tattoo_waid"
+msgid "Woad blue"
+msgstr "Waidblau"
 
 #. Key:	fire.click_fuel_to_add_a
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9085,6 +9904,846 @@ msgctxt "ST_AshUI,help.repairing"
 msgid "Repairing"
 msgstr "Reparieren"
 
+#. Key:	hm.ap.name
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ap.name"
+msgid "Name"
+msgstr "Name"
+
+#. Key:	hm.ap.name_hint
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ap.name_hint"
+msgid "Character name"
+msgstr "Name des Charakters"
+
+#. Key:	hm.b.ask
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.ask"
+msgid "World and {0} go back to this backup. Everything after {1} is lost."
+msgstr "Welt und {0} gehen auf diese Sicherung zurück. Alles nach {1} geht verloren."
+
+#. Key:	hm.b.ask_title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.ask_title"
+msgid "Restore"
+msgstr "Zurückholen"
+
+#. Key:	hm.b.auto
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.auto"
+msgid "Automatic"
+msgstr "Automatisch"
+
+#. Key:	hm.b.char
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.char"
+msgid "{0} in this backup"
+msgstr "{0} in dieser Sicherung"
+
+#. Key:	hm.b.empty
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.empty"
+msgid "No backups yet."
+msgstr "Noch keine Sicherung."
+
+#. Key:	hm.b.line
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.line"
+msgid "{0} · Day {1}, {2}"
+msgstr "{0} · Tag {1}, {2}"
+
+#. Key:	hm.b.lost
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.lost"
+msgid "Lost in this world"
+msgstr "In dieser Welt verloren"
+
+#. Key:	hm.b.lost_after
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.lost_after"
+msgid "Everything after {0}"
+msgstr "Alles nach {0}"
+
+#. Key:	hm.b.named
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.named"
+msgid "Named"
+msgstr "Benannt"
+
+#. Key:	hm.b.restore
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.restore"
+msgid "Restore"
+msgstr "Zurückholen"
+
+#. Key:	hm.b.today
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.today"
+msgid "Today {0}"
+msgstr "Heute {0}"
+
+#. Key:	hm.b.yesterday
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.yesterday"
+msgid "Yesterday {0}"
+msgstr "Gestern {0}"
+
+#. Key:	hm.back
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.back"
+msgid "Back"
+msgstr "Zurück"
+
+#. Key:	hm.backups
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.backups"
+msgid "Backups"
+msgstr "Sicherungen"
+
+#. Key:	hm.c.anyway
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.anyway"
+msgid "Join anyway"
+msgstr "Trotzdem beitreten"
+
+#. Key:	hm.c.bring_none
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.bring_none"
+msgid "Nothing"
+msgstr "Nichts"
+
+#. Key:	hm.c.empty
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.empty"
+msgid "No friend is online."
+msgstr "Kein Freund ist online."
+
+#. Key:	hm.c.fresh
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.fresh"
+msgid "You start with a new character in this world."
+msgstr "Du beginnst in dieser Welt mit einem neuen Charakter."
+
+#. Key:	hm.c.host_line
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.host_line"
+msgid "Host {0} · Day {1}"
+msgstr "Gastgeber {0} · Tag {1}"
+
+#. Key:	hm.c.join
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.join"
+msgid "Join"
+msgstr "Beitreten"
+
+#. Key:	hm.c.join_as
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.join_as"
+msgid "Join as {0}"
+msgstr "Als {0} beitreten"
+
+#. Key:	hm.c.more
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.more"
+msgid "and {0} more"
+msgstr "und {0} weitere"
+
+#. Key:	hm.c.no_worlds
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.no_worlds"
+msgid "No open world found."
+msgstr "Keine offene Welt gefunden."
+
+#. Key:	hm.c.pick
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.pick"
+msgid "Pick a world on the left to see what comes with you."
+msgstr "Wähle links eine Welt, dann siehst du, was mitkommt."
+
+#. Key:	hm.c.row_inv
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.row_inv"
+msgid "Invitation from {0} · {1} of {2} players"
+msgstr "Einladung von {0} · {1} von {2} Spielern"
+
+#. Key:	hm.c.row_line
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.row_line"
+msgid "Host {0} · {1} of {2} players"
+msgstr "Gastgeber {0} · {1} von {2} Spielern"
+
+#. Key:	hm.c.stays
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.stays"
+msgid "Stays in {0}"
+msgstr "Bleibt in {0}"
+
+#. Key:	hm.c.stays_label
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.stays_label"
+msgid "Stays behind"
+msgstr "Bleibt zurück"
+
+#. Key:	hm.c.stays_none
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.stays_none"
+msgid "Nothing stays behind"
+msgstr "Nichts bleibt zurück"
+
+#. Key:	hm.c.title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.title"
+msgid "Join a World"
+msgstr "Welt beitreten"
+
+#. Key:	hm.c.warn
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.warn"
+msgid "{0} will not come with you. They stay in {1}. Store them in a chest first if you want them safe."
+msgstr "{0} kommt nicht mit. Es bleibt in {1}. Lege es vorher in eine Kiste, wenn es sicher sein soll."
+
+#. Key:	hm.c.warn_title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.warn_title"
+msgid "Leaving things behind"
+msgstr "Etwas bleibt zurück"
+
+#. Key:	hm.c.you_bring
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.you_bring"
+msgid "You bring"
+msgstr "Du bringst mit"
+
+#. Key:	hm.c.you_bring_all
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.you_bring_all"
+msgid "Everything you carry"
+msgstr "Alles, was du trägst"
+
+#. Key:	hm.c.you_bring_gear
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.you_bring_gear"
+msgid "Your gear, level and skills"
+msgstr "Deine Ausrüstung, Stufe und dein Können"
+
+#. Key:	hm.c.yours
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.c.yours"
+msgid "Your character in this world: Level {0}"
+msgstr "Dein Charakter in dieser Welt: Stufe {0}"
+
+#. Key:	hm.cancel
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.cancel"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#. Key:	hm.ch.appearance
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.appearance"
+msgid "Appearance"
+msgstr "Aussehen"
+
+#. Key:	hm.ch.carries
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.carries"
+msgid "Carries"
+msgstr "Trägt"
+
+#. Key:	hm.ch.choose
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.choose"
+msgid "Choose"
+msgstr "Wählen"
+
+#. Key:	hm.ch.del_ask
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.del_ask"
+msgid "Delete {0}? The file is set aside, not erased."
+msgstr "{0} löschen? Die Datei wird beiseitegelegt, nicht gelöscht."
+
+#. Key:	hm.ch.del_title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.del_title"
+msgid "Delete"
+msgstr "Löschen"
+
+#. Key:	hm.ch.delete
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.delete"
+msgid "Delete"
+msgstr "Löschen"
+
+#. Key:	hm.ch.empty
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.empty"
+msgid "No character yet."
+msgstr "Noch kein Charakter."
+
+#. Key:	hm.ch.last
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.last"
+msgid "Last in {0} · {1} h played"
+msgstr "Zuletzt in {0} · {1} h gespielt"
+
+#. Key:	hm.ch.lastworld
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.lastworld"
+msgid "Last world"
+msgstr "Letzte Welt"
+
+#. Key:	hm.ch.level
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.level"
+msgid "Level {0}"
+msgstr "Stufe {0}"
+
+#. Key:	hm.ch.level_played
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.level_played"
+msgid "Level {0} · {1} h played"
+msgstr "Stufe {0} · {1} h gespielt"
+
+#. Key:	hm.ch.max
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.max"
+msgid "You can keep up to {0} characters. Delete one first."
+msgstr "Du kannst höchstens {0} Charaktere behalten. Lösche zuerst einen."
+
+#. Key:	hm.ch.new
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.new"
+msgid "New Character"
+msgstr "Neuer Charakter"
+
+#. Key:	hm.ch.nogear
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.nogear"
+msgid "Nothing worn or carried."
+msgstr "Nichts am Körper."
+
+#. Key:	hm.ch.noskills
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.noskills"
+msgid "No skills yet."
+msgstr "Noch kein Können."
+
+#. Key:	hm.ch.noworld
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.noworld"
+msgid "Not played yet."
+msgstr "Noch nicht gespielt."
+
+#. Key:	hm.ch.one
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.one"
+msgid "Character"
+msgstr "Charakter"
+
+#. Key:	hm.ch.skills
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.skills"
+msgid "Skills"
+msgstr "Können"
+
+#. Key:	hm.ch.skills_line
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.skills_line"
+msgid "Survivor {0} · Agility {1} · Power {2}"
+msgstr "Überleben {0} · Gewandtheit {1} · Kraft {2}"
+
+#. Key:	hm.ch.unnamed
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.unnamed"
+msgid "New character"
+msgstr "Neuer Charakter"
+
+#. Key:	hm.characters
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.characters"
+msgid "Characters"
+msgstr "Charaktere"
+
+#. Key:	hm.config
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.config"
+msgid "Configuration"
+msgstr "Einstellungen"
+
+#. Key:	hm.continue
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.continue"
+msgid "Continue"
+msgstr "Weiterspielen"
+
+#. Key:	hm.continue_none
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.continue_none"
+msgid "no saved game"
+msgstr "kein Spielstand"
+
+#. Key:	hm.continue_sub
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.continue_sub"
+msgid "{0} · {1} · Day {2}, {3}"
+msgstr "{0} · {1} · Tag {2}, {3}"
+
+#. Key:	hm.continue_sub_nochar
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.continue_sub_nochar"
+msgid "{1} · Day {2}, {3}"
+msgstr "{1} · Tag {2}, {3}"
+
+#. Key:	hm.coop
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.coop"
+msgid "Join Co-op"
+msgstr "Koop beitreten"
+
+#. Key:	hm.cp.not_ready
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.cp.not_ready"
+msgid "not ready yet"
+msgstr "noch nicht bereit"
+
+#. Key:	hm.day_time
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.day_time"
+msgid "Day {0}, {1}"
+msgstr "Tag {0}, {1}"
+
+#. Key:	hm.landing.continue
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.landing.continue"
+msgid "Click to continue"
+msgstr "Klicke, um fortzufahren"
+
+#. Key:	hm.landing.title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.landing.title"
+msgid "ASH"
+msgstr "ASH"
+
+#. Key:	hm.mark.code
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.mark.code"
+msgid "Code"
+msgstr "Code"
+
+#. Key:	hm.mark.everyone
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.mark.everyone"
+msgid "Everyone"
+msgstr "Alle"
+
+#. Key:	hm.mark.friends
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.mark.friends"
+msgid "Friends"
+msgstr "Freunde"
+
+#. Key:	hm.mark.solo
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.mark.solo"
+msgid "Solo"
+msgstr "Allein"
+
+#. Key:	hm.no
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.no"
+msgid "No"
+msgstr "Nein"
+
+#. Key:	hm.no_char
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.no_char"
+msgid "Choose a character first."
+msgstr "Wähle zuerst einen Charakter."
+
+#. Key:	hm.nw.change
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.change"
+msgid "World settings"
+msgstr "Welt-Einstellungen"
+
+#. Key:	hm.nw.create
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.create"
+msgid "Create"
+msgstr "Anlegen"
+
+#. Key:	hm.nw.err_dup
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.err_dup"
+msgid "A world with this name already exists."
+msgstr "Eine Welt mit diesem Namen gibt es schon."
+
+#. Key:	hm.nw.err_empty
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.err_empty"
+msgid "Give the world a name."
+msgstr "Gib der Welt einen Namen."
+
+#. Key:	hm.nw.hint
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.hint"
+msgid "Name of the new world"
+msgstr "Name der neuen Welt"
+
+#. Key:	hm.nw.name
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.name"
+msgid "World name"
+msgstr "Weltname"
+
+#. Key:	hm.nw.name_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.name_desc"
+msgid "Shown in your world list and to everyone who joins."
+msgstr "Steht in deiner Weltliste und bei allen, die beitreten."
+
+#. Key:	hm.nw.other
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.other"
+msgid "Other choices"
+msgstr "Andere Möglichkeiten"
+
+#. Key:	hm.nw.save
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.save"
+msgid "Save"
+msgstr "Speichern"
+
+#. Key:	hm.nw.who
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.nw.who"
+msgid "Who may join"
+msgstr "Wer beitreten darf"
+
+#. Key:	hm.offline
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.offline"
+msgid "{0} is offline"
+msgstr "{0} ist nicht erreichbar"
+
+#. Key:	hm.quit
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.quit"
+msgid "Quit"
+msgstr "Beenden"
+
+#. Key:	hm.settings
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.settings"
+msgid "Settings"
+msgstr "Einstellungen"
+
+#. Key:	hm.travel.all
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.travel.all"
+msgid "Everything"
+msgstr "Alles"
+
+#. Key:	hm.travel.all_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.travel.all_desc"
+msgid "For friends who trust each other"
+msgstr "Für Freunde, die einander vertrauen"
+
+#. Key:	hm.travel.gear
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.travel.gear"
+msgid "Gear and skills"
+msgstr "Ausrüstung und Können"
+
+#. Key:	hm.travel.gear_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.travel.gear_desc"
+msgid "Weapons, armor, tools and skills travel with a character. Supplies stay in the world where they were gathered."
+msgstr "Waffen, Rüstung, Werkzeug und Können reisen mit dem Charakter. Vorräte bleiben in der Welt, in der sie gesammelt wurden."
+
+#. Key:	hm.travel.world
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.travel.world"
+msgid "World characters only"
+msgstr "Nur Welt-Charaktere"
+
+#. Key:	hm.travel.world_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.travel.world_desc"
+msgid "Everyone starts fresh here"
+msgstr "Hier fängt jeder neu an"
+
+#. Key:	hm.version.mismatch
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.version.mismatch"
+msgid "This world runs a different version of the game. Update both games to the same version."
+msgstr "Diese Welt läuft mit einer anderen Spielversion. Aktualisiert beide Spiele auf dieselbe Version."
+
+#. Key:	hm.version.title
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.version.title"
+msgid "Game version"
+msgstr "Spielversion"
+
+#. Key:	hm.w.backup
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.backup"
+msgid "Last backup"
+msgstr "Letzte Sicherung"
+
+#. Key:	hm.w.empty
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.empty"
+msgid "No world yet."
+msgstr "Noch keine Welt."
+
+#. Key:	hm.w.enter
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.enter"
+msgid "Enter"
+msgstr "Betreten"
+
+#. Key:	hm.w.enter_as
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.enter_as"
+msgid "Enter as {0}"
+msgstr "Als {0} betreten"
+
+#. Key:	hm.w.guests
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.guests"
+msgid "Guests may bring"
+msgstr "Gäste dürfen mitbringen"
+
+#. Key:	hm.w.left
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.left"
+msgid "{0} left here"
+msgstr "{0} ließ hier zurück"
+
+#. Key:	hm.w.line
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.line"
+msgid "Day {0} · played {1}"
+msgstr "Tag {0} · gespielt {1}"
+
+#. Key:	hm.w.line2
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.line2"
+msgid "Day {0} · {2} · played {1}"
+msgstr "Tag {0} · {2} · gespielt {1}"
+
+#. Key:	hm.w.max
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.max"
+msgid "You can keep up to {0} worlds. Delete one first."
+msgstr "Du kannst höchstens {0} Welten behalten. Lösche zuerst eine."
+
+#. Key:	hm.w.new
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.new"
+msgid "New World"
+msgstr "Neue Welt"
+
+#. Key:	hm.w.nobackup
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.nobackup"
+msgid "No backup yet."
+msgstr "Noch keine Sicherung."
+
+#. Key:	hm.w.nothing
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.nothing"
+msgid "nothing"
+msgstr "nichts"
+
+#. Key:	hm.w.playtime
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.playtime"
+msgid "Playtime"
+msgstr "Spielzeit"
+
+#. Key:	hm.who.code
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.code"
+msgid "Code"
+msgstr "Code"
+
+#. Key:	hm.who.code_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.code_desc"
+msgid "Hidden from Open Worlds. Join only with the world's code."
+msgstr "Nicht in den Offenen Welten. Beitritt nur mit dem Code der Welt."
+
+#. Key:	hm.who.everyone
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.everyone"
+msgid "Everyone"
+msgstr "Alle"
+
+#. Key:	hm.who.everyone_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.everyone_desc"
+msgid "Anyone can join through Open Worlds."
+msgstr "Jeder kann über Offene Welten beitreten."
+
+#. Key:	hm.who.friends
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.friends"
+msgid "Friends"
+msgstr "Freunde"
+
+#. Key:	hm.who.friends_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.friends_desc"
+msgid "Only friends can join."
+msgstr "Nur Freunde können beitreten."
+
+#. Key:	hm.who.nobody
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.nobody"
+msgid "Nobody"
+msgstr "Niemand"
+
+#. Key:	hm.who.nobody_desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.who.nobody_desc"
+msgid "Solo play. You can open the world later."
+msgstr "Allein spielen. Die Welt lässt sich später öffnen."
+
+#. Key:	hm.worlds
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.worlds"
+msgid "Worlds"
+msgstr "Welten"
+
+#. Key:	hm.yes
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.yes"
+msgid "Yes"
+msgstr "Ja"
+
 #. Key:	host.day
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -9231,6 +10890,13 @@ msgstr "Episch /"
 msgctxt "ST_AshUI,inv.legendary"
 msgid "Legendary /"
 msgstr "Legendär /"
+
+#. Key:	inv.nearby_none
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.nearby_none"
+msgid "Nothing nearby"
+msgstr "Nichts in der Nähe"
 
 #. Key:	inv.neck
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -13572,6 +15238,20 @@ msgctxt "ST_AshUI,pause.at_the_chest"
 msgid "At the chest"
 msgstr "An der Kiste"
 
+#. Key:	pause.backup
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,pause.backup"
+msgid "Create backup"
+msgstr "Sicherung anlegen"
+
+#. Key:	pause.backup_saved
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,pause.backup_saved"
+msgid "saved · {0}"
+msgstr "gesichert · {0}"
+
 #. Key:	pause.confirm
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -13998,6 +15678,13 @@ msgstr "Immer"
 msgctxt "ST_AshUI,settings.anti_aliasing"
 msgid "Anti-aliasing"
 msgstr "Kantenglättung"
+
+#. Key:	settings.apply
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,settings.apply"
+msgid "Apply"
+msgstr "Übernehmen"
 
 #. Key:	settings.ash
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -14825,6 +16512,27 @@ msgctxt "ST_AshUI,shop.your_coins_after"
 msgid "Your coins after:"
 msgstr "Deine Münzen danach:"
 
+#. Key:	speicher.char_duplicate
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,speicher.char_duplicate"
+msgid "This character is already in this world."
+msgstr "Dieser Charakter ist schon in dieser Welt."
+
+#. Key:	speicher.char_unreadable
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,speicher.char_unreadable"
+msgid "Character file could not be read. It was left untouched."
+msgstr "Charakter-Datei konnte nicht gelesen werden. Sie blieb unverändert."
+
+#. Key:	speicher.pack_full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,speicher.pack_full"
+msgid "Your pack was full. The rest lies in a bag at your feet."
+msgstr "Dein Rucksack war voll. Der Rest liegt in einem Beutel zu deinen Füßen."
+
 #. Key:	src:.338 Lapua Magnum Ammunition
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15603,6 +17311,13 @@ msgctxt "ST_AshUI,src:Accuracy of light on surfaces."
 msgid "Accuracy of light on surfaces."
 msgstr "Genauigkeit von Licht auf Oberflächen."
 
+#. Key:	src:Accuracy of light on surfaces. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Accuracy of light on surfaces. Takes effect after Apply."
+msgid "Accuracy of light on surfaces. Takes effect after Apply."
+msgstr "Genauigkeit von Licht auf Oberflächen. Wirkt nach Apply."
+
 #. Key:	src:Accuracy of light on surfaces. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16009,6 +17724,13 @@ msgctxt "ST_AshUI,src:Blows\\, footsteps\\, tools."
 msgid "Blows, footsteps, tools."
 msgstr "Schläge, Schritte, Werkzeuge."
 
+#. Key:	src:Blows, footsteps, tools. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Blows\\, footsteps\\, tools. Takes effect after Apply."
+msgid "Blows, footsteps, tools. Takes effect after Apply."
+msgstr "Schläge, Schritte, Werkzeuge. Wirkt nach Apply."
+
 #. Key:	src:Blows, footsteps, tools. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16309,6 +18031,13 @@ msgstr "Kamerawackeln"
 msgctxt "ST_AshUI,src:Camera shake on hits\\, jumps and landings."
 msgid "Camera shake on hits, jumps and landings."
 msgstr "Wackeln der Kamera bei Treffern, Sprüngen und Landungen."
+
+#. Key:	src:Camera shake on hits, jumps and landings. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Camera shake on hits\\, jumps and landings. Takes effect after Apply."
+msgid "Camera shake on hits, jumps and landings. Takes effect after Apply."
+msgstr "Wackeln der Kamera bei Treffern, Sprüngen und Landungen. Wirkt nach Apply."
 
 #. Key:	src:Camera shake on hits, jumps and landings. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16772,6 +18501,13 @@ msgctxt "ST_AshUI,src:Compass at the top edge with camp\\, players and objective
 msgid "Compass at the top edge with camp, players and objectives. Saved; takes effect in game with the HUD rework."
 msgstr "Kompass am oberen Rand mit Lager, Mitspielern und Zielen. Gespeichert; im Spiel wirkt es mit dem HUD-Umbau."
 
+#. Key:	src:Compass at the top edge with camp, players and objectives. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Compass at the top edge with camp\\, players and objectives. Takes effect after Apply."
+msgid "Compass at the top edge with camp, players and objectives. Takes effect after Apply."
+msgstr "Kompass am oberen Rand mit Lager, Mitspielern und Zielen. Wirkt nach Apply."
+
 #. Key:	src:Complete trade
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -16955,18 +18691,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "Herstellen"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
+msgstr "Herstellen"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -17188,6 +18924,13 @@ msgstr "Sorgsam gesammelte Pflanzenfasern. Gut für Garn, Stoff oder Seil."
 msgctxt "ST_AshUI,src:Density and range of grass and bushes."
 msgid "Density and range of grass and bushes."
 msgstr "Dichte und Reichweite von Gras und Büschen."
+
+#. Key:	src:Density and range of grass and bushes. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Density and range of grass and bushes. Takes effect after Apply."
+msgid "Density and range of grass and bushes. Takes effect after Apply."
+msgstr "Dichte und Reichweite von Gras und Büschen. Wirkt nach Apply."
 
 #. Key:	src:Density and range of grass and bushes. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17486,6 +19229,13 @@ msgctxt "ST_AshUI,src:Field of view behind the character\\, in degrees."
 msgid "Field of view behind the character, in degrees."
 msgstr "Wie weit die Kamera hinter der Figur sieht, in Grad."
 
+#. Key:	src:Field of view behind the character, in degrees. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Field of view behind the character\\, in degrees. Takes effect after Apply."
+msgid "Field of view behind the character, in degrees. Takes effect after Apply."
+msgstr "Wie weit die Kamera hinter der Figur sieht, in Grad. Wirkt nach Apply."
+
 #. Key:	src:Field of view behind the character, in degrees. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17499,6 +19249,13 @@ msgstr "Wie weit die Kamera hinter der Figur sieht, in Grad. Wirkt sofort."
 msgctxt "ST_AshUI,src:Field of view in first person\\, in degrees."
 msgid "Field of view in first person, in degrees."
 msgstr "Wie weit du in der Ich-Sicht siehst, in Grad."
+
+#. Key:	src:Field of view in first person, in degrees. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Field of view in first person\\, in degrees. Takes effect after Apply."
+msgid "Field of view in first person, in degrees. Takes effect after Apply."
+msgstr "Wie weit du in der Ich-Sicht siehst, in Grad. Wirkt nach Apply."
 
 #. Key:	src:Field of view in first person, in degrees. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17527,6 +19284,13 @@ msgstr "Schussfolge: –"
 msgctxt "ST_AshUI,src:Fire\\, sparks\\, dust and other particles."
 msgid "Fire, sparks, dust and other particles."
 msgstr "Feuer, Funken, Staub und andere Teilchen."
+
+#. Key:	src:Fire, sparks, dust and other particles. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Fire\\, sparks\\, dust and other particles. Takes effect after Apply."
+msgid "Fire, sparks, dust and other particles. Takes effect after Apply."
+msgstr "Feuer, Funken, Staub und andere Teilchen. Wirkt nach Apply."
 
 #. Key:	src:Fire, sparks, dust and other particles. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17731,6 +19495,13 @@ msgctxt "ST_AshUI,src:Fullscreen"
 msgid "Fullscreen"
 msgstr "Vollbild"
 
+#. Key:	src:Fullscreen, window or borderless window at screen size. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Fullscreen\\, window or borderless window at screen size. Takes effect after Apply."
+msgid "Fullscreen, window or borderless window at screen size. Takes effect after Apply."
+msgstr "Vollbild, eigenes Fenster oder randloses Fenster in Bildschirmgröße. Wirkt nach Apply."
+
 #. Key:	src:Fullscreen, window or borderless window at screen size. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17758,6 +19529,13 @@ msgstr "Spiel"
 msgctxt "ST_AshUI,src:Game keeps running"
 msgid "Game keeps running"
 msgstr "Spiel läuft weiter"
+
+#. Key:	src:Game resolution in pixels. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Game resolution in pixels. Takes effect after Apply."
+msgid "Game resolution in pixels. Takes effect after Apply."
+msgstr "Bildpunkte des Spiels. Wirkt nach Apply."
 
 #. Key:	src:Game resolution in pixels. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18132,6 +19910,13 @@ msgctxt "ST_AshUI,src:How far objects and shadows are drawn in the distance."
 msgid "How far objects and shadows are drawn in the distance."
 msgstr "Wie weit Dinge und Schatten in der Ferne gezeichnet werden."
 
+#. Key:	src:How far objects and shadows are drawn in the distance. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:How far objects and shadows are drawn in the distance. Takes effect after Apply."
+msgid "How far objects and shadows are drawn in the distance. Takes effect after Apply."
+msgstr "Wie weit Dinge und Schatten in der Ferne gezeichnet werden. Wirkt nach Apply."
+
 #. Key:	src:How far objects and shadows are drawn in the distance. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18146,6 +19931,13 @@ msgctxt "ST_AshUI,src:How fast the camera turns while aiming."
 msgid "How fast the camera turns while aiming."
 msgstr "Wie schnell sich die Kamera beim Zielen dreht."
 
+#. Key:	src:How fast the camera turns while aiming. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:How fast the camera turns while aiming. Takes effect after Apply."
+msgid "How fast the camera turns while aiming. Takes effect after Apply."
+msgstr "Wie schnell sich die Kamera beim Zielen dreht. Wirkt nach Apply."
+
 #. Key:	src:How fast the camera turns while aiming. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18159,6 +19951,13 @@ msgstr "Wie schnell sich die Kamera beim Zielen dreht. Wirkt sofort."
 msgctxt "ST_AshUI,src:How fast the camera turns with the mouse."
 msgid "How fast the camera turns with the mouse."
 msgstr "Wie schnell sich die Kamera mit der Maus dreht."
+
+#. Key:	src:How fast the camera turns with the mouse. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:How fast the camera turns with the mouse. Takes effect after Apply."
+msgid "How fast the camera turns with the mouse. Takes effect after Apply."
+msgstr "Wie schnell sich die Kamera mit der Maus dreht. Wirkt nach Apply."
 
 #. Key:	src:How fast the camera turns with the mouse. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18250,6 +20049,13 @@ msgstr "Hunger"
 msgctxt "ST_AshUI,src:Image effects such as blur\\, bloom and colour grading."
 msgid "Image effects such as blur, bloom and colour grading."
 msgstr "Bildeffekte wie Unschärfe, Leuchten und Farbstimmung."
+
+#. Key:	src:Image effects such as blur, bloom and colour grading. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Image effects such as blur\\, bloom and colour grading. Takes effect after Apply."
+msgid "Image effects such as blur, bloom and colour grading. Takes effect after Apply."
+msgstr "Bildeffekte wie Unschärfe, Leuchten und Farbstimmung. Wirkt nach Apply."
 
 #. Key:	src:Image effects such as blur, bloom and colour grading. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18370,6 +20176,13 @@ msgstr "Sprache der Oberfläche."
 msgctxt "ST_AshUI,src:Interface language. Takes effect after a restart."
 msgid "Interface language. Takes effect after a restart."
 msgstr "Sprache der Oberfläche. Wirkt nach einem Neustart."
+
+#. Key:	src:Interface language. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Interface language. Takes effect after Apply."
+msgid "Interface language. Takes effect after Apply."
+msgstr "Sprache der Oberfläche. Wirkt nach Apply."
 
 #. Key:	src:Interface language. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18765,6 +20578,13 @@ msgctxt "ST_AshUI,src:Light bouncing off walls and floor. Off saves a lot of per
 msgid "Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker."
 msgstr "Licht, das von Wänden und Boden zurückstrahlt. Aus spart viel Leistung, Innenräume werden dunkler."
 
+#. Key:	src:Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect after Apply."
+msgid "Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect after Apply."
+msgstr "Licht, das von Wänden und Boden zurückstrahlt. Aus spart viel Leistung, Innenräume werden dunkler. Wirkt nach Apply."
+
 #. Key:	src:Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18968,6 +20788,13 @@ msgctxt "ST_AshUI,src:Master"
 msgid "Master"
 msgstr "Gesamt"
 
+#. Key:	src:Matches the frame rate to the display and prevents tearing. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Matches the frame rate to the display and prevents tearing. Takes effect after Apply."
+msgid "Matches the frame rate to the display and prevents tearing. Takes effect after Apply."
+msgstr "Gleicht die Bildrate an den Bildschirm an und verhindert Risse im Bild. Wirkt nach Apply."
+
 #. Key:	src:Matches the frame rate to the display and prevents tearing. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18981,6 +20808,13 @@ msgstr "Gleicht die Bildrate an den Bildschirm an und verhindert Risse im Bild. 
 msgctxt "ST_AshUI,src:Material"
 msgid "Material"
 msgstr "Material"
+
+#. Key:	src:Maximum frames per second. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Maximum frames per second. Takes effect after Apply."
+msgid "Maximum frames per second. Takes effect after Apply."
+msgstr "Höchstzahl der Bilder je Sekunde. Wirkt nach Apply."
 
 #. Key:	src:Maximum frames per second. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19401,6 +21235,13 @@ msgstr "Musik"
 msgctxt "ST_AshUI,src:Music volume."
 msgid "Music volume."
 msgstr "Lautstärke der Musik."
+
+#. Key:	src:Music volume. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Music volume. Takes effect after Apply."
+msgid "Music volume. Takes effect after Apply."
+msgstr "Lautstärke der Musik. Wirkt nach Apply."
 
 #. Key:	src:Music volume. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20948,6 +22789,13 @@ msgctxt "ST_AshUI,src:Sharpness and range of shadows."
 msgid "Sharpness and range of shadows."
 msgstr "Schärfe und Reichweite der Schatten."
 
+#. Key:	src:Sharpness and range of shadows. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Sharpness and range of shadows. Takes effect after Apply."
+msgid "Sharpness and range of shadows. Takes effect after Apply."
+msgstr "Schärfe und Reichweite der Schatten. Wirkt nach Apply."
+
 #. Key:	src:Sharpness and range of shadows. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21104,6 +22952,13 @@ msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer."
 msgctxt "ST_AshUI,src:Shows values like 86 / 100 next to health and stamina. Saved; takes effect in game with the HUD rework."
 msgid "Shows values like 86 / 100 next to health and stamina. Saved; takes effect in game with the HUD rework."
 msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer. Gespeichert; im Spiel wirkt es mit dem HUD-Umbau."
+
+#. Key:	src:Shows values like 86 / 100 next to health and stamina. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Shows values like 86 / 100 next to health and stamina. Takes effect after Apply."
+msgid "Shows values like 86 / 100 next to health and stamina. Takes effect after Apply."
+msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer. Wirkt nach Apply."
 
 #. Key:	src:Shredded Corn
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21329,6 +23184,13 @@ msgctxt "ST_AshUI,src:Smooths jagged edges."
 msgid "Smooths jagged edges."
 msgstr "Glättet treppige Kanten."
 
+#. Key:	src:Smooths jagged edges. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Smooths jagged edges. Takes effect after Apply."
+msgid "Smooths jagged edges. Takes effect after Apply."
+msgstr "Glättet treppige Kanten. Wirkt nach Apply."
+
 #. Key:	src:Smooths jagged edges. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21447,6 +23309,13 @@ msgstr "Stapel teilst du mit Shift- oder Alt-Ziehen."
 msgctxt "ST_AshUI,src:Spoken lines."
 msgid "Spoken lines."
 msgstr "Gesprochene Texte."
+
+#. Key:	src:Spoken lines. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Spoken lines. Takes effect after Apply."
+msgid "Spoken lines. Takes effect after Apply."
+msgstr "Gesprochene Texte. Wirkt nach Apply."
 
 #. Key:	src:Spoken lines. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22126,6 +23995,13 @@ msgstr "Sulfur"
 msgctxt "ST_AshUI,src:Surface sharpness. Higher needs more video memory."
 msgid "Surface sharpness. Higher needs more video memory."
 msgstr "Schärfe der Oberflächen. Höher braucht mehr Grafikspeicher."
+
+#. Key:	src:Surface sharpness. Higher needs more video memory. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Surface sharpness. Higher needs more video memory. Takes effect after Apply."
+msgid "Surface sharpness. Higher needs more video memory. Takes effect after Apply."
+msgstr "Schärfe der Oberflächen. Höher braucht mehr Grafikspeicher. Wirkt nach Apply."
 
 #. Key:	src:Surface sharpness. Higher needs more video memory. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23014,6 +24890,13 @@ msgctxt "ST_AshUI,src:Voices of players near you."
 msgid "Voices of players near you."
 msgstr "Sprache der Mitspieler in deiner Nähe."
 
+#. Key:	src:Voices of players near you. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Voices of players near you. Takes effect after Apply."
+msgid "Voices of players near you. Takes effect after Apply."
+msgstr "Sprache der Mitspieler in deiner Nähe. Wirkt nach Apply."
+
 #. Key:	src:Voices of players near you. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23034,6 +24917,13 @@ msgstr "Lautstärke"
 msgctxt "ST_AshUI,src:Volume of all sounds."
 msgid "Volume of all sounds."
 msgstr "Lautstärke aller Klänge."
+
+#. Key:	src:Volume of all sounds. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Volume of all sounds. Takes effect after Apply."
+msgid "Volume of all sounds. Takes effect after Apply."
+msgstr "Lautstärke aller Klänge. Wirkt nach Apply."
 
 #. Key:	src:Volume of all sounds. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23232,6 +25122,13 @@ msgstr "Wildbeeren"
 msgctxt "ST_AshUI,src:Wind\\, animals\\, water and other sounds of the world."
 msgid "Wind, animals, water and other sounds of the world."
 msgstr "Wind, Tiere, Wasser und andere Klänge der Welt."
+
+#. Key:	src:Wind, animals, water and other sounds of the world. Takes effect after Apply.
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Wind\\, animals\\, water and other sounds of the world. Takes effect after Apply."
+msgid "Wind, animals, water and other sounds of the world. Takes effect after Apply."
+msgstr "Wind, Tiere, Wasser und andere Klänge der Welt. Wirkt nach Apply."
 
 #. Key:	src:Wind, animals, water and other sounds of the world. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -24418,55 +26315,6 @@ msgctxt "ST_AshUI,win.skills"
 msgid "Skills"
 msgstr "Fertigkeiten"
 
-#. Key:	7C477CF141938125AD83888DDECF7EDB
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",7C477CF141938125AD83888DDECF7EDB"
-msgid "Search unavailable (Steam not connected). Press R to retry."
-msgstr "Suche nicht möglich (Steam nicht verbunden). Mit R neu versuchen."
-
-#. Key:	82A4AE7541B5E4FFE1E56B878B9822C0
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",82A4AE7541B5E4FFE1E56B878B9822C0"
-msgid "Steam not connected. Your friends appear here once Steam is running."
-msgstr "Steam nicht verbunden. Deine Freunde erscheinen hier, sobald Steam läuft."
-
-#. Key:	9687B72A48ADDF45F8F1348BEF5DE98A
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",9687B72A48ADDF45F8F1348BEF5DE98A"
-msgid "No world found with this code."
-msgstr "Keine Welt mit diesem Code gefunden."
-
-#. Key:	C5164CBD4ED041FE22BD1D82166F5E9A
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",C5164CBD4ED041FE22BD1D82166F5E9A"
-msgid "Loading friends …"
-msgstr "Freunde werden geladen …"
-
-#. Key:	DDCB59CA4102F0AE0B11D5B504BC54B6
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",DDCB59CA4102F0AE0B11D5B504BC54B6"
-msgid "Search unavailable (Steam not connected)."
-msgstr "Suche nicht möglich (Steam nicht verbunden)."
-
-#. Key:	E04715844A3AED04C71D939145E556D4
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",E04715844A3AED04C71D939145E556D4"
-msgid "Searching for open worlds …"
-msgstr "Suche nach offenen Welten …"
-
-#. Key:	E3FBEBFF4B6B833553C9359743424AF4
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshCoop.WBP_AshCoop_C:ExecuteUbergraph_WBP_AshCoop [Script Bytecode]
-msgctxt ",E3FBEBFF4B6B833553C9359743424AF4"
-msgid "Searching …"
-msgstr "Suche …"
-
 #. Key:	C97E57B4422BDE744B797A80B48F5A94
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshFriendRow.WBP_AshFriendRow_C:ExecuteUbergraph_WBP_AshFriendRow [Script Bytecode]
 #: /Game/Ash/UI/Menus/WBP_AshFriendRow.WBP_AshFriendRow_C:ExecuteUbergraph_WBP_AshFriendRow [Script Bytecode]
@@ -24516,26 +26364,26 @@ msgctxt ",D428FBE74AE06676B70D8F92F9588013"
 msgid "Invite"
 msgstr "Einladen"
 
-#. Key:	64E33A324900F1C556C28D815FF58F6E
+#. Key:	02C653E64C5CF70E3EFE748377D71C77
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
 #: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-msgctxt ",64E33A324900F1C556C28D815FF58F6E"
+msgctxt ",02C653E64C5CF70E3EFE748377D71C77"
 msgid "host only"
 msgstr "nur der Host"
 
-#. Key:	850ADBBE4EBA2C88547B998635F60C26
+#. Key:	2953466341AA53BD5D6EA4B673CAE367
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
 #: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-msgctxt ",850ADBBE4EBA2C88547B998635F60C26"
-msgid "host only"
-msgstr "nur der Host"
-
-#. Key:	CA3F7BD14B4DF863E9FDD0BAFDB14ED6
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-msgctxt ",CA3F7BD14B4DF863E9FDD0BAFDB14ED6"
+msgctxt ",2953466341AA53BD5D6EA4B673CAE367"
 msgid "Host's camp"
 msgstr "Lager des Gastgebers"
+
+#. Key:	E184A7ED447F509572DEF182763160C0
+#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
+#: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
+msgctxt ",E184A7ED447F509572DEF182763160C0"
+msgid "host only"
+msgstr "nur der Host"
 
 #. Key:	1FED7EF14B66751F48DE7290E1AF4028
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshMainMenu.WBP_AshMainMenu_C:ExecuteUbergraph_WBP_AshMainMenu [Script Bytecode]
