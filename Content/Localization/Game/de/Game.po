@@ -5546,7 +5546,7 @@ msgstr "Kopf"
 #: /Game/Ash/Core/Enums/E_ArmorType.E_ArmorType.DisplayNameMap(1 - Value).DisplayNameMap
 msgctxt ",261CA3E242A89FF35F2CF3B5A1D715F1"
 msgid "Chest"
-msgstr "Truhe"
+msgstr "Brust"
 
 #. Key:	809BC6954706FB1D30A1BBA3D46FCFF0
 #. SourceLocation:	/Game/Ash/Core/Enums/E_ArmorType.E_ArmorType.DisplayNameMap(2 - Value).DisplayNameMap
@@ -8794,7 +8794,7 @@ msgstr "Rucksack"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,eq.chest"
 msgid "Chest"
-msgstr "Truhe"
+msgstr "Brust"
 
 #. Key:	eq.feet
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
