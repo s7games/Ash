@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-14 03:49\n"
-"PO-Revision-Date: 2026-11-14 03:49\n"
+"POT-Creation-Date: 2026-11-14 06:48\n"
+"PO-Revision-Date: 2026-11-14 06:48\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -10261,6 +10261,20 @@ msgctxt "ST_AshUI,hm.ch.max"
 msgid "You can keep up to {0} characters. Delete one first."
 msgstr "Du kannst höchstens {0} Charaktere behalten. Lösche zuerst einen."
 
+#. Key:	hm.ch.max_short
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.max_short"
+msgid "At most {0} characters."
+msgstr "Höchstens {0} Charaktere."
+
+#. Key:	hm.ch.name_empty
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.ch.name_empty"
+msgid "Give the character a name."
+msgstr "Gib dem Charakter einen Namen."
+
 #. Key:	hm.ch.new
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10372,6 +10386,13 @@ msgstr "Koop beitreten"
 msgctxt "ST_AshUI,hm.cp.not_ready"
 msgid "not ready yet"
 msgstr "noch nicht bereit"
+
+#. Key:	hm.cs.other_version
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.cs.other_version"
+msgid "Other game version"
+msgstr "Andere Spielversion"
 
 #. Key:	hm.day_time
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10590,6 +10611,13 @@ msgctxt "ST_AshUI,hm.w.backup"
 msgid "Last backup"
 msgstr "Letzte Sicherung"
 
+#. Key:	hm.w.del_ask
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.del_ask"
+msgid "Delete the world \"{0}\"? Its saves are set aside, not erased."
+msgstr "Welt „{0}“ löschen? Die Spielstände werden beiseitegelegt, nicht gelöscht."
+
 #. Key:	hm.w.empty
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10646,6 +10674,13 @@ msgctxt "ST_AshUI,hm.w.max"
 msgid "You can keep up to {0} worlds. Delete one first."
 msgstr "Du kannst höchstens {0} Welten behalten. Lösche zuerst eine."
 
+#. Key:	hm.w.max_short
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.max_short"
+msgid "At most {0} worlds."
+msgstr "Höchstens {0} Welten."
+
 #. Key:	hm.w.new
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10673,6 +10708,13 @@ msgstr "nichts"
 msgctxt "ST_AshUI,hm.w.playtime"
 msgid "Playtime"
 msgstr "Spielzeit"
+
+#. Key:	hm.w.running
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.running"
+msgid "This world is running."
+msgstr "Diese Welt läuft gerade."
 
 #. Key:	hm.who.code
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18691,18 +18733,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr "Herstellen"
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr "Herstellen"
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -23631,6 +23673,13 @@ msgstr "Steinboden"
 msgctxt "ST_AshUI,src:Stone Foundation"
 msgid "Stone Foundation"
 msgstr "Steinfundament"
+
+#. Key:	src:Stone Garage Frame
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Stone Garage Frame"
+msgid "Stone Garage Frame"
+msgstr "Stone Garage Frame"
 
 #. Key:	src:Stone Gate
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
