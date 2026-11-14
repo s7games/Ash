@@ -466,7 +466,7 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Beet.Desc"
 msgid "Juicy and tasty turnips that can be eaten raw or cooked."
-msgstr ""
+msgstr "Saftige, leckere Rüben, roh oder gekocht."
 
 #. Key:	Ash_Berries.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Berries.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -606,7 +606,7 @@ msgstr "Stabile Kiste aus Brettern und Balken. Fasst zwanzig Fächer."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_CompostBin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Build_CompostBin.Desc"
 msgid "Turns spoiled meat or fibres into fertiliser over time. Food spoils faster inside."
-msgstr ""
+msgstr "Macht aus verdorbenem Fleisch oder Fasern mit der Zeit Dünger. Essen verdirbt darin schneller."
 
 #. Key:	Ash_Build_CookingPot.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Build_CookingPot.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2944,7 +2944,7 @@ msgstr "Fester Holzhammer zum Reparieren und Ausbauen von Gebäuden."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Burned.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Meat_Burned.Desc"
 msgid "Charred. Barely sates hunger and upsets the stomach."
-msgstr ""
+msgstr "Verkohlt. Stillt kaum den Hunger und schadet dem Magen."
 
 #. Key:	Ash_Meat_Cooked.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Meat_Cooked.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3077,7 +3077,7 @@ msgstr "Eine gefährliche, scharfe Waffe. Selten in Piratenhand."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Pumpkin.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Pumpkin.Desc"
 msgid "Keeps for a long time. Best cooked, but it can also be eaten raw."
-msgstr ""
+msgstr "Hält sich lange. Gekocht am besten, man kann ihn aber auch roh essen."
 
 #. Key:	Ash_RepairKit.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_RepairKit.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3105,7 +3105,7 @@ msgstr "Gewöhnlicher Sand. Daraus wird Glas: Sand in den Ofen legen und warten.
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Seeds_Beet.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Seeds_Beet.Desc"
 msgid "Turnip seeds. Used in farming."
-msgstr ""
+msgstr "Rübensamen. Für den Anbau."
 
 #. Key:	Ash_Seeds_Cabbage.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Seeds_Cabbage.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -11176,7 +11176,7 @@ msgstr "Truhe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,item.ash_build_compostbin.desc"
 msgid "Turns spoiled meat or fibres into fertiliser over time. Food spoils faster inside."
-msgstr ""
+msgstr "Macht aus verdorbenem Fleisch oder Fasern mit der Zeit Dünger. Essen verdirbt darin schneller."
 
 #. Key:	item.ash_build_compostbin.name
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17113,7 +17113,7 @@ msgstr "Ein schweres Stück Holz für zwei Hände. Zuschlagen! Wenn das nicht hi
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:A large bin for increasing the rate of food decay."
 msgid "Turns spoiled meat or fibres into fertiliser over time. Food spoils faster inside."
-msgstr ""
+msgstr "Macht aus verdorbenem Fleisch oder Fasern mit der Zeit Dünger. Essen verdirbt darin schneller."
 
 #. Key:	src:A large farming container for growing crops.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17764,14 +17764,14 @@ msgstr "Beeswax"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Beet"
 msgid "Turnip"
-msgstr ""
+msgstr "Rübe"
 
 #. Key:	src:Beet Seeds
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Beet Seeds"
 msgid "Turnip Seeds"
-msgstr ""
+msgstr "Rübensamen"
 
 #. Key:	src:Beginner hints
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17855,7 +17855,7 @@ msgstr "Blauer Trank"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blue Fish"
 msgid "Trout"
-msgstr ""
+msgstr "Forelle"
 
 #. Key:	src:Blue Flower Pot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18675,7 +18675,7 @@ msgstr "Kochen"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Blue Fish"
 msgid "Cooked Trout"
-msgstr ""
+msgstr "Gebratene Forelle"
 
 #. Key:	src:Cooked Chicken Meat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18696,7 +18696,7 @@ msgstr "Gebratenes Fleisch"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Cooked Orange Fish"
 msgid "Cooked Perch"
-msgstr ""
+msgstr "Gebratener Barsch"
 
 #. Key:	src:Cooked Pork
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21724,7 +21724,7 @@ msgstr "Offene Welten ohne Passwort. Volle Welten sind gedimmt."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Orange Fish"
 msgid "Perch"
-msgstr ""
+msgstr "Barsch"
 
 #. Key:	src:Oswald
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
