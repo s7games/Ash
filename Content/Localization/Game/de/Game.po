@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-14 06:48\n"
-"PO-Revision-Date: 2026-11-14 06:48\n"
+"POT-Creation-Date: 2026-11-14 08:23\n"
+"PO-Revision-Date: 2026-11-14 08:23\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -10667,6 +10667,13 @@ msgctxt "ST_AshUI,hm.w.line2"
 msgid "Day {0} · {2} · played {1}"
 msgstr "Tag {0} · {2} · gespielt {1}"
 
+#. Key:	hm.w.load_ask
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.w.load_ask"
+msgid "Unsaved progress since {0} will be lost."
+msgstr "Ungesicherter Fortschritt seit {0} geht verloren."
+
 #. Key:	hm.w.max
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15357,6 +15364,13 @@ msgctxt "ST_AshUI,pause.leave"
 msgid "Leave"
 msgstr "Verlassen"
 
+#. Key:	pause.main_lost
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,pause.main_lost"
+msgid "Last saved {0} – progress since then is lost."
+msgstr "Zuletzt gesichert {0} – der Fortschritt seitdem geht verloren."
+
 #. Key:	pause.movement_and_jumping
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15497,12 +15511,26 @@ msgctxt "ST_AshUI,save.group"
 msgid "Group"
 msgstr "Gruppe"
 
+#. Key:	save.health
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,save.health"
+msgid "Health"
+msgstr "Leben"
+
 #. Key:	save.off
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,save.off"
 msgid "Off"
 msgstr "aus"
+
+#. Key:	save.only_bed
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,save.only_bed"
+msgid "Save only in a bed or in the village"
+msgstr "Speichern nur im Bett oder im Dorf"
 
 #. Key:	save.place_aschtal
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15650,6 +15678,13 @@ msgstr "Barrierefreiheit"
 msgctxt "ST_AshUI,set.tab_audio"
 msgid "Audio"
 msgstr "Ton"
+
+#. Key:	set.tab_display
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,set.tab_display"
+msgid "Display"
+msgstr "Anzeige"
 
 #. Key:	set.tab_game
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17358,7 +17393,7 @@ msgstr "Genauigkeit von Licht auf Oberflächen."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Accuracy of light on surfaces. Takes effect after Apply."
 msgid "Accuracy of light on surfaces. Takes effect after Apply."
-msgstr "Genauigkeit von Licht auf Oberflächen. Wirkt nach Apply."
+msgstr "Genauigkeit von Licht auf Oberflächen. Wirkt nach Übernehmen."
 
 #. Key:	src:Accuracy of light on surfaces. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17771,7 +17806,7 @@ msgstr "Schläge, Schritte, Werkzeuge."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Blows\\, footsteps\\, tools. Takes effect after Apply."
 msgid "Blows, footsteps, tools. Takes effect after Apply."
-msgstr "Schläge, Schritte, Werkzeuge. Wirkt nach Apply."
+msgstr "Schläge, Schritte, Werkzeuge. Wirkt nach Übernehmen."
 
 #. Key:	src:Blows, footsteps, tools. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18079,7 +18114,7 @@ msgstr "Wackeln der Kamera bei Treffern, Sprüngen und Landungen."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Camera shake on hits\\, jumps and landings. Takes effect after Apply."
 msgid "Camera shake on hits, jumps and landings. Takes effect after Apply."
-msgstr "Wackeln der Kamera bei Treffern, Sprüngen und Landungen. Wirkt nach Apply."
+msgstr "Wackeln der Kamera bei Treffern, Sprüngen und Landungen. Wirkt nach Übernehmen."
 
 #. Key:	src:Camera shake on hits, jumps and landings. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18548,7 +18583,7 @@ msgstr "Kompass am oberen Rand mit Lager, Mitspielern und Zielen. Gespeichert; i
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Compass at the top edge with camp\\, players and objectives. Takes effect after Apply."
 msgid "Compass at the top edge with camp, players and objectives. Takes effect after Apply."
-msgstr "Kompass am oberen Rand mit Lager, Mitspielern und Zielen. Wirkt nach Apply."
+msgstr "Kompass am oberen Rand mit Lager, Mitspielern und Zielen. Wirkt nach Übernehmen."
 
 #. Key:	src:Complete trade
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18972,7 +19007,7 @@ msgstr "Dichte und Reichweite von Gras und Büschen."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Density and range of grass and bushes. Takes effect after Apply."
 msgid "Density and range of grass and bushes. Takes effect after Apply."
-msgstr "Dichte und Reichweite von Gras und Büschen. Wirkt nach Apply."
+msgstr "Dichte und Reichweite von Gras und Büschen. Wirkt nach Übernehmen."
 
 #. Key:	src:Density and range of grass and bushes. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19276,7 +19311,7 @@ msgstr "Wie weit die Kamera hinter der Figur sieht, in Grad."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Field of view behind the character\\, in degrees. Takes effect after Apply."
 msgid "Field of view behind the character, in degrees. Takes effect after Apply."
-msgstr "Wie weit die Kamera hinter der Figur sieht, in Grad. Wirkt nach Apply."
+msgstr "Wie weit die Kamera hinter der Figur sieht, in Grad. Wirkt nach Übernehmen."
 
 #. Key:	src:Field of view behind the character, in degrees. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19297,7 +19332,7 @@ msgstr "Wie weit du in der Ich-Sicht siehst, in Grad."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Field of view in first person\\, in degrees. Takes effect after Apply."
 msgid "Field of view in first person, in degrees. Takes effect after Apply."
-msgstr "Wie weit du in der Ich-Sicht siehst, in Grad. Wirkt nach Apply."
+msgstr "Wie weit du in der Ich-Sicht siehst, in Grad. Wirkt nach Übernehmen."
 
 #. Key:	src:Field of view in first person, in degrees. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19332,7 +19367,7 @@ msgstr "Feuer, Funken, Staub und andere Teilchen."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Fire\\, sparks\\, dust and other particles. Takes effect after Apply."
 msgid "Fire, sparks, dust and other particles. Takes effect after Apply."
-msgstr "Feuer, Funken, Staub und andere Teilchen. Wirkt nach Apply."
+msgstr "Feuer, Funken, Staub und andere Teilchen. Wirkt nach Übernehmen."
 
 #. Key:	src:Fire, sparks, dust and other particles. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19516,19 +19551,19 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr "Brennstoff · brennt noch {0}:{1}"
 
-#. Key:	src:full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:full"
-msgid "full"
-msgstr "voll"
-
 #. Key:	src:Full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Full"
 msgid "Full"
 msgstr "Voll"
+
+#. Key:	src:full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:full"
+msgid "full"
+msgstr "voll"
 
 #. Key:	src:Fullscreen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19542,7 +19577,7 @@ msgstr "Vollbild"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Fullscreen\\, window or borderless window at screen size. Takes effect after Apply."
 msgid "Fullscreen, window or borderless window at screen size. Takes effect after Apply."
-msgstr "Vollbild, eigenes Fenster oder randloses Fenster in Bildschirmgröße. Wirkt nach Apply."
+msgstr "Vollbild, eigenes Fenster oder randloses Fenster in Bildschirmgröße. Wirkt nach Übernehmen."
 
 #. Key:	src:Fullscreen, window or borderless window at screen size. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19577,7 +19612,7 @@ msgstr "Spiel läuft weiter"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Game resolution in pixels. Takes effect after Apply."
 msgid "Game resolution in pixels. Takes effect after Apply."
-msgstr "Bildpunkte des Spiels. Wirkt nach Apply."
+msgstr "Bildpunkte des Spiels. Wirkt nach Übernehmen."
 
 #. Key:	src:Game resolution in pixels. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19957,7 +19992,7 @@ msgstr "Wie weit Dinge und Schatten in der Ferne gezeichnet werden."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:How far objects and shadows are drawn in the distance. Takes effect after Apply."
 msgid "How far objects and shadows are drawn in the distance. Takes effect after Apply."
-msgstr "Wie weit Dinge und Schatten in der Ferne gezeichnet werden. Wirkt nach Apply."
+msgstr "Wie weit Dinge und Schatten in der Ferne gezeichnet werden. Wirkt nach Übernehmen."
 
 #. Key:	src:How far objects and shadows are drawn in the distance. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19978,7 +20013,7 @@ msgstr "Wie schnell sich die Kamera beim Zielen dreht."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:How fast the camera turns while aiming. Takes effect after Apply."
 msgid "How fast the camera turns while aiming. Takes effect after Apply."
-msgstr "Wie schnell sich die Kamera beim Zielen dreht. Wirkt nach Apply."
+msgstr "Wie schnell sich die Kamera beim Zielen dreht. Wirkt nach Übernehmen."
 
 #. Key:	src:How fast the camera turns while aiming. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19999,7 +20034,7 @@ msgstr "Wie schnell sich die Kamera mit der Maus dreht."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:How fast the camera turns with the mouse. Takes effect after Apply."
 msgid "How fast the camera turns with the mouse. Takes effect after Apply."
-msgstr "Wie schnell sich die Kamera mit der Maus dreht. Wirkt nach Apply."
+msgstr "Wie schnell sich die Kamera mit der Maus dreht. Wirkt nach Übernehmen."
 
 #. Key:	src:How fast the camera turns with the mouse. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20097,7 +20132,7 @@ msgstr "Bildeffekte wie Unschärfe, Leuchten und Farbstimmung."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Image effects such as blur\\, bloom and colour grading. Takes effect after Apply."
 msgid "Image effects such as blur, bloom and colour grading. Takes effect after Apply."
-msgstr "Bildeffekte wie Unschärfe, Leuchten und Farbstimmung. Wirkt nach Apply."
+msgstr "Bildeffekte wie Unschärfe, Leuchten und Farbstimmung. Wirkt nach Übernehmen."
 
 #. Key:	src:Image effects such as blur, bloom and colour grading. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20224,7 +20259,7 @@ msgstr "Sprache der Oberfläche. Wirkt nach einem Neustart."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Interface language. Takes effect after Apply."
 msgid "Interface language. Takes effect after Apply."
-msgstr "Sprache der Oberfläche. Wirkt nach Apply."
+msgstr "Sprache der Oberfläche. Wirkt nach Übernehmen."
 
 #. Key:	src:Interface language. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20625,7 +20660,7 @@ msgstr "Licht, das von Wänden und Boden zurückstrahlt. Aus spart viel Leistung
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect after Apply."
 msgid "Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect after Apply."
-msgstr "Licht, das von Wänden und Boden zurückstrahlt. Aus spart viel Leistung, Innenräume werden dunkler. Wirkt nach Apply."
+msgstr "Licht, das von Wänden und Boden zurückstrahlt. Aus spart viel Leistung, Innenräume werden dunkler. Wirkt nach Übernehmen."
 
 #. Key:	src:Light bouncing off walls and floor. Off saves a lot of performance; interiors get darker. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20835,7 +20870,7 @@ msgstr "Gesamt"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Matches the frame rate to the display and prevents tearing. Takes effect after Apply."
 msgid "Matches the frame rate to the display and prevents tearing. Takes effect after Apply."
-msgstr "Gleicht die Bildrate an den Bildschirm an und verhindert Risse im Bild. Wirkt nach Apply."
+msgstr "Gleicht die Bildrate an den Bildschirm an und verhindert Risse im Bild. Wirkt nach Übernehmen."
 
 #. Key:	src:Matches the frame rate to the display and prevents tearing. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20856,7 +20891,7 @@ msgstr "Material"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Maximum frames per second. Takes effect after Apply."
 msgid "Maximum frames per second. Takes effect after Apply."
-msgstr "Höchstzahl der Bilder je Sekunde. Wirkt nach Apply."
+msgstr "Höchstzahl der Bilder je Sekunde. Wirkt nach Übernehmen."
 
 #. Key:	src:Maximum frames per second. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -21283,7 +21318,7 @@ msgstr "Lautstärke der Musik."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Music volume. Takes effect after Apply."
 msgid "Music volume. Takes effect after Apply."
-msgstr "Lautstärke der Musik. Wirkt nach Apply."
+msgstr "Lautstärke der Musik. Wirkt nach Übernehmen."
 
 #. Key:	src:Music volume. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22445,18 +22480,18 @@ msgctxt "ST_AshUI,src:Remove “{0}” from the camp?"
 msgid "Remove “{0}” from the camp?"
 msgstr "„{0}“ aus dem Lager entfernen?"
 
-#. Key:	src:REPAIR
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:REPAIR"
-msgid "REPAIR"
-msgstr "Reparieren"
-
 #. Key:	src:Repair
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Repair"
 msgid "Repair"
+msgstr "Reparieren"
+
+#. Key:	src:REPAIR
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:REPAIR"
+msgid "REPAIR"
 msgstr "Reparieren"
 
 #. Key:	src:Repair all
@@ -22836,7 +22871,7 @@ msgstr "Schärfe und Reichweite der Schatten."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Sharpness and range of shadows. Takes effect after Apply."
 msgid "Sharpness and range of shadows. Takes effect after Apply."
-msgstr "Schärfe und Reichweite der Schatten. Wirkt nach Apply."
+msgstr "Schärfe und Reichweite der Schatten. Wirkt nach Übernehmen."
 
 #. Key:	src:Sharpness and range of shadows. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23000,7 +23035,7 @@ msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer. Gespeichert; im Spiel
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Shows values like 86 / 100 next to health and stamina. Takes effect after Apply."
 msgid "Shows values like 86 / 100 next to health and stamina. Takes effect after Apply."
-msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer. Wirkt nach Apply."
+msgstr "Zeigt Werte wie 86 / 100 neben Leben und Ausdauer. Wirkt nach Übernehmen."
 
 #. Key:	src:Shredded Corn
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23231,7 +23266,7 @@ msgstr "Glättet treppige Kanten."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Smooths jagged edges. Takes effect after Apply."
 msgid "Smooths jagged edges. Takes effect after Apply."
-msgstr "Glättet treppige Kanten. Wirkt nach Apply."
+msgstr "Glättet treppige Kanten. Wirkt nach Übernehmen."
 
 #. Key:	src:Smooths jagged edges. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23357,7 +23392,7 @@ msgstr "Gesprochene Texte."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Spoken lines. Takes effect after Apply."
 msgid "Spoken lines. Takes effect after Apply."
-msgstr "Gesprochene Texte. Wirkt nach Apply."
+msgstr "Gesprochene Texte. Wirkt nach Übernehmen."
 
 #. Key:	src:Spoken lines. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -24050,7 +24085,7 @@ msgstr "Schärfe der Oberflächen. Höher braucht mehr Grafikspeicher."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Surface sharpness. Higher needs more video memory. Takes effect after Apply."
 msgid "Surface sharpness. Higher needs more video memory. Takes effect after Apply."
-msgstr "Schärfe der Oberflächen. Höher braucht mehr Grafikspeicher. Wirkt nach Apply."
+msgstr "Schärfe der Oberflächen. Höher braucht mehr Grafikspeicher. Wirkt nach Übernehmen."
 
 #. Key:	src:Surface sharpness. Higher needs more video memory. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -24944,7 +24979,7 @@ msgstr "Sprache der Mitspieler in deiner Nähe."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Voices of players near you. Takes effect after Apply."
 msgid "Voices of players near you. Takes effect after Apply."
-msgstr "Sprache der Mitspieler in deiner Nähe. Wirkt nach Apply."
+msgstr "Sprache der Mitspieler in deiner Nähe. Wirkt nach Übernehmen."
 
 #. Key:	src:Voices of players near you. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -24972,7 +25007,7 @@ msgstr "Lautstärke aller Klänge."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Volume of all sounds. Takes effect after Apply."
 msgid "Volume of all sounds. Takes effect after Apply."
-msgstr "Lautstärke aller Klänge. Wirkt nach Apply."
+msgstr "Lautstärke aller Klänge. Wirkt nach Übernehmen."
 
 #. Key:	src:Volume of all sounds. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -25177,7 +25212,7 @@ msgstr "Wind, Tiere, Wasser und andere Klänge der Welt."
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Wind\\, animals\\, water and other sounds of the world. Takes effect after Apply."
 msgid "Wind, animals, water and other sounds of the world. Takes effect after Apply."
-msgstr "Wind, Tiere, Wasser und andere Klänge der Welt. Wirkt nach Apply."
+msgstr "Wind, Tiere, Wasser und andere Klänge der Welt. Wirkt nach Übernehmen."
 
 #. Key:	src:Wind, animals, water and other sounds of the world. Takes effect immediately.
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
