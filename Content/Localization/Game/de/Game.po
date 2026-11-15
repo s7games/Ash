@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-14 18:48\n"
-"PO-Revision-Date: 2026-11-14 18:48\n"
+"POT-Creation-Date: 2026-11-15 17:16\n"
+"PO-Revision-Date: 2026-11-15 17:16\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -3401,13 +3401,6 @@ msgctxt ",31149BA547937953EA66A5A11736CD1C"
 msgid "A medical item used to stop bleeding and restore health."
 msgstr ""
 
-#. Key:	3E248C7F4E520D284E0CB8B8F4A14476
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Bandana.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Bandana.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",3E248C7F4E520D284E0CB8B8F4A14476"
-msgid "A simple facewear bandana that offers light protection and casual style."
-msgstr ""
-
 #. Key:	275439F14099573874DC56A05E9C8D4B
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Barrel_Silencer.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Barrel_Silencer.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3421,34 +3414,6 @@ msgstr ""
 msgctxt ",6BADE5634AC1B56FD624ACA9FA13FC2F"
 msgid "A placeable item used to set your respawn point."
 msgstr "Hier wachst du nach dem Tod wieder auf."
-
-#. Key:	1D9A21084B8C79F2A5FE28AF1A885C35
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BigBoots.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BigBoots.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",1D9A21084B8C79F2A5FE28AF1A885C35"
-msgid "Heavy boots providing enhanced protection and durability."
-msgstr ""
-
-#. Key:	8D70D82F4FDA54EABF759CBC09C694DB
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BlackJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BlackJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",8D70D82F4FDA54EABF759CBC09C694DB"
-msgid "A stylish dark jacket with decent protection."
-msgstr ""
-
-#. Key:	7B495C2F4437EF79E09297B1D6B58863
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BlackJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BlackJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",7B495C2F4437EF79E09297B1D6B58863"
-msgid "Durable black denim pants."
-msgstr ""
-
-#. Key:	7327CB0646F7C9D201E47C9D7946EC58
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BlackShorts.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BlackShorts.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",7327CB0646F7C9D201E47C9D7946EC58"
-msgid "Lightweight black shorts for mobility."
-msgstr ""
 
 #. Key:	D9CEB9EF4FC2537D66545C84FDA5770C
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Bow.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3478,13 +3443,6 @@ msgctxt ",6A9078084E881759186C02BC8DA7285B"
 msgid "Building plan used for building, repairing and upgrades."
 msgstr ""
 
-#. Key:	E82E2F344B99A2E3EF7E75B53465032A
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BulletproofVest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BulletproofVest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",E82E2F344B99A2E3EF7E75B53465032A"
-msgid "Protective body armor that reduces incoming bullet damage."
-msgstr ""
-
 #. Key:	28386B684EEC3E440B5342AFD202E1BD
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BurntChickenMeat.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BurntChickenMeat.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3497,34 +3455,6 @@ msgstr ""
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.BurntPork.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",65BC869548A728C6C494B4886E382573"
 msgid "Overcooked pork restoring a little amount of hunger."
-msgstr ""
-
-#. Key:	44F330F14E84EC06C3E459A62536438B
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryHelmet.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryHelmet.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",44F330F14E84EC06C3E459A62536438B"
-msgid "Tactical helmet offering strong head protection."
-msgstr ""
-
-#. Key:	D3DE624E4D3E7A3164063894A5F3F2B9
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",D3DE624E4D3E7A3164063894A5F3F2B9"
-msgid "Camouflage tactical jacket."
-msgstr ""
-
-#. Key:	7364B5DF4DF1BC93D7589CAB822C6EFD
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",7364B5DF4DF1BC93D7589CAB822C6EFD"
-msgid "Camouflage pants designed for tactical operations."
-msgstr ""
-
-#. Key:	2C59F04C4231AF9AF6CB2DA602ECE941
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryVest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.CamoMilitaryVest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",2C59F04C4231AF9AF6CB2DA602ECE941"
-msgid "Bulletproof vest."
 msgstr ""
 
 #. Key:	E3B0B0774271A932A64AF3B64B697ABC
@@ -3540,13 +3470,6 @@ msgstr "Eine Feuerstelle zum Kochen und Wärmen."
 msgctxt ",D30B275044979736E8602583E1078CA9"
 msgid "A small light source for indoor illumination."
 msgstr "Ein kleines Licht für drinnen."
-
-#. Key:	2F7E28794C5F3F25D2FC6080038D6AE3
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Cap.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Cap.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",2F7E28794C5F3F25D2FC6080038D6AE3"
-msgid "A simple headwear item that offers light protection and casual style."
-msgstr ""
 
 #. Key:	CE787AA149ED28311F2A2ABE8AD26FC4
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Carpet.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3597,13 +3520,6 @@ msgctxt ",CB89C4064F853255473A0A8838293077"
 msgid "Soft crafting material used for clothing and medical items."
 msgstr ""
 
-#. Key:	780A64304E9A5D69062653AB2C858FF9
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.ClothShirt.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.ClothShirt.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",780A64304E9A5D69062653AB2C858FF9"
-msgid "A basic cloth shirt providing minimal protection and comfort."
-msgstr ""
-
 #. Key:	443C3B0E417D00D3A51C2DADCD3C0E6F
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Codelock.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Codelock.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3638,27 +3554,6 @@ msgstr ""
 msgctxt ",092DBE684D3018778C57BE8D73FE3F37"
 msgid "A storage unit for organizing supplies."
 msgstr "Ein Schrank für Vorräte."
-
-#. Key:	39A8B002488072927673799889678A2A
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryHelmet.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryHelmet.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",39A8B002488072927673799889678A2A"
-msgid "A green helmet from Military."
-msgstr ""
-
-#. Key:	A9F86CFF4ED478F20B6469AC5597FBB3
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",A9F86CFF4ED478F20B6469AC5597FBB3"
-msgid "Desert camouflage military jacket."
-msgstr ""
-
-#. Key:	8CA5B9E643D3B10F8F54A9A8ECD956AB
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DesertMilitaryJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",8CA5B9E643D3B10F8F54A9A8ECD956AB"
-msgid "Tactical desert camouflage pants."
-msgstr ""
 
 #. Key:	AF6AAC08479D4E09331A0EB2C529E0B3
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.DoorFrame.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3758,32 +3653,11 @@ msgctxt ",647674864A77BF3233EE07A1FEE81AEE"
 msgid "Seeds used to grow medicinal herbs."
 msgstr ""
 
-#. Key:	979EF48042A76736BF1388A23A816197
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Hoodie.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Hoodie.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",979EF48042A76736BF1388A23A816197"
-msgid "A warm hooded sweatshirt offering moderate protection."
-msgstr ""
-
-#. Key:	F947F6974BF314ECFDDC8A97DA32A554
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Jeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Jeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",F947F6974BF314ECFDDC8A97DA32A554"
-msgid "Durable denim pants suitable for everyday survival."
-msgstr ""
-
 #. Key:	76F38A4D4AA2BB8ECA6099ADED3A88BD
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Knife.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Knife.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",76F38A4D4AA2BB8ECA6099ADED3A88BD"
 msgid "A light melee weapon and utility tool."
-msgstr ""
-
-#. Key:	67B5F2F0443D8C7F21F33C9DE032CD98
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.LargeBackpack.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.LargeBackpack.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",67B5F2F0443D8C7F21F33C9DE032CD98"
-msgid "Large backpack, incerases your storage"
 msgstr ""
 
 #. Key:	2E6F3B5C4235C3F4D83EE0ADCCA7D436
@@ -3849,20 +3723,6 @@ msgctxt ",B4F3CE844992874E63EA7C881EAC25B8"
 msgid "Recycled metal used in advanced crafting."
 msgstr "Altes Metall für bessere Arbeiten."
 
-#. Key:	5B30BE0642F69C4B1003B786D57B5275
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.MilitaryBoots.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.MilitaryBoots.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",5B30BE0642F69C4B1003B786D57B5275"
-msgid "Reinforced boots offering strong protection and durability."
-msgstr ""
-
-#. Key:	DD2D46AA4209272A8988DD88B1DED723
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.MilitaryShirt.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.MilitaryShirt.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",DD2D46AA4209272A8988DD88B1DED723"
-msgid "Tactical shirt offering simple durability."
-msgstr ""
-
 #. Key:	4C4EC9E5481CA6C3E2EF4898C65064BC
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Molotov.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Molotov.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3889,13 +3749,6 @@ msgstr "Unentbehrlich zum Bauen und Herstellen."
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.NightVision.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",A24644A048B94C2480D1EEA2D384F0F4"
 msgid "You can see in night. Use \"N\" to enable/disable night vission."
-msgstr ""
-
-#. Key:	FB929D094EE770869DA1719570B7796B
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Parachute.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Parachute.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",FB929D094EE770869DA1719570B7796B"
-msgid "A safety device that slows falling speed."
 msgstr ""
 
 #. Key:	9DC465804EADDCD80E4E6E910F134732
@@ -4010,32 +3863,11 @@ msgctxt ",1F177CBC41047492ABD6FD8FB6E37C54"
 msgid "Good for battle protection"
 msgstr ""
 
-#. Key:	145F9887458601C97B17D39218F6F6A7
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Shorts.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Shorts.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",145F9887458601C97B17D39218F6F6A7"
-msgid "Lightweight legwear offering minimal protection but better mobility."
-msgstr ""
-
 #. Key:	60F4F79C43C2771684B443B79804EE8B
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.ShotgunShells.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.ShotgunShells.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt ",60F4F79C43C2771684B443B79804EE8B"
 msgid "High-impact shells designed for close-range shotgun combat."
-msgstr ""
-
-#. Key:	B582A32D484EA2E20D4D2E97956D6756
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.SmallBackpack.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.SmallBackpack.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",B582A32D484EA2E20D4D2E97956D6756"
-msgid "A compact backpack providing limited extra storage."
-msgstr ""
-
-#. Key:	B716BB994C65AD6DE9B096979FC4AC67
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.SmallBoots.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.SmallBoots.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",B716BB994C65AD6DE9B096979FC4AC67"
-msgid "Lightweight boots offering basic foot protection."
 msgstr ""
 
 #. Key:	C6BAAAA64D873F7D5F19A2ADCF663D4A
@@ -4058,13 +3890,6 @@ msgstr "Ein kleines Beet für wenige Pflanzen."
 msgctxt ",9CFE3D0E478CB912EA69F4969E546F0F"
 msgid "A compact decorative wooden table."
 msgstr "Ein kleiner Holztisch."
-
-#. Key:	66145CE04EC9305E80B2DB90D0AF4BE2
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sneakers.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sneakers.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",66145CE04EC9305E80B2DB90D0AF4BE2"
-msgid "Comfortable shoes providing light protection."
-msgstr ""
 
 #. Key:	005A159A4E36EB0991911EAAAF3A6D1B
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.SniperAmmo.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4213,13 +4038,6 @@ msgctxt ",575782FA4B2F8A20AA7AE4B61B5CBB91"
 msgid "A secure container for storing valuable items."
 msgstr "Ein sicherer Behälter für Wertvolles."
 
-#. Key:	AAACBDFD40C321D34094EAB4B790E7AC
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sweater.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sweater.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",AAACBDFD40C321D34094EAB4B790E7AC"
-msgid "A warm clothing item offering moderate protection."
-msgstr ""
-
 #. Key:	4B70B065494AE6124EEF74844187340F
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sword.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sword.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4296,20 +4114,6 @@ msgstr "Holzfenster."
 msgctxt ",1D79DFE84D7A8B73BE05F4A30960880E"
 msgid "Modular wooden window frame."
 msgstr "Holz-Fensterrahmen."
-
-#. Key:	AB48179F4D4A92D9E84F6AA353DD71F4
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WinterMilitaryJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WinterMilitaryJacket.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",AB48179F4D4A92D9E84F6AA353DD71F4"
-msgid "Insulated winter military jacket."
-msgstr ""
-
-#. Key:	A57D8CA14DE880E56C92C4AAF54643E5
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WinterMilitaryJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.WinterMilitaryJeans.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",A57D8CA14DE880E56C92C4AAF54643E5"
-msgid "Insulated winter camouflage pants."
-msgstr ""
 
 #. Key:	F740B8BE48EA6DD3FCC39295FC4BD360
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Wood.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -9960,6 +9764,13 @@ msgctxt "ST_AshUI,hm.b.empty_info"
 msgid "Backups are copies of this world and your character at one moment. Make one from the pause menu while you play (Create backup). It appears here, and you can bring it back later."
 msgstr "Sicherungen sind Kopien dieser Welt und deines Charakters zu einem Zeitpunkt. Lege eine im Pausenmenü an, während du spielst (Sicherung anlegen). Sie erscheint hier, und du kannst sie später zurückholen."
 
+#. Key:	hm.b.guests
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,hm.b.guests"
+msgid "Not possible while guests are in the session."
+msgstr "Nicht möglich, solange Gäste in der Sitzung sind."
+
 #. Key:	hm.b.line
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15336,6 +15147,13 @@ msgctxt "ST_AshUI,pause.confirm"
 msgid "Confirm"
 msgstr "Bestätigen"
 
+#. Key:	pause.game_paused
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,pause.game_paused"
+msgid "Game paused"
+msgstr "Spiel pausiert"
+
 #. Key:	pause.group_1_of_4
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18796,18 +18614,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr "Herstellen"
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr "Herstellen"
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -21663,19 +21481,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
 
-#. Key:	src:Open storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open storage"
-msgid "Open storage"
-msgstr "Lager öffnen"
-
 #. Key:	src:Open Storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open Storage"
 msgid "Open Storage"
 msgstr "Kiste öffnen"
+
+#. Key:	src:Open storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open storage"
+msgid "Open storage"
+msgstr "Lager öffnen"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
