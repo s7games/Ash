@@ -9685,7 +9685,7 @@ msgstr "Knöpfe"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,help.close"
 msgid "Close"
-msgstr "Schließen"
+msgstr "SCHLIESSEN"
 
 #. Key:	help.combat
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
