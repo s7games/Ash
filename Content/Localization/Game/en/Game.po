@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-15 17:16\n"
-"PO-Revision-Date: 2026-11-15 17:16\n"
+"POT-Creation-Date: 2026-11-16 05:31\n"
+"PO-Revision-Date: 2026-11-16 05:31\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -18614,19 +18614,19 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Covered Wooden Table"
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr "Craft"
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
 msgstr "CRAFT"
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
+msgstr "Craft"
 
 #. Key:	src:Crafting
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19397,19 +19397,19 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr "Fuel · burns for {0}:{1}"
 
-#. Key:	src:Full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Full"
-msgid "Full"
-msgstr "Full"
-
 #. Key:	src:full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:full"
 msgid "full"
 msgstr "full"
+
+#. Key:	src:Full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Full"
+msgid "Full"
+msgstr "Full"
 
 #. Key:	src:Fullscreen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -26307,27 +26307,6 @@ msgstr "offline"
 msgctxt ",D428FBE74AE06676B70D8F92F9588013"
 msgid "Einladen"
 msgstr "Invite"
-
-#. Key:	02C653E64C5CF70E3EFE748377D71C77
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-msgctxt ",02C653E64C5CF70E3EFE748377D71C77"
-msgid "host only"
-msgstr "host only"
-
-#. Key:	2953466341AA53BD5D6EA4B673CAE367
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-msgctxt ",2953466341AA53BD5D6EA4B673CAE367"
-msgid "Host's camp"
-msgstr "Host's camp"
-
-#. Key:	E184A7ED447F509572DEF182763160C0
-#. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-#: /Game/Ash/UI/Menus/WBP_AshLager.WBP_AshLager_C:ExecuteUbergraph_WBP_AshLager [Script Bytecode]
-msgctxt ",E184A7ED447F509572DEF182763160C0"
-msgid "host only"
-msgstr "host only"
 
 #. Key:	1FED7EF14B66751F48DE7290E1AF4028
 #. SourceLocation:	/Game/Ash/UI/Menus/WBP_AshMainMenu.WBP_AshMainMenu_C:ExecuteUbergraph_WBP_AshMainMenu [Script Bytecode]
