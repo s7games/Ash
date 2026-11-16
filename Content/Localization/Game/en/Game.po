@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-16 05:31\n"
-"PO-Revision-Date: 2026-11-16 05:31\n"
+"POT-Creation-Date: 2026-11-16 19:57\n"
+"PO-Revision-Date: 2026-11-16 19:57\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -10765,6 +10765,13 @@ msgctxt "ST_AshUI,inv.common"
 msgid "Common /"
 msgstr "Common /"
 
+#. Key:	inv.drop_all_q
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.drop_all_q"
+msgid "Drop all items?"
+msgstr "Drop all items?"
+
 #. Key:	inv.epic
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10821,6 +10828,13 @@ msgctxt "ST_AshUI,inv.ring"
 msgid "Ring"
 msgstr "Ring"
 
+#. Key:	inv.rmb
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.rmb"
+msgid "Right-click"
+msgstr "Right-click"
+
 #. Key:	inv.search
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -10848,6 +10862,13 @@ msgstr "{0} slots"
 msgctxt "ST_AshUI,inv.slots_used"
 msgid "{0} of {1} slots used"
 msgstr "{0} of {1} slots used"
+
+#. Key:	inv.split
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.split"
+msgid "Split"
+msgstr "Split"
 
 #. Key:	inv.uncommon
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19397,19 +19418,19 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr "Fuel · burns for {0}:{1}"
 
-#. Key:	src:full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:full"
-msgid "full"
-msgstr "full"
-
 #. Key:	src:Full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Full"
 msgid "Full"
 msgstr "Full"
+
+#. Key:	src:full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:full"
+msgid "full"
+msgstr "full"
 
 #. Key:	src:Fullscreen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
