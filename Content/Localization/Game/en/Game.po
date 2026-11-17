@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-17 00:31\n"
-"PO-Revision-Date: 2026-11-17 00:31\n"
+"POT-Creation-Date: 2026-11-17 01:22\n"
+"PO-Revision-Date: 2026-11-17 01:22\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -8560,6 +8560,13 @@ msgctxt "ST_AshUI,craft.queue_running"
 msgid "{0} running · Click an order to cancel it"
 msgstr "{0} running · Click an order to cancel it"
 
+#. Key:	craft.queue_running_n
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,craft.queue_running_n"
+msgid "{0} running · Click an order to cancel it"
+msgstr "{0} running · Click an order to cancel it"
+
 #. Key:	craft.repair_all
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -15329,6 +15336,41 @@ msgctxt "ST_AshUI,pause.you_leave_the_world_the"
 msgid "You leave the world; the others play on."
 msgstr "You leave the world; the others play on."
 
+#. Key:	q.common
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,q.common"
+msgid "Common"
+msgstr "Common"
+
+#. Key:	q.epic
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,q.epic"
+msgid "Epic"
+msgstr "Epic"
+
+#. Key:	q.legendary
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,q.legendary"
+msgid "Legendary"
+msgstr "Legendary"
+
+#. Key:	q.rare
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,q.rare"
+msgid "Rare"
+msgstr "Rare"
+
+#. Key:	q.uncommon
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,q.uncommon"
+msgid "Uncommon"
+msgstr "Uncommon"
+
 #. Key:	save.date
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18649,19 +18691,19 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Covered Wooden Table"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "CRAFT"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
 msgstr "Craft"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
+msgstr "CRAFT"
 
 #. Key:	src:Crafting
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19432,19 +19474,19 @@ msgctxt "ST_AshUI,src:Fuel · burns for {0}:{1}"
 msgid "Fuel · burns for {0}:{1}"
 msgstr "Fuel · burns for {0}:{1}"
 
-#. Key:	src:full
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:full"
-msgid "full"
-msgstr "full"
-
 #. Key:	src:Full
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Full"
 msgid "Full"
 msgstr "Full"
+
+#. Key:	src:full
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:full"
+msgid "full"
+msgstr "full"
 
 #. Key:	src:Fullscreen
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22361,19 +22403,19 @@ msgctxt "ST_AshUI,src:Remove “{0}” from the camp?"
 msgid "Remove “{0}” from the camp?"
 msgstr "Remove “{0}” from the camp?"
 
-#. Key:	src:Repair
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Repair"
-msgid "Repair"
-msgstr "Repair"
-
 #. Key:	src:REPAIR
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:REPAIR"
 msgid "REPAIR"
 msgstr "REPAIR"
+
+#. Key:	src:Repair
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Repair"
+msgid "Repair"
+msgstr "Repair"
 
 #. Key:	src:Repair all
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
