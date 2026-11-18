@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-18 02:50\n"
-"PO-Revision-Date: 2026-11-18 02:50\n"
+"POT-Creation-Date: 2026-11-18 03:54\n"
+"PO-Revision-Date: 2026-11-18 03:54\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -12053,6 +12053,13 @@ msgctxt "ST_AshUI,inv.common"
 msgid "Common /"
 msgstr "Common /"
 
+#. Key:	inv.destroy_q
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.destroy_q"
+msgid "Destroy {0}?"
+msgstr "Destroy {0}?"
+
 #. Key:	inv.dismantle
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22846,19 +22853,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Open Steam friends"
 
-#. Key:	src:Open Storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open Storage"
-msgid "Open Storage"
-msgstr "Open Storage"
-
 #. Key:	src:Open storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open storage"
 msgid "Open storage"
 msgstr "Open storage"
+
+#. Key:	src:Open Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Storage"
+msgid "Open Storage"
+msgstr "Open Storage"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
