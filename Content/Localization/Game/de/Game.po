@@ -2,7 +2,16 @@
 # Copyright S7 Games. All Rights Reserved.
 # 
 msgid ""
-msgstr "Project-Id-Version: Game\nPOT-Creation-Date: 2026-11-18 02:27\nPO-Revision-Date: 2026-11-18 02:27\nLanguage-Team: \nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr ""
+"Project-Id-Version: Game\n"
+"POT-Creation-Date: 2026-11-18 02:50\n"
+"PO-Revision-Date: 2026-11-18 02:50\n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Key:	5F43B8DC4F5B07C47915658CE3C21C9B
 #. SourceLocation:	/Game/Ash/Buildings/Blueprints/Harvestable/BP_Harvestable_Carrot.Default__BP_Harvestable_Carrot_C.Name
@@ -12114,6 +12123,13 @@ msgctxt "ST_AshUI,inv.rare"
 msgid "Rare /"
 msgstr "Selten /"
 
+#. Key:	inv.repair_all_q
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.repair_all_q"
+msgid "Repair all damaged items? The costs come from your backpack."
+msgstr "Alle beschädigten Gegenstände reparieren? Die Kosten werden aus deinem Rucksack genommen."
+
 #. Key:	inv.ring
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19963,18 +19979,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "Herstellen"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
+msgstr "Herstellen"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting

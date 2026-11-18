@@ -2,7 +2,16 @@
 # Copyright S7 Games. All Rights Reserved.
 # 
 msgid ""
-msgstr "Project-Id-Version: Game\nPOT-Creation-Date: 2026-11-18 02:27\nPO-Revision-Date: 2026-11-18 02:27\nLanguage-Team: \nLanguage: en\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr ""
+"Project-Id-Version: Game\n"
+"POT-Creation-Date: 2026-11-18 02:50\n"
+"PO-Revision-Date: 2026-11-18 02:50\n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Key:	5F43B8DC4F5B07C47915658CE3C21C9B
 #. SourceLocation:	/Game/Ash/Buildings/Blueprints/Harvestable/BP_Harvestable_Carrot.Default__BP_Harvestable_Carrot_C.Name
@@ -4944,1302 +4953,1302 @@ msgstr "Custom Skill"
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Bond.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Bond_Desc"
 msgid "Damage taken -5%, Damage taken by nearby allies -10%"
-msgstr ""
+msgstr "Damage taken -5%, Damage taken by nearby allies -10%"
 
 #. Key:	Bond_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Bond.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Bond.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Bond_Name"
 msgid "Bond"
-msgstr ""
+msgstr "Bond"
 
 #. Key:	Brawler_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Brawler.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Brawler.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Brawler_Desc"
 msgid "Unarmed damage +15%, Unarmed stamina cost -5%"
-msgstr ""
+msgstr "Unarmed damage +15%, Unarmed stamina cost -5%"
 
 #. Key:	Brawler_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Brawler.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Brawler.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Brawler_Name"
 msgid "Brawler"
-msgstr ""
+msgstr "Brawler"
 
 #. Key:	CampCook_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.CampCook.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.CampCook.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,CampCook_Desc"
 msgid "Food buff duration +5%, Rested duration +5%"
-msgstr ""
+msgstr "Food buff duration +5%, Rested duration +5%"
 
 #. Key:	CampCook_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.CampCook.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.CampCook.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,CampCook_Name"
 msgid "Camp Cook"
-msgstr ""
+msgstr "Camp Cook"
 
 #. Key:	FieldDressing_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldDressing.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldDressing.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,FieldDressing_Desc"
 msgid "Bandage healing +5%"
-msgstr ""
+msgstr "Bandage healing +5%"
 
 #. Key:	FieldDressing_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldDressing.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldDressing.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,FieldDressing_Name"
 msgid "Field Dressing"
-msgstr ""
+msgstr "Field Dressing"
 
 #. Key:	FieldMedic_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,FieldMedic_Desc"
 msgid "Bandage speed +20%, Revive time -17%"
-msgstr ""
+msgstr "Bandage speed +20%, Revive time -17%"
 
 #. Key:	FieldMedic_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,FieldMedic_Name"
 msgid "Field Medic"
-msgstr ""
+msgstr "Field Medic"
 
 #. Key:	FieldMedic_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,FieldMedic_2_Desc"
 msgid "Health after revive (points of %) +8"
-msgstr ""
+msgstr "Health after revive (points of %) +8"
 
 #. Key:	FieldMedic_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.FieldMedic_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,FieldMedic_2_Name"
 msgid "Field Medic II"
-msgstr ""
+msgstr "Field Medic II"
 
 #. Key:	Hardy_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Hardy_Desc"
 msgid "Hunger rate -5%, Thirst rate -5%"
-msgstr ""
+msgstr "Hunger rate -5%, Thirst rate -5%"
 
 #. Key:	Hardy_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Hardy_Name"
 msgid "Hardy"
-msgstr ""
+msgstr "Hardy"
 
 #. Key:	Hardy_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Hardy_2_Desc"
 msgid "Hunger rate -5%, Thirst rate -5%"
-msgstr ""
+msgstr "Hunger rate -5%, Thirst rate -5%"
 
 #. Key:	Hardy_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Hardy_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Hardy_2_Name"
 msgid "Hardy II"
-msgstr ""
+msgstr "Hardy II"
 
 #. Key:	LastStand_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LastStand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LastStand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,LastStand_Desc"
 msgid "Once a day, survive a fatal hit."
-msgstr ""
+msgstr "Once a day, survive a fatal hit."
 
 #. Key:	LastStand_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LastStand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LastStand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,LastStand_Name"
 msgid "Last Stand"
-msgstr ""
+msgstr "Last Stand"
 
 #. Key:	LongBreath_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,LongBreath_Desc"
 msgid "Sprint stamina cost -5%"
-msgstr ""
+msgstr "Sprint stamina cost -5%"
 
 #. Key:	LongBreath_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,LongBreath_Name"
 msgid "Long Breath"
-msgstr ""
+msgstr "Long Breath"
 
 #. Key:	LongBreath_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,LongBreath_2_Desc"
 msgid "Sprint stamina cost -5%"
-msgstr ""
+msgstr "Sprint stamina cost -5%"
 
 #. Key:	LongBreath_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.LongBreath_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,LongBreath_2_Name"
 msgid "Long Breath II"
-msgstr ""
+msgstr "Long Breath II"
 
 #. Key:	PackMule_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.PackMule.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.PackMule.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,PackMule_Desc"
 msgid "Carry weight +10%"
-msgstr ""
+msgstr "Carry weight +10%"
 
 #. Key:	PackMule_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.PackMule.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.PackMule.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,PackMule_Name"
 msgid "Pack Mule"
-msgstr ""
+msgstr "Pack Mule"
 
 #. Key:	Rally_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Rally.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Rally.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Rally_Desc"
 msgid "Stamina regeneration +5%"
-msgstr ""
+msgstr "Stamina regeneration +5%"
 
 #. Key:	Rally_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Rally.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Rally.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Rally_Name"
 msgid "Rally"
-msgstr ""
+msgstr "Rally"
 
 #. Key:	Root_General_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Root_General.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Root_General.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Root_General_Desc"
 msgid "Starting point of the General tree."
-msgstr ""
+msgstr "Starting point of the General tree."
 
 #. Key:	Root_General_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Root_General.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Root_General.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Root_General_Name"
 msgid "General"
-msgstr ""
+msgstr "General"
 
 #. Key:	SharedFire_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SharedFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SharedFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,SharedFire_Desc"
 msgid "Campfire warmth range +5%"
-msgstr ""
+msgstr "Campfire warmth range +5%"
 
 #. Key:	SharedFire_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SharedFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SharedFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,SharedFire_Name"
 msgid "Shared Fire"
-msgstr ""
+msgstr "Shared Fire"
 
 #. Key:	SoftLanding_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SoftLanding.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SoftLanding.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,SoftLanding_Desc"
 msgid "Fall damage -5%"
-msgstr ""
+msgstr "Fall damage -5%"
 
 #. Key:	SoftLanding_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SoftLanding.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SoftLanding.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,SoftLanding_Name"
 msgid "Soft Landing"
-msgstr ""
+msgstr "Soft Landing"
 
 #. Key:	SureFooting_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SureFooting.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SureFooting.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,SureFooting_Desc"
 msgid "Climb stamina cost -15%"
-msgstr ""
+msgstr "Climb stamina cost -15%"
 
 #. Key:	SureFooting_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SureFooting.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.SureFooting.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,SureFooting_Name"
 msgid "Sure Footing"
-msgstr ""
+msgstr "Sure Footing"
 
 #. Key:	Swimmer_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Swimmer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Swimmer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Swimmer_Desc"
 msgid "Swim and dive stamina cost -5%"
-msgstr ""
+msgstr "Swim and dive stamina cost -5%"
 
 #. Key:	Swimmer_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Swimmer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Swimmer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Swimmer_Name"
 msgid "Swimmer"
-msgstr ""
+msgstr "Swimmer"
 
 #. Key:	ThickSkin_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,ThickSkin_Desc"
 msgid "Physical armor +2%"
-msgstr ""
+msgstr "Physical armor +2%"
 
 #. Key:	ThickSkin_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,ThickSkin_Name"
 msgid "Thick Skin"
-msgstr ""
+msgstr "Thick Skin"
 
 #. Key:	ThickSkin_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,ThickSkin_2_Desc"
 msgid "Physical armor +2%"
-msgstr ""
+msgstr "Physical armor +2%"
 
 #. Key:	ThickSkin_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.ThickSkin_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,ThickSkin_2_Name"
 msgid "Thick Skin II"
-msgstr ""
+msgstr "Thick Skin II"
 
 #. Key:	Tireless_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Tireless.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Tireless.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Tireless_Desc"
 msgid "Once a minute, stamina refills to half."
-msgstr ""
+msgstr "Once a minute, stamina refills to half."
 
 #. Key:	Tireless_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Tireless.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Tireless.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Tireless_Name"
 msgid "Tireless"
-msgstr ""
+msgstr "Tireless"
 
 #. Key:	Wanderer_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Wanderer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Wanderer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Wanderer_Desc"
 msgid "Hunger rate while walking -5%"
-msgstr ""
+msgstr "Hunger rate while walking -5%"
 
 #. Key:	Wanderer_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Wanderer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Wanderer.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Wanderer_Name"
 msgid "Wanderer"
-msgstr ""
+msgstr "Wanderer"
 
 #. Key:	Weathered_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Weathered_Desc"
 msgid "Cold effect -5%"
-msgstr ""
+msgstr "Cold effect -5%"
 
 #. Key:	Weathered_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Weathered_Name"
 msgid "Weathered"
-msgstr ""
+msgstr "Weathered"
 
 #. Key:	Weathered_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Weathered_2_Desc"
 msgid "Cold effect -5%"
-msgstr ""
+msgstr "Cold effect -5%"
 
 #. Key:	Weathered_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_General.DT_AshSkills_General.Weathered_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Weathered_2_Name"
 msgid "Weathered II"
-msgstr ""
+msgstr "Weathered II"
 
 #. Key:	BattleReflexes_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BattleReflexes.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BattleReflexes.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,BattleReflexes_Desc"
 msgid "Dodge stamina cost -10%"
-msgstr ""
+msgstr "Dodge stamina cost -10%"
 
 #. Key:	BattleReflexes_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BattleReflexes.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BattleReflexes.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,BattleReflexes_Name"
 msgid "Battle Reflexes"
-msgstr ""
+msgstr "Battle Reflexes"
 
 #. Key:	Berserker_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Berserker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Berserker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Berserker_Desc"
 msgid "Damage below half health +10%"
-msgstr ""
+msgstr "Damage below half health +10%"
 
 #. Key:	Berserker_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Berserker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Berserker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Berserker_Name"
 msgid "Berserker"
-msgstr ""
+msgstr "Berserker"
 
 #. Key:	Bleed_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Bleed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Bleed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Bleed_Desc"
 msgid "Hits can make enemies bleed."
-msgstr ""
+msgstr "Hits can make enemies bleed."
 
 #. Key:	Bleed_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Bleed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Bleed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Bleed_Name"
 msgid "Bleed"
-msgstr ""
+msgstr "Bleed"
 
 #. Key:	BoneBreaker_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BoneBreaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BoneBreaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,BoneBreaker_Desc"
 msgid "Heavy hits weaken enemy armor for 8 s."
-msgstr ""
+msgstr "Heavy hits weaken enemy armor for 8 s."
 
 #. Key:	BoneBreaker_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BoneBreaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.BoneBreaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,BoneBreaker_Name"
 msgid "Bone Breaker"
-msgstr ""
+msgstr "Bone Breaker"
 
 #. Key:	Duelist_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Duelist.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Duelist.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Duelist_Desc"
 msgid "A perfect parry staggers the enemy and slows them."
-msgstr ""
+msgstr "A perfect parry staggers the enemy and slows them."
 
 #. Key:	Duelist_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Duelist.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Duelist.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Duelist_Name"
 msgid "Duelist"
-msgstr ""
+msgstr "Duelist"
 
 #. Key:	Earthshaker_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Earthshaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Earthshaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Earthshaker_Desc"
 msgid "A charged strike knocks back everyone around you."
-msgstr ""
+msgstr "A charged strike knocks back everyone around you."
 
 #. Key:	Earthshaker_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Earthshaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Earthshaker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Earthshaker_Name"
 msgid "Earthshaker"
-msgstr ""
+msgstr "Earthshaker"
 
 #. Key:	EvasiveStrike_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.EvasiveStrike.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.EvasiveStrike.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,EvasiveStrike_Desc"
 msgid "Strike right out of a dodge."
-msgstr ""
+msgstr "Strike right out of a dodge."
 
 #. Key:	EvasiveStrike_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.EvasiveStrike.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.EvasiveStrike.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,EvasiveStrike_Name"
 msgid "Evasive Strike"
-msgstr ""
+msgstr "Evasive Strike"
 
 #. Key:	Executioner_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Executioner.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Executioner.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Executioner_Desc"
 msgid "Execution window (s) +2, Stamina on execution +20"
-msgstr ""
+msgstr "Execution window (s) +2, Stamina on execution +20"
 
 #. Key:	Executioner_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Executioner.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Executioner.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Executioner_Name"
 msgid "Executioner"
-msgstr ""
+msgstr "Executioner"
 
 #. Key:	FirmStance_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.FirmStance.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.FirmStance.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,FirmStance_Desc"
 msgid "Hold your ground while swinging heavy weapons."
-msgstr ""
+msgstr "Hold your ground while swinging heavy weapons."
 
 #. Key:	FirmStance_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.FirmStance.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.FirmStance.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,FirmStance_Name"
 msgid "Firm Stance"
-msgstr ""
+msgstr "Firm Stance"
 
 #. Key:	Flurry_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Flurry.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Flurry.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Flurry_Desc"
 msgid "Combos gain one extra hit."
-msgstr ""
+msgstr "Combos gain one extra hit."
 
 #. Key:	Flurry_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Flurry.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Flurry.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Flurry_Name"
 msgid "Flurry"
-msgstr ""
+msgstr "Flurry"
 
 #. Key:	HeavyHand_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,HeavyHand_Desc"
 msgid "Melee blunt damage +3%"
-msgstr ""
+msgstr "Melee blunt damage +3%"
 
 #. Key:	HeavyHand_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,HeavyHand_Name"
 msgid "Heavy Hand"
-msgstr ""
+msgstr "Heavy Hand"
 
 #. Key:	HeavyHand_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,HeavyHand_2_Desc"
 msgid "Melee blunt damage +3%"
-msgstr ""
+msgstr "Melee blunt damage +3%"
 
 #. Key:	HeavyHand_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,HeavyHand_2_Name"
 msgid "Heavy Hand II"
-msgstr ""
+msgstr "Heavy Hand II"
 
 #. Key:	HeavyHand_3_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,HeavyHand_3_Desc"
 msgid "Melee blunt damage +4%"
-msgstr ""
+msgstr "Melee blunt damage +4%"
 
 #. Key:	HeavyHand_3_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.HeavyHand_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,HeavyHand_3_Name"
 msgid "Heavy Hand III"
-msgstr ""
+msgstr "Heavy Hand III"
 
 #. Key:	KeenEdge_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,KeenEdge_Desc"
 msgid "Melee cut damage +3%"
-msgstr ""
+msgstr "Melee cut damage +3%"
 
 #. Key:	KeenEdge_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,KeenEdge_Name"
 msgid "Keen Edge"
-msgstr ""
+msgstr "Keen Edge"
 
 #. Key:	KeenEdge_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,KeenEdge_2_Desc"
 msgid "Melee cut damage +3%"
-msgstr ""
+msgstr "Melee cut damage +3%"
 
 #. Key:	KeenEdge_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,KeenEdge_2_Name"
 msgid "Keen Edge II"
-msgstr ""
+msgstr "Keen Edge II"
 
 #. Key:	KeenEdge_3_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,KeenEdge_3_Desc"
 msgid "Melee cut damage +4%"
-msgstr ""
+msgstr "Melee cut damage +4%"
 
 #. Key:	KeenEdge_3_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.KeenEdge_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,KeenEdge_3_Name"
 msgid "Keen Edge III"
-msgstr ""
+msgstr "Keen Edge III"
 
 #. Key:	Momentum_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Momentum.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Momentum.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Momentum_Desc"
 msgid "Heavy swings carry their momentum into the next hit."
-msgstr ""
+msgstr "Heavy swings carry their momentum into the next hit."
 
 #. Key:	Momentum_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Momentum.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Momentum.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Momentum_Name"
 msgid "Momentum"
-msgstr ""
+msgstr "Momentum"
 
 #. Key:	ParrySense_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.ParrySense.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.ParrySense.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,ParrySense_Desc"
 msgid "Parry window +5%"
-msgstr ""
+msgstr "Parry window +5%"
 
 #. Key:	ParrySense_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.ParrySense.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.ParrySense.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,ParrySense_Name"
 msgid "Parry Sense"
-msgstr ""
+msgstr "Parry Sense"
 
 #. Key:	QuickHands_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,QuickHands_Desc"
 msgid "Attack speed +5%"
-msgstr ""
+msgstr "Attack speed +5%"
 
 #. Key:	QuickHands_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,QuickHands_Name"
 msgid "Quick Hands"
-msgstr ""
+msgstr "Quick Hands"
 
 #. Key:	QuickHands_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,QuickHands_2_Desc"
 msgid "Attack speed +5%"
-msgstr ""
+msgstr "Attack speed +5%"
 
 #. Key:	QuickHands_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.QuickHands_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,QuickHands_2_Name"
 msgid "Quick Hands II"
-msgstr ""
+msgstr "Quick Hands II"
 
 #. Key:	Riposte_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Riposte.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Riposte.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Riposte_Desc"
 msgid "A well-timed parry opens a counterattack."
-msgstr ""
+msgstr "A well-timed parry opens a counterattack."
 
 #. Key:	Riposte_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Riposte.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Riposte.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Riposte_Name"
 msgid "Riposte"
-msgstr ""
+msgstr "Riposte"
 
 #. Key:	Root_Melee_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Root_Melee.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Root_Melee.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Root_Melee_Desc"
 msgid "Starting point of the Melee tree."
-msgstr ""
+msgstr "Starting point of the Melee tree."
 
 #. Key:	Root_Melee_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Root_Melee.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Root_Melee.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Root_Melee_Name"
 msgid "Melee"
-msgstr ""
+msgstr "Melee"
 
 #. Key:	SteelRhythm_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.SteelRhythm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.SteelRhythm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,SteelRhythm_Desc"
 msgid "Third combo hit damage +10%"
-msgstr ""
+msgstr "Third combo hit damage +10%"
 
 #. Key:	SteelRhythm_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.SteelRhythm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.SteelRhythm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,SteelRhythm_Name"
 msgid "Steel Rhythm"
-msgstr ""
+msgstr "Steel Rhythm"
 
 #. Key:	WeaponMaster_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.WeaponMaster.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.WeaponMaster.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,WeaponMaster_Desc"
 msgid "First hit after weapon swap +10%"
-msgstr ""
+msgstr "First hit after weapon swap +10%"
 
 #. Key:	WeaponMaster_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.WeaponMaster.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.WeaponMaster.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,WeaponMaster_Name"
 msgid "Weapon Master"
-msgstr ""
+msgstr "Weapon Master"
 
 #. Key:	Whirlwind_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Whirlwind.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Whirlwind.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Whirlwind_Desc"
 msgid "Unlocks a spinning attack."
-msgstr ""
+msgstr "Unlocks a spinning attack."
 
 #. Key:	Whirlwind_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Whirlwind.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Melee.DT_AshSkills_Melee.Whirlwind.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Whirlwind_Name"
 msgid "Whirlwind"
-msgstr ""
+msgstr "Whirlwind"
 
 #. Key:	Ambush_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Ambush.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Ambush.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Ambush_Desc"
 msgid "Damage against trapped enemies +30%"
-msgstr ""
+msgstr "Damage against trapped enemies +30%"
 
 #. Key:	Ambush_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Ambush.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Ambush.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Ambush_Name"
 msgid "Ambush"
-msgstr ""
+msgstr "Ambush"
 
 #. Key:	ArrowSaver_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowSaver.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowSaver.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,ArrowSaver_Desc"
 msgid "Arrow recovery chance +25%"
-msgstr ""
+msgstr "Arrow recovery chance +25%"
 
 #. Key:	ArrowSaver_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowSaver.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowSaver.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,ArrowSaver_Name"
 msgid "Arrow Saver"
-msgstr ""
+msgstr "Arrow Saver"
 
 #. Key:	ArrowStorm_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowStorm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowStorm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,ArrowStorm_Desc"
 msgid "Shoot without draw time for a short while, then a long pause."
-msgstr ""
+msgstr "Shoot without draw time for a short while, then a long pause."
 
 #. Key:	ArrowStorm_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowStorm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ArrowStorm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,ArrowStorm_Name"
 msgid "Arrow Storm"
-msgstr ""
+msgstr "Arrow Storm"
 
 #. Key:	Bait_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Bait.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Bait.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Bait_Desc"
 msgid "Traps lure animals."
-msgstr ""
+msgstr "Traps lure animals."
 
 #. Key:	Bait_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Bait.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Bait.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Bait_Name"
 msgid "Bait"
-msgstr ""
+msgstr "Bait"
 
 #. Key:	Barbed_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Barbed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Barbed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Barbed_Desc"
 msgid "Traps make enemies bleed."
-msgstr ""
+msgstr "Traps make enemies bleed."
 
 #. Key:	Barbed_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Barbed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Barbed.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Barbed_Name"
 msgid "Barbed"
-msgstr ""
+msgstr "Barbed"
 
 #. Key:	DoubleNock_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.DoubleNock.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.DoubleNock.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,DoubleNock_Desc"
 msgid "Extra arrow chance +15%"
-msgstr ""
+msgstr "Extra arrow chance +15%"
 
 #. Key:	DoubleNock_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.DoubleNock.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.DoubleNock.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,DoubleNock_Name"
 msgid "Double Nock"
-msgstr ""
+msgstr "Double Nock"
 
 #. Key:	EagleEye_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.EagleEye.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.EagleEye.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,EagleEye_Desc"
 msgid "Zoom further with the bow."
-msgstr ""
+msgstr "Zoom further with the bow."
 
 #. Key:	EagleEye_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.EagleEye.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.EagleEye.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,EagleEye_Name"
 msgid "Eagle Eye"
-msgstr ""
+msgstr "Eagle Eye"
 
 #. Key:	Heartseeker_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Heartseeker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Heartseeker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Heartseeker_Desc"
 msgid "A full headshot pierces armor."
-msgstr ""
+msgstr "A full headshot pierces armor."
 
 #. Key:	Heartseeker_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Heartseeker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Heartseeker.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Heartseeker_Name"
 msgid "Heartseeker"
-msgstr ""
+msgstr "Heartseeker"
 
 #. Key:	HuntersPatience_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.HuntersPatience.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.HuntersPatience.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,HuntersPatience_Desc"
 msgid "Sneak attack damage +30%"
-msgstr ""
+msgstr "Sneak attack damage +30%"
 
 #. Key:	HuntersPatience_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.HuntersPatience.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.HuntersPatience.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,HuntersPatience_Name"
 msgid "Hunter's Patience"
-msgstr ""
+msgstr "Hunter's Patience"
 
 #. Key:	Marksman_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Marksman.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Marksman.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Marksman_Desc"
 msgid "Moving targets are easier to hit."
-msgstr ""
+msgstr "Moving targets are easier to hit."
 
 #. Key:	Marksman_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Marksman.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Marksman.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Marksman_Name"
 msgid "Marksman"
-msgstr ""
+msgstr "Marksman"
 
 #. Key:	NimbleFeet_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.NimbleFeet.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.NimbleFeet.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,NimbleFeet_Desc"
 msgid "Move speed while aiming +5%"
-msgstr ""
+msgstr "Move speed while aiming +5%"
 
 #. Key:	NimbleFeet_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.NimbleFeet.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.NimbleFeet.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,NimbleFeet_Name"
 msgid "Nimble Feet"
-msgstr ""
+msgstr "Nimble Feet"
 
 #. Key:	QuickDraw_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,QuickDraw_Desc"
 msgid "Draw time -5%"
-msgstr ""
+msgstr "Draw time -5%"
 
 #. Key:	QuickDraw_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,QuickDraw_Name"
 msgid "Quick Draw"
-msgstr ""
+msgstr "Quick Draw"
 
 #. Key:	QuickDraw_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,QuickDraw_2_Desc"
 msgid "Draw time -5%"
-msgstr ""
+msgstr "Draw time -5%"
 
 #. Key:	QuickDraw_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.QuickDraw_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,QuickDraw_2_Name"
 msgid "Quick Draw II"
-msgstr ""
+msgstr "Quick Draw II"
 
 #. Key:	Root_Ranged_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Root_Ranged.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Root_Ranged.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Root_Ranged_Desc"
 msgid "Starting point of the Ranged tree."
-msgstr ""
+msgstr "Starting point of the Ranged tree."
 
 #. Key:	Root_Ranged_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Root_Ranged.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Root_Ranged.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Root_Ranged_Name"
 msgid "Ranged"
-msgstr ""
+msgstr "Ranged"
 
 #. Key:	Scout_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Scout.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Scout.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Scout_Desc"
 msgid "Enemies you hit are briefly visible through walls."
-msgstr ""
+msgstr "Enemies you hit are briefly visible through walls."
 
 #. Key:	Scout_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Scout.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Scout.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Scout_Name"
 msgid "Scout"
-msgstr ""
+msgstr "Scout"
 
 #. Key:	Snare_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Snare.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Snare.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Snare_Desc"
 msgid "Trap hold duration +5%"
-msgstr ""
+msgstr "Trap hold duration +5%"
 
 #. Key:	Snare_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Snare.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Snare.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Snare_Name"
 msgid "Snare"
-msgstr ""
+msgstr "Snare"
 
 #. Key:	Spellshot_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Spellshot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Spellshot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Spellshot_Desc"
 msgid "Arrows carry your element."
-msgstr ""
+msgstr "Arrows carry your element."
 
 #. Key:	Spellshot_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Spellshot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.Spellshot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Spellshot_Name"
 msgid "Spellshot"
-msgstr ""
+msgstr "Spellshot"
 
 #. Key:	SteadyAim_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.SteadyAim.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.SteadyAim.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,SteadyAim_Desc"
 msgid "Aim sway -5%"
-msgstr ""
+msgstr "Aim sway -5%"
 
 #. Key:	SteadyAim_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.SteadyAim.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.SteadyAim.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,SteadyAim_Name"
 msgid "Steady Aim"
-msgstr ""
+msgstr "Steady Aim"
 
 #. Key:	ThrowingArm_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ThrowingArm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ThrowingArm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,ThrowingArm_Desc"
 msgid "Throwing weapon damage +10%, Throw range +5%"
-msgstr ""
+msgstr "Throwing weapon damage +10%, Throw range +5%"
 
 #. Key:	ThrowingArm_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ThrowingArm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.ThrowingArm.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,ThrowingArm_Name"
 msgid "Throwing Arm"
-msgstr ""
+msgstr "Throwing Arm"
 
 #. Key:	WeakSpot_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,WeakSpot_Desc"
 msgid "Headshot damage +5%"
-msgstr ""
+msgstr "Headshot damage +5%"
 
 #. Key:	WeakSpot_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,WeakSpot_Name"
 msgid "Weak Spot"
-msgstr ""
+msgstr "Weak Spot"
 
 #. Key:	WeakSpot_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,WeakSpot_2_Desc"
 msgid "Headshot damage +5%"
-msgstr ""
+msgstr "Headshot damage +5%"
 
 #. Key:	WeakSpot_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,WeakSpot_2_Name"
 msgid "Weak Spot II"
-msgstr ""
+msgstr "Weak Spot II"
 
 #. Key:	WeakSpot_3_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,WeakSpot_3_Desc"
 msgid "Headshot damage +5%"
-msgstr ""
+msgstr "Headshot damage +5%"
 
 #. Key:	WeakSpot_3_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Ranged.DT_AshSkills_Ranged.WeakSpot_3.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,WeakSpot_3_Name"
 msgid "Weak Spot III"
-msgstr ""
+msgstr "Weak Spot III"
 
 #. Key:	Arc_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Arc.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Arc.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Arc_Desc"
 msgid "Lightning arcs between nearby enemies."
-msgstr ""
+msgstr "Lightning arcs between nearby enemies."
 
 #. Key:	Arc_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Arc.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Arc.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Arc_Name"
 msgid "Arc"
-msgstr ""
+msgstr "Arc"
 
 #. Key:	BeastTongue_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.BeastTongue.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.BeastTongue.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,BeastTongue_Desc"
 msgid "Animal aggression -5%"
-msgstr ""
+msgstr "Animal aggression -5%"
 
 #. Key:	BeastTongue_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.BeastTongue.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.BeastTongue.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,BeastTongue_Name"
 msgid "Beast Tongue"
-msgstr ""
+msgstr "Beast Tongue"
 
 #. Key:	DeepWell_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,DeepWell_Desc"
 msgid "Mana regeneration +50%"
-msgstr ""
+msgstr "Mana regeneration +50%"
 
 #. Key:	DeepWell_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,DeepWell_Name"
 msgid "Deep Well"
-msgstr ""
+msgstr "Deep Well"
 
 #. Key:	DeepWell_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,DeepWell_2_Desc"
 msgid "Mana regeneration +50%"
-msgstr ""
+msgstr "Mana regeneration +50%"
 
 #. Key:	DeepWell_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.DeepWell_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,DeepWell_2_Name"
 msgid "Deep Well II"
-msgstr ""
+msgstr "Deep Well II"
 
 #. Key:	Focus_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Focus.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Focus.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Focus_Desc"
 msgid "Bundle your weaving: spells last longer."
-msgstr ""
+msgstr "Bundle your weaving: spells last longer."
 
 #. Key:	Focus_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Focus.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Focus.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Focus_Name"
 msgid "Focus"
-msgstr ""
+msgstr "Focus"
 
 #. Key:	Frostbite_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Frostbite.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Frostbite.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Frostbite_Desc"
 msgid "Ice damage +10%, Slow strength +5%"
-msgstr ""
+msgstr "Ice damage +10%, Slow strength +5%"
 
 #. Key:	Frostbite_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Frostbite.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Frostbite.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Frostbite_Name"
 msgid "Frostbite"
-msgstr ""
+msgstr "Frostbite"
 
 #. Key:	GentleWeave_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,GentleWeave_Desc"
 msgid "Mana drawn from region -5%"
-msgstr ""
+msgstr "Mana drawn from region -5%"
 
 #. Key:	GentleWeave_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,GentleWeave_Name"
 msgid "Gentle Weave"
-msgstr ""
+msgstr "Gentle Weave"
 
 #. Key:	GentleWeave_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,GentleWeave_2_Desc"
 msgid "Mana drawn from region -5%"
-msgstr ""
+msgstr "Mana drawn from region -5%"
 
 #. Key:	GentleWeave_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GentleWeave_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,GentleWeave_2_Name"
 msgid "Gentle Weave II"
-msgstr ""
+msgstr "Gentle Weave II"
 
 #. Key:	GreenFire_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GreenFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GreenFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,GreenFire_Desc"
 msgid "Fire spells do not burn living land."
-msgstr ""
+msgstr "Fire spells do not burn living land."
 
 #. Key:	GreenFire_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GreenFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.GreenFire.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,GreenFire_Name"
 msgid "Green Fire"
-msgstr ""
+msgstr "Green Fire"
 
 #. Key:	Heartwood_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Heartwood.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Heartwood.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Heartwood_Desc"
 msgid "Roots hold enemies fast."
-msgstr ""
+msgstr "Roots hold enemies fast."
 
 #. Key:	Heartwood_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Heartwood.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Heartwood.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Heartwood_Name"
 msgid "Heartwood"
-msgstr ""
+msgstr "Heartwood"
 
 #. Key:	HerbalWeave_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.HerbalWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.HerbalWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,HerbalWeave_Desc"
 msgid "Healing spells can use herbs instead of mana."
-msgstr ""
+msgstr "Healing spells can use herbs instead of mana."
 
 #. Key:	HerbalWeave_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.HerbalWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.HerbalWeave.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,HerbalWeave_Name"
 msgid "Herbal Weave"
-msgstr ""
+msgstr "Herbal Weave"
 
 #. Key:	Kindle_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Kindle.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Kindle.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Kindle_Desc"
 msgid "Fire damage +10%, Burn duration +5%"
-msgstr ""
+msgstr "Fire damage +10%, Burn duration +5%"
 
 #. Key:	Kindle_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Kindle.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Kindle.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Kindle_Name"
 msgid "Kindle"
-msgstr ""
+msgstr "Kindle"
 
 #. Key:	Lifebloom_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Lifebloom.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Lifebloom.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Lifebloom_Desc"
 msgid "Herbs sprout where you heal."
-msgstr ""
+msgstr "Herbs sprout where you heal."
 
 #. Key:	Lifebloom_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Lifebloom.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Lifebloom.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Lifebloom_Name"
 msgid "Lifebloom"
-msgstr ""
+msgstr "Lifebloom"
 
 #. Key:	Mending_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Mending_Desc"
 msgid "Spell healing +7%"
-msgstr ""
+msgstr "Spell healing +7%"
 
 #. Key:	Mending_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Mending_Name"
 msgid "Mending"
-msgstr ""
+msgstr "Mending"
 
 #. Key:	Mending_2_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Mending_2_Desc"
 msgid "Spell healing +8%"
-msgstr ""
+msgstr "Spell healing +8%"
 
 #. Key:	Mending_2_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Mending_2.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Mending_2_Name"
 msgid "Mending II"
-msgstr ""
+msgstr "Mending II"
 
 #. Key:	QuietHand_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.QuietHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.QuietHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,QuietHand_Desc"
 msgid "Spell attention -5%"
-msgstr ""
+msgstr "Spell attention -5%"
 
 #. Key:	QuietHand_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.QuietHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.QuietHand.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,QuietHand_Name"
 msgid "Quiet Hand"
-msgstr ""
+msgstr "Quiet Hand"
 
 #. Key:	Root_Weaving_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Root_Weaving.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Root_Weaving.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Root_Weaving_Desc"
 msgid "Starting point of the Weaving tree."
-msgstr ""
+msgstr "Starting point of the Weaving tree."
 
 #. Key:	Root_Weaving_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Root_Weaving.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Root_Weaving.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Root_Weaving_Name"
 msgid "Weaving"
-msgstr ""
+msgstr "Weaving"
 
 #. Key:	Sanctuary_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Sanctuary.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Sanctuary.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Sanctuary_Desc"
 msgid "Mana regeneration in own ward +5%"
-msgstr ""
+msgstr "Mana regeneration in own ward +5%"
 
 #. Key:	Sanctuary_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Sanctuary.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Sanctuary.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Sanctuary_Name"
 msgid "Sanctuary"
-msgstr ""
+msgstr "Sanctuary"
 
 #. Key:	SealKin_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.SealKin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.SealKin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,SealKin_Desc"
 msgid "Inherit the power of the seals."
-msgstr ""
+msgstr "Inherit the power of the seals."
 
 #. Key:	SealKin_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.SealKin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.SealKin.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,SealKin_Name"
 msgid "Seal Kin"
-msgstr ""
+msgstr "Seal Kin"
 
 #. Key:	Tempest_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Tempest.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Tempest.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Tempest_Desc"
 msgid "Spell damage +5%, Spell mana cost -5%"
-msgstr ""
+msgstr "Spell damage +5%, Spell mana cost -5%"
 
 #. Key:	Tempest_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Tempest.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Tempest.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Tempest_Name"
 msgid "Tempest"
-msgstr ""
+msgstr "Tempest"
 
 #. Key:	Verdant_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Verdant.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Verdant.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Verdant_Desc"
 msgid "Weaving leaves green life where it lands."
-msgstr ""
+msgstr "Weaving leaves green life where it lands."
 
 #. Key:	Verdant_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Verdant.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Verdant.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Verdant_Name"
 msgid "Verdant"
-msgstr ""
+msgstr "Verdant"
 
 #. Key:	Ward_Desc
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Ward.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Ward.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
 msgctxt "AshSkillTree,Ward_Desc"
 msgid "Draw a protective sign that shields allies."
-msgstr ""
+msgstr "Draw a protective sign that shields allies."
 
 #. Key:	Ward_Name
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Ward.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 #: /Game/Ash/Core/Data/SkillTree/DT_AshSkills_Weaving.DT_AshSkills_Weaving.Ward.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillName_3_ECB120B04751E7E6A7FDDFB41A513B1E
 msgctxt "AshSkillTree,Ward_Name"
 msgid "Ward"
-msgstr ""
+msgstr "Ward"
 
 #. Key:	C34D891546704380F87DE5A8B7D8A1BF
 #. SourceLocation:	/Game/Ash/Core/Data/SkillTree/DT_PowerSkills.DT_PowerSkills.skill:power_01.WidgetSettings_9_2201FA474B3216BC98410F82F7F4496F.SkillDescription_5_FB30696640501CA3103592BE204AB9AC
@@ -12113,6 +12122,13 @@ msgstr "PLAYER INVENTORY"
 msgctxt "ST_AshUI,inv.rare"
 msgid "Rare /"
 msgstr "Rare /"
+
+#. Key:	inv.repair_all_q
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.repair_all_q"
+msgid "Repair all damaged items? The costs come from your backpack."
+msgstr "Repair all damaged items? The costs come from your backpack."
 
 #. Key:	inv.ring
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19963,19 +19979,19 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Covered Wooden Table"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "CRAFT"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
 msgstr "Craft"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
+msgstr "CRAFT"
 
 #. Key:	src:Crafting
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -28544,7 +28560,7 @@ msgstr "Next level"
 #: /Game/Ash/UI/SkillTree/W_SkillCategory.W_SkillCategory_C:WidgetTree.TextBlock_8.Text
 msgctxt ",A8FBE38847328404140FB6B91BC48E99"
 msgid "POINTS"
-msgstr ""
+msgstr "POINTS"
 
 #. Key:	51ED1BE04AFC8A5A0AB8168620E3A155
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillMenu.W_SkillMenu_C:WidgetTree.W_InputHelp_3.Info
@@ -28558,77 +28574,77 @@ msgstr "Close Inventory"
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 msgctxt "AshSkillTree,SperreErwachen"
 msgid "Awakens at a seal"
-msgstr ""
+msgstr "Awakens at a seal"
 
 #. Key:	SperreStufe10
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 msgctxt "AshSkillTree,SperreStufe10"
 msgid "Requires level 10"
-msgstr ""
+msgstr "Requires level 10"
 
 #. Key:	SperreStufe15
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 msgctxt "AshSkillTree,SperreStufe15"
 msgid "Requires level 15"
-msgstr ""
+msgstr "Requires level 15"
 
 #. Key:	SperreStufe5
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 msgctxt "AshSkillTree,SperreStufe5"
 msgid "Requires level 5"
-msgstr ""
+msgstr "Requires level 5"
 
 #. Key:	SperreWaffe
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:AshSperrgrund [Script Bytecode]
 msgctxt "AshSkillTree,SperreWaffe"
 msgid "Needs a weapon of this kind"
-msgstr ""
+msgstr "Needs a weapon of this kind"
 
 #. Key:	SkillsTitle
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Build Widget [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Build Widget [Script Bytecode]
 msgctxt "AshSkillTree,SkillsTitle"
 msgid "Skills"
-msgstr ""
+msgstr "Skills"
 
 #. Key:	3E8BFB7F4A9BB652D245C4A93C9389A6
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 msgctxt ",3E8BFB7F4A9BB652D245C4A93C9389A6"
 msgid "Points"
-msgstr ""
+msgstr "Points"
 
 #. Key:	734E0C2942BD5D2CC8B7ED8BC545BB1C
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 msgctxt ",734E0C2942BD5D2CC8B7ED8BC545BB1C"
 msgid "Point"
-msgstr ""
+msgstr "Point"
 
 #. Key:	A30D8980439CA59C93554EAF9D2E3C19
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 msgctxt ",A30D8980439CA59C93554EAF9D2E3C19"
 msgid "ACTIVE"
-msgstr ""
+msgstr "ACTIVE"
 
 #. Key:	F5D9938F47E5FC2BA3E4678CF51BC212
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 msgctxt ",F5D9938F47E5FC2BA3E4678CF51BC212"
 msgid "LOCKED"
-msgstr ""
+msgstr "LOCKED"
 
 #. Key:	RequiresFmt
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:Update Skill Description [Script Bytecode]
 msgctxt "AshSkillTree,RequiresFmt"
 msgid "{Amount} Skill {Point}"
-msgstr ""
+msgstr "{Amount} Skill {Point}"
 
 #. Key:	BDC8423B421D8CB77FC5E3B0A3168876
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:WidgetTree.Description_Text.Text
@@ -28698,14 +28714,14 @@ msgstr "Activate"
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:WidgetTree.TextBlock_12.Text
 msgctxt ",542019D24807F057EFAEFCBBF4672871"
 msgid "POINTS"
-msgstr ""
+msgstr "POINTS"
 
 #. Key:	A4A27D6F43E09178055621982DA5038A
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:WidgetTree.TextBlock_15.Text
 #: /Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:WidgetTree.TextBlock_15.Text
 msgctxt ",A4A27D6F43E09178055621982DA5038A"
 msgid "REQUIRES:"
-msgstr ""
+msgstr "REQUIRES:"
 
 #. Key:	7F6B65DA490771F4F5D64E89E7F34F34
 #. SourceLocation:	/Game/Ash/UI/SkillTree/W_SkillTreeMenu.W_SkillTreeMenu_C:WidgetTree.TextBlock_2.Text
