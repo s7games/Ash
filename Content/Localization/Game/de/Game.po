@@ -2,7 +2,16 @@
 # Copyright S7 Games. All Rights Reserved.
 # 
 msgid ""
-msgstr "Project-Id-Version: Game\nPOT-Creation-Date: 2026-11-20 04:42\nPO-Revision-Date: 2026-11-20 04:42\nLanguage-Team: \nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr ""
+"Project-Id-Version: Game\n"
+"POT-Creation-Date: 2026-11-22 15:04\n"
+"PO-Revision-Date: 2026-11-22 15:04\n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Key:	5F43B8DC4F5B07C47915658CE3C21C9B
 #. SourceLocation:	/Game/Ash/Buildings/Blueprints/Harvestable/BP_Harvestable_Carrot.Default__BP_Harvestable_Carrot_C.Name
@@ -115,6 +124,69 @@ msgstr "Kraut"
 msgctxt ",24FC0B654106B9BAF9B97F94F3A90D8D"
 msgid "Wheat"
 msgstr "Weizen"
+
+#. Key:	quest.fischer.turnin.Give
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(0).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(0).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
+msgctxt "AshQuest,quest.fischer.turnin.Give"
+msgid "[Hand over the fish]"
+msgstr "[Fische abgeben]"
+
+#. Key:	quest.fischer.turnin.Turnin0
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(0).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(0).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.turnin.Turnin0"
+msgid "Is that my catch?"
+msgstr "Ist das mein Fang?"
+
+#. Key:	quest.fischer.turnin.Turnin1
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(1).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(1).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.turnin.Turnin1"
+msgid "Fine fish. Here, for your trouble."
+msgstr "Feine Fische. Hier, für deine Mühe."
+
+#. Key:	quest.fischer.offer.Yes
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(0).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(0).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
+msgctxt "AshQuest,quest.fischer.offer.Yes"
+msgid "[Accept]"
+msgstr "[Annehmen]"
+
+#. Key:	quest.fischer.offer.No
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(1).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(1).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
+msgctxt "AshQuest,quest.fischer.offer.No"
+msgid "[Not now]"
+msgstr "[Jetzt nicht]"
+
+#. Key:	quest.fischer.offer.Offer0
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.offer.Offer0"
+msgid "Catch me 3 Blue Fish and 2 Orange Fish."
+msgstr "Fang mir 3 Blaue Fische und 2 Orange Fische."
+
+#. Key:	quest.fischer.offer.Offer1
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(1).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(1).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.offer.Offer1"
+msgid "Good. Bring them back to me."
+msgstr "Gut. Bring sie mir zurück."
+
+#. Key:	quest.fischer.offer.Offer2
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(2).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(2).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.offer.Offer2"
+msgid "Come back when you have time."
+msgstr "Komm wieder, wenn du Zeit hast."
+
+#. Key:	quest.fischer.wait.Wait0
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Warten.Default__Dialogue_AshFischer_Warten_C.Branches(0).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Warten.Default__Dialogue_AshFischer_Warten_C.Branches(0).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.wait.Wait0"
+msgid "Still need 3 Blue Fish and 2 Orange Fish. The lake is that way."
+msgstr "Ich brauche noch 3 Blaue Fische und 2 Orange Fische. Der See liegt in jener Richtung."
 
 #. Key:	673A4A574A5DED7EFCD36D90765D2449
 #. SourceLocation:	/Game/Ash/Core/BP_PlayerController.BP_PlayerController_C:ExecuteUbergraph_BP_PlayerController [Script Bytecode]
@@ -382,12 +454,26 @@ msgctxt "AshItems,Ash_Bag_Cloth.Desc"
 msgid "Sturdy cloth bag. Used for storing and carrying extra items that don't fit in your pockets."
 msgstr "Stabiler Stoffbeutel. Trägt, was nicht mehr in die Taschen passt."
 
+#. Key:	Ash_Bait_Bread.Desc
+#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bait_Bread.Description_9_1F4451EE4759095BA0D31BB237483A5E
+#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bait_Bread.Description_9_1F4451EE4759095BA0D31BB237483A5E
+msgctxt "AshItems,Ash_Bait_Bread.Desc"
+msgid "Crumbs of bread. Big fish come more often."
+msgstr "Brotkrumen. Große Fische kommen öfter."
+
+#. Key:	Ash_Bait_Meat.Desc
+#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bait_Meat.Description_9_1F4451EE4759095BA0D31BB237483A5E
+#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bait_Meat.Description_9_1F4451EE4759095BA0D31BB237483A5E
+msgctxt "AshItems,Ash_Bait_Meat.Desc"
+msgid "Scraps of raw meat. Big fish come much more often."
+msgstr "Fetzen von rohem Fleisch. Große Fische kommen viel öfter."
+
 #. Key:	Ash_Bait_Worms.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bait_Worms.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bait_Worms.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_Bait_Worms.Desc"
 msgid "Ordinary worms. Voodoo pirates use them for the most horrible spells (but that's just a rumour)."
-msgstr ""
+msgstr "Ganz gewöhnliche Würmer. Voodoo-Piraten nutzen sie für ihre schrecklichsten Zauber (aber das ist nur ein Gerücht)."
 
 #. Key:	Ash_Bandage.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Bandage.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2510,6 +2596,13 @@ msgctxt "AshItems,Ash_Fish_Blue_Cooked.Desc"
 msgid "Sates your hunger and provides health while being digested."
 msgstr "Stillt Hunger und gibt beim Verdauen Leben zurück."
 
+#. Key:	Ash_Fish_Lake_Big.Desc
+#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Lake_Big.Description_9_1F4451EE4759095BA0D31BB237483A5E
+#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Lake_Big.Description_9_1F4451EE4759095BA0D31BB237483A5E
+msgctxt "AshItems,Ash_Fish_Lake_Big.Desc"
+msgid "A heavy fish from the deep lake. Eating it raw sates hunger, but is unhealthy."
+msgstr "Ein schwerer Fisch aus dem tiefen See. Roh gegessen macht er satt, ist aber ungesund."
+
 #. Key:	Ash_Fish_Orange.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Orange.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Fish_Orange.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -2528,8 +2621,8 @@ msgstr "Stillt Hunger und gibt beim Verdauen Leben zurück."
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_FishingRod.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_FishingRod.Description_9_1F4451EE4759095BA0D31BB237483A5E
 msgctxt "AshItems,Ash_FishingRod.Desc"
-msgid "Wooden rod. Use to catch fish. Don't forget to dig up worms!"
-msgstr "Eine Holzangel zum Fischen. Vergiss nicht, Würmer auszugraben."
+msgid "Wooden rod. Use it to catch fish; bait makes them bite sooner."
+msgstr "Eine Holzangel zum Fischen. Köder lässt die Fische schneller anbeißen."
 
 #. Key:	Ash_Flax.Desc
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Ash_Flax.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -3630,13 +3723,6 @@ msgctxt ",76F38A4D4AA2BB8ECA6099ADED3A88BD"
 msgid "A light melee weapon and utility tool."
 msgstr ""
 
-#. Key:	2E6F3B5C4235C3F4D83EE0ADCCA7D436
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.LargeStorageChest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.LargeStorageChest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",2E6F3B5C4235C3F4D83EE0ADCCA7D436"
-msgid "Large chest where you can leave lot of your items!"
-msgstr ""
-
 #. Key:	6B9A78E4432FED1E6F7AE097EF5D5376
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Leather.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Leather.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4001,13 +4087,6 @@ msgctxt ",9851923343F6F13E744DF79BB2603DB2"
 msgid "Modular stone window frame."
 msgstr "Stein-Fensterrahmen."
 
-#. Key:	575782FA4B2F8A20AA7AE4B61B5CBB91
-#. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.StorageChest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-#: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.StorageChest.Description_9_1F4451EE4759095BA0D31BB237483A5E
-msgctxt ",575782FA4B2F8A20AA7AE4B61B5CBB91"
-msgid "A secure container for storing valuable items."
-msgstr "Ein sicherer Behälter für Wertvolles."
-
 #. Key:	4B70B065494AE6124EEF74844187340F
 #. SourceLocation:	/Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sword.Description_9_1F4451EE4759095BA0D31BB237483A5E
 #: /Game/Ash/Core/Data/Inventory/DT_ItemData.DT_ItemData.Sword.Description_9_1F4451EE4759095BA0D31BB237483A5E
@@ -4313,15 +4392,15 @@ msgstr "Sprich mit Loba"
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Description_13_0930AC3D4E724E6B427D9F97F8BACB02
 #: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Description_13_0930AC3D4E724E6B427D9F97F8BACB02
 msgctxt ",4C1467ED4B3CF2AEDB454FAD8668A6CE"
-msgid "Joe wants to fish with me. At least I will have something to eat..."
-msgstr "Joe will mit mir angeln. Dann habe ich wenigstens etwas zu essen."
+msgid "The fisherman on the east pier wants a catch of fresh fish."
+msgstr "Der Fischer am Ost-Steg will einen Fang frischer Fische."
 
 #. Key:	6EA7C9DE4D6AA27AE02380915ABFD76A
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Name_11_2FB7B8444C95DD480E854C8EC9392836
 #: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Name_11_2FB7B8444C95DD480E854C8EC9392836
 msgctxt ",6EA7C9DE4D6AA27AE02380915ABFD76A"
-msgid "Fishing with Joe"
-msgstr "Angeln mit Joe"
+msgid "Fishing for the Fisherman"
+msgstr "Fischen für den Fischer"
 
 #. Key:	1AD9F1E2478A07E2766B828614B0C406
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(0).Sequences_21_832673394BB9C2C3B9995898660984F6.Description_4_1EE85D704C8413C4C53DBDA3BA4B169D
@@ -4341,50 +4420,29 @@ msgstr "Fische gefangen"
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(0).Sequences_21_832673394BB9C2C3B9995898660984F6.Title_2_C0C655704B37ED42F669B3BF7BDC58C2
 #: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(0).Sequences_21_832673394BB9C2C3B9995898660984F6.Title_2_C0C655704B37ED42F669B3BF7BDC58C2
 msgctxt ",EA6424E941B405D40988589E9DA71DF1"
-msgid "Fishing with Joe"
-msgstr "Angeln mit Joe"
+msgid "Fishing for the Fisherman"
+msgstr "Fischen für den Fischer"
 
 #. Key:	67FD8D6D48A1413E907A5E9FBBBD5E88
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(1).Sequences_21_832673394BB9C2C3B9995898660984F6.Description_4_1EE85D704C8413C4C53DBDA3BA4B169D
 #: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(1).Sequences_21_832673394BB9C2C3B9995898660984F6.Description_4_1EE85D704C8413C4C53DBDA3BA4B169D
 msgctxt ",67FD8D6D48A1413E907A5E9FBBBD5E88"
-msgid "Talk to Joe."
-msgstr "Sprich mit Joe."
+msgid "Bring the fish to the fisherman."
+msgstr "Bring dem Fischer die Fische."
 
 #. Key:	BDFF1DC340445AD59C79FA88575DE7C9
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(1).Sequences_21_832673394BB9C2C3B9995898660984F6.Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9(0).Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9.ObjectiveInformation_5_51167648440FB13ABAE1C2B042F37703.Title_5_7891525045A643606186D88B58CF5108
 #: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(1).Sequences_21_832673394BB9C2C3B9995898660984F6.Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9(0).Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9.ObjectiveInformation_5_51167648440FB13ABAE1C2B042F37703.Title_5_7891525045A643606186D88B58CF5108
 msgctxt ",BDFF1DC340445AD59C79FA88575DE7C9"
-msgid "Talk to Joe"
-msgstr "Sprich mit Joe"
+msgid "Hand over the fish"
+msgstr "Fische abgeben"
 
 #. Key:	47EF4AB342BEDF58B306CA80F30E4296
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(1).Sequences_21_832673394BB9C2C3B9995898660984F6.Title_2_C0C655704B37ED42F669B3BF7BDC58C2
 #: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(1).Sequences_21_832673394BB9C2C3B9995898660984F6.Title_2_C0C655704B37ED42F669B3BF7BDC58C2
 msgctxt ",47EF4AB342BEDF58B306CA80F30E4296"
-msgid "Fishing with Joe"
-msgstr "Angeln mit Joe"
-
-#. Key:	908E56E7401B4B1B290A898AEA05B2A8
-#. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(2).Sequences_21_832673394BB9C2C3B9995898660984F6.Description_4_1EE85D704C8413C4C53DBDA3BA4B169D
-#: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(2).Sequences_21_832673394BB9C2C3B9995898660984F6.Description_4_1EE85D704C8413C4C53DBDA3BA4B169D
-msgctxt ",908E56E7401B4B1B290A898AEA05B2A8"
-msgid "Eliminate bandits nearby Scrap Yard."
-msgstr "Vertreibe die Banditen beim Schrottplatz."
-
-#. Key:	FF82842A4652C339B3EC4D8BEDE24BD1
-#. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(2).Sequences_21_832673394BB9C2C3B9995898660984F6.Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9(0).Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9.ObjectiveInformation_5_51167648440FB13ABAE1C2B042F37703.Title_5_7891525045A643606186D88B58CF5108
-#: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(2).Sequences_21_832673394BB9C2C3B9995898660984F6.Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9(0).Objectives_8_C1D14BE94560F837B4ECBB8EB8491FA9.ObjectiveInformation_5_51167648440FB13ABAE1C2B042F37703.Title_5_7891525045A643606186D88B58CF5108
-msgctxt ",FF82842A4652C339B3EC4D8BEDE24BD1"
-msgid "Bandits eliminated"
-msgstr "Banditen besiegt"
-
-#. Key:	FA987999436B3CC12F2FC1803058390A
-#. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(2).Sequences_21_832673394BB9C2C3B9995898660984F6.Title_2_C0C655704B37ED42F669B3BF7BDC58C2
-#: /Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:fishing.Sequences_21_832673394BB9C2C3B9995898660984F6(2).Sequences_21_832673394BB9C2C3B9995898660984F6.Title_2_C0C655704B37ED42F669B3BF7BDC58C2
-msgctxt ",FA987999436B3CC12F2FC1803058390A"
-msgid "Bandits Revenge"
-msgstr "Rache der Banditen"
+msgid "Fishing for the Fisherman"
+msgstr "Fischen für den Fischer"
 
 #. Key:	6048848242D914C31E88FFBBFB50B9DD
 #. SourceLocation:	/Game/Ash/Core/Data/Mission/DT_Missions.DT_Missions.mission:joe.Description_13_0930AC3D4E724E6B427D9F97F8BACB02
@@ -12079,6 +12137,13 @@ msgctxt "ST_AshUI,inv.equip"
 msgid "Equip"
 msgstr "Ausrüsten"
 
+#. Key:	inv.fill
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,inv.fill"
+msgid "Fill"
+msgstr "Füllen"
+
 #. Key:	inv.legendary
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -12204,6 +12269,34 @@ msgstr "Stabiler Stoffbeutel. Trägt, was nicht mehr in die Taschen passt."
 msgctxt "ST_AshUI,item.ash_bag_cloth.name"
 msgid "Cloth Bag"
 msgstr "Stoffbeutel"
+
+#. Key:	item.ash_bait_bread.desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,item.ash_bait_bread.desc"
+msgid "Crumbs of bread. Big fish come more often."
+msgstr "Brotkrumen. Große Fische kommen öfter."
+
+#. Key:	item.ash_bait_bread.name
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,item.ash_bait_bread.name"
+msgid "Bread Crumbs"
+msgstr "Brotkrumen"
+
+#. Key:	item.ash_bait_meat.desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,item.ash_bait_meat.desc"
+msgid "Scraps of raw meat. Big fish come much more often."
+msgstr "Fetzen von rohem Fleisch. Große Fische kommen viel öfter."
+
+#. Key:	item.ash_bait_meat.name
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,item.ash_bait_meat.name"
+msgid "Bait Meat"
+msgstr "Fleischköder"
 
 #. Key:	item.ash_bandage.desc
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -14892,6 +14985,20 @@ msgstr "Sorgsam gesammelte Pflanzenfasern. Gut für Garn, Stoff oder Seil."
 msgctxt "ST_AshUI,item.ash_fiber.name"
 msgid "Fiber"
 msgstr "Faser"
+
+#. Key:	item.ash_fish_lake_big.desc
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,item.ash_fish_lake_big.desc"
+msgid "A heavy fish from the deep lake. Eating it raw sates hunger, but is unhealthy."
+msgstr "Ein schwerer Fisch aus dem tiefen See. Roh gegessen macht er satt, ist aber ungesund."
+
+#. Key:	item.ash_fish_lake_big.name
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,item.ash_fish_lake_big.name"
+msgid "Big Lake Fish"
+msgstr "Großer Seefisch"
 
 #. Key:	item.ash_food_fishsoup.desc
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18891,6 +18998,13 @@ msgctxt "ST_AshUI,src:Backpack full\\, only part picked up"
 msgid "Backpack full, only part picked up"
 msgstr "Rucksack voll, nur ein Teil aufgenommen"
 
+#. Key:	src:Bait Meat
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Bait Meat"
+msgid "Bait Meat"
+msgstr "Fleischköder"
+
 #. Key:	src:Bandage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -18974,6 +19088,13 @@ msgstr "Blasebalg"
 msgctxt "ST_AshUI,src:Bett"
 msgid "Bed"
 msgstr "Bett"
+
+#. Key:	src:Big Lake Fish
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Big Lake Fish"
+msgid "Big Lake Fish"
+msgstr "Großer Seefisch"
 
 #. Key:	src:Big Pot
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -19170,6 +19291,13 @@ msgstr "Bow & Arrow"
 msgctxt "ST_AshUI,src:Bread"
 msgid "Bread"
 msgstr "Brot"
+
+#. Key:	src:Bread Crumbs
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Bread Crumbs"
+msgid "Bread Crumbs"
+msgstr "Brotkrumen"
 
 #. Key:	src:Brown Mushroom
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -27009,7 +27137,7 @@ msgstr "Welt-Einstellungen"
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Worms"
 msgid "Worms"
-msgstr "Worms"
+msgstr "Würmer"
 
 #. Key:	src:Yarrow
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -31126,7 +31254,7 @@ msgstr ""
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_10.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_10.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_9_Chest_Hilfe_Description"
-msgid "Two chests: fill one, empty the other.\nMove items in and out and check the 20 slots."
+msgid "Three chests: Simple Chest (10 slots), Chest (20), Storage Chest (40).\nFill one, empty another and check the slots."
 msgstr ""
 
 #. Key:	AshT_9_Chest_Hilfe_Name
@@ -31252,7 +31380,7 @@ msgstr ""
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_19.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_19.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Waldstueck_Hilfe_Description"
-msgid "Fell the trees with a hatchet from the chest.\nThe knife is the counter-check: it does no damage.\nSoftwood gives wood, sticks and sometimes fiber or resin.\nHardwood gives oak wood, ash trees give ash wood.\nStand clear, the trees fall over."
+msgid "Fell the trees with a hatchet from the chest. The knife is the counter-check: it does no damage.\nSoftwood (spruce, pine, cedar) gives softwood, sticks and sometimes fiber or resin.\nHardwood (oak, hornbeam, beech) gives hardwood. Ash trees give ash wood.\nBigger trees give more. A stump stays and the tree grows back after 3 days.\nResin and a stick make a torch."
 msgstr ""
 
 #. Key:	AshT_Waldstueck_Hilfe_Name
@@ -31274,6 +31402,104 @@ msgstr ""
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_2.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Welt_Hilfe_Name"
 msgid "Gather, Fire, Animals"
+msgstr ""
+
+#. Key:	AshT_Haus_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_Haus_Hilfe_Description"
+msgid "Five houses: merchant's house, hut, house at the pond, east and west dwelling. Walk in through the door and go up the stairs.\nThe west dwelling stands on stilts: its stairs lead up to the porch and the upper floor.\nCheck that you can enter every house and reach every floor."
+msgstr ""
+
+#. Key:	AshT_Haus_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_Haus_Hilfe_Name"
+msgid "Houses"
+msgstr ""
+
+#. Key:	AshT_See_Angeln_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_See_Angeln_Hilfe_Description"
+msgid "Take a Fishing Rod and bait from the chest on the shore. Bait is Bread Crumbs or Meat Bait, both made at the Workbench; bait makes fish bite sooner.\nWalk onto the jetty and cast with attack. Wait for the bite, then hold attack to reel in and release to give line.\nPulling too hard snaps the line, too little lets the fish get away.\nLake, river and stream each give different fish."
+msgstr ""
+
+#. Key:	AshT_See_Angeln_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_See_Angeln_Hilfe_Name"
+msgid "Fishing"
+msgstr ""
+
+#. Key:	AshT_See_Tauchen_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_See_Tauchen_Hilfe_Description"
+msgid "Swim out to the deep zone (4.7 m) and dive down. Air lasts 45 seconds; a thin ring around the crosshair shrinks below 70 percent air, and the edges of the screen darken below 25 percent.\nA sunken chest lies on the bottom. It holds bait and fiber. Surface to breathe in."
+msgstr ""
+
+#. Key:	AshT_See_Tauchen_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_See_Tauchen_Hilfe_Name"
+msgid "Diving"
+msgstr ""
+
+#. Key:	AshT_Dorf_Brunnen_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_Dorf_Brunnen_Hilfe_Description"
+msgid "Put empty bottles inside and press Fill.\nOpen the well with E (8 slots). Fill turns every empty bottle, waterskin and watering can inside into a full one.\nNot craftable: this well only stands on maps."
+msgstr ""
+
+#. Key:	AshT_Dorf_Brunnen_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_Dorf_Brunnen_Hilfe_Name"
+msgid "Well (decor, works)"
+msgstr ""
+
+#. Key:	AshT_See_Fischer_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_See_Fischer_Hilfe_Description"
+msgid "Test quest giver at the east pier. Press E: he asks for 3 Blue Fish and 2 Orange Fish. Accept, catch the fish with a Fishing Rod from the chest (bait helps), then talk to him again to hand them over: the fish are taken and you get XP. Quests start only here, never by themselves."
+msgstr ""
+
+#. Key:	AshT_See_Fischer_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_See_Fischer_Hilfe_Name"
+msgid "Fisherman · Quest giver"
+msgstr ""
+
+#. Key:	AshT_6_Well_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_6_Well_Hilfe_Description"
+msgid "Put empty bottles inside and press Fill.\nOpen the well with E (8 slots). Fill turns every empty bottle, waterskin and watering can inside into a full one.\nCraft it and place it like any building."
+msgstr ""
+
+#. Key:	AshT_6_Well_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_6_Well_Hilfe_Name"
+msgid "Well (craftable)"
+msgstr ""
+
+#. Key:	AshT_Dorf_Stein_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_Dorf_Stein_Hilfe_Description"
+msgid "Put empty bottles inside and press Fill.\nOpen the well with E (8 slots). Fill turns every empty bottle, waterskin and watering can inside into a full one.\nNot craftable: this well only stands on maps."
+msgstr ""
+
+#. Key:	AshT_Dorf_Stein_Hilfe_Name
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
+msgctxt "AshTests,AshT_Dorf_Stein_Hilfe_Name"
+msgid "Stone Well (decor, works)"
 msgstr ""
 
 #. Key:	AshT_2_Rohstoffe_Hilfe_Description
