@@ -27601,6 +27601,13 @@ msgctxt "ST_AshUI,w2.trade_role"
 msgid "Trader"
 msgstr "Trader"
 
+#. Key:	water.drink_fill
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,water.drink_fill"
+msgid "Drink Water · Hold E: Fill"
+msgstr "Drink Water · Hold E: Fill"
+
 #. Key:	win.coop
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -31217,8 +31224,8 @@ msgstr ""
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_17.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_17.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Wasser_Hilfe_Description"
-msgid "Swim, drink and fill the empty bottles and the waterskin."
-msgstr "Swim, drink and fill the empty bottles and the waterskin."
+msgid "Swim and drink (press E at the water). Hold E to fill the empty bottles and the waterskin."
+msgstr "Swim and drink (press E at the water). Hold E to fill the empty bottles and the waterskin."
 
 #. Key:	AshT_Wasser_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_17.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
