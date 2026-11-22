@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-22 15:04\n"
-"PO-Revision-Date: 2026-11-22 15:04\n"
+"POT-Creation-Date: 2026-11-22 15:25\n"
+"PO-Revision-Date: 2026-11-22 15:25\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -145,6 +145,13 @@ msgstr "Is that my catch?"
 msgctxt "AshQuest,quest.fischer.turnin.Turnin1"
 msgid "Fine fish. Here, for your trouble."
 msgstr "Fine fish. Here, for your trouble."
+
+#. Key:	quest.fischer.turnin.Turnin2
+#. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(2).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+#: /Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Abgabe.Default__Dialogue_AshFischer_Abgabe_C.Branches(2).Branches.SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB(0 - Value).SpeakerData_43_95810FDE4A91431ACC5EDDA9E4EFFFAB_Value.SpokenText_14_7E3BB13747942B5FF953DD9F473FED61
+msgctxt "AshQuest,quest.fischer.turnin.Turnin2"
+msgid "You don't have them all yet."
+msgstr "You don't have them all yet."
 
 #. Key:	quest.fischer.offer.Yes
 #. SourceLocation:	/Game/Ash/Characters/Enemies/AI/Characters/NPC/Dialogues/Dialogue_AshFischer_Auftrag.Default__Dialogue_AshFischer_Auftrag_C.Branches(0).Branches.PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6(0).PlayerReplies_10_FB7E054141ADA0AFB3509F92E568E5B6.ReplyText_16_06CDB6194286B4FA24C6BDB03ABE3ECB
