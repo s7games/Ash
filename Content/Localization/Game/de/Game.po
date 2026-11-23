@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-23 03:09\n"
-"PO-Revision-Date: 2026-11-23 03:09\n"
+"POT-Creation-Date: 2026-11-23 06:02\n"
+"PO-Revision-Date: 2026-11-23 06:02\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -17863,6 +17863,13 @@ msgctxt "ST_AshUI,sheet.dodge"
 msgid "Dodge cost"
 msgstr "Ausweichkosten"
 
+#. Key:	sheet.equipped
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.equipped"
+msgid "Equipped"
+msgstr "Angelegt"
+
 #. Key:	sheet.fall
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17933,6 +17940,13 @@ msgctxt "ST_AshUI,sheet.ice"
 msgid "Ice"
 msgstr "Eis"
 
+#. Key:	sheet.in_backpack
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.in_backpack"
+msgid "in backpack"
+msgstr "im Rucksack"
+
 #. Key:	sheet.life
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -17967,6 +17981,20 @@ msgstr "Nahkampf"
 msgctxt "ST_AshUI,sheet.mregen"
 msgid "Mana regen"
 msgstr "Manaregeneration"
+
+#. Key:	sheet.none_bp
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.none_bp"
+msgid "Nothing in backpack"
+msgstr "Nichts im Rucksack"
+
+#. Key:	sheet.pick_hint
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.pick_hint"
+msgid "Click a slot to choose"
+msgstr "Platz anklicken zum Auswählen"
 
 #. Key:	sheet.poison_c
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
