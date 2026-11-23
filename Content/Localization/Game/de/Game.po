@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-23 01:16\n"
-"PO-Revision-Date: 2026-11-23 01:16\n"
+"POT-Creation-Date: 2026-11-23 03:09\n"
+"PO-Revision-Date: 2026-11-23 03:09\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -17807,6 +17807,307 @@ msgctxt "ST_AshUI,settings.world"
 msgid "World"
 msgstr "Welt"
 
+#. Key:	sheet.armor
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.armor"
+msgid "Armor"
+msgstr "Rüstung"
+
+#. Key:	sheet.atkspd
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.atkspd"
+msgid "Attack speed"
+msgstr "Angriffstempo"
+
+#. Key:	sheet.carry
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.carry"
+msgid "Carry weight"
+msgstr "Traglast"
+
+#. Key:	sheet.climb
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.climb"
+msgid "Climb cost"
+msgstr "Kletterkosten"
+
+#. Key:	sheet.cold
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.cold"
+msgid "Cold protection"
+msgstr "Kälteschutz"
+
+#. Key:	sheet.crit
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.crit"
+msgid "Critical chance"
+msgstr "Kritische Trefferchance"
+
+#. Key:	sheet.critdmg
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.critdmg"
+msgid "Critical damage"
+msgstr "Kritischer Schaden"
+
+#. Key:	sheet.dodge
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.dodge"
+msgid "Dodge cost"
+msgstr "Ausweichkosten"
+
+#. Key:	sheet.fall
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.fall"
+msgid "Fall damage"
+msgstr "Fallschaden"
+
+#. Key:	sheet.fire
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.fire"
+msgid "Fire"
+msgstr "Feuer"
+
+#. Key:	sheet.g_condition
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.g_condition"
+msgid "Condition"
+msgstr "Zustand"
+
+#. Key:	sheet.g_damage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.g_damage"
+msgid "Damage"
+msgstr "Schaden"
+
+#. Key:	sheet.g_magic
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.g_magic"
+msgid "Magic"
+msgstr "Magie"
+
+#. Key:	sheet.g_protection
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.g_protection"
+msgid "Protection"
+msgstr "Schutz"
+
+#. Key:	sheet.g_resist
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.g_resist"
+msgid "Resistances"
+msgstr "Widerstände"
+
+#. Key:	sheet.hrate
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.hrate"
+msgid "Hunger rate"
+msgstr "Hungerrate"
+
+#. Key:	sheet.hunger
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.hunger"
+msgid "Hunger"
+msgstr "Hunger"
+
+#. Key:	sheet.ice
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.ice"
+msgid "Ice"
+msgstr "Eis"
+
+#. Key:	sheet.life
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.life"
+msgid "Life"
+msgstr "Leben"
+
+#. Key:	sheet.lightning
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.lightning"
+msgid "Lightning"
+msgstr "Blitz"
+
+#. Key:	sheet.mana
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.mana"
+msgid "Mana"
+msgstr "Mana"
+
+#. Key:	sheet.melee
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.melee"
+msgid "Melee"
+msgstr "Nahkampf"
+
+#. Key:	sheet.mregen
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.mregen"
+msgid "Mana regen"
+msgstr "Manaregeneration"
+
+#. Key:	sheet.poison_c
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.poison_c"
+msgid "Poison"
+msgstr "Vergiftung"
+
+#. Key:	sheet.poison_r
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.poison_r"
+msgid "Poison"
+msgstr "Gift"
+
+#. Key:	sheet.ranged
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.ranged"
+msgid "Ranged"
+msgstr "Fernkampf"
+
+#. Key:	sheet.recovery
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.recovery"
+msgid "Recovery"
+msgstr "Erholung"
+
+#. Key:	sheet.regen
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.regen"
+msgid "Life regen"
+msgstr "Lebensregeneration"
+
+#. Key:	sheet.scost
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.scost"
+msgid "Spell cost"
+msgstr "Zauberkosten"
+
+#. Key:	sheet.sdmg
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.sdmg"
+msgid "Spell damage"
+msgstr "Zauberschaden"
+
+#. Key:	sheet.sneak
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.sneak"
+msgid "Sneak attack"
+msgstr "Hinterhalt"
+
+#. Key:	sheet.sprint
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.sprint"
+msgid "Sprint cost"
+msgstr "Sprintkosten"
+
+#. Key:	sheet.stamina
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.stamina"
+msgid "Stamina"
+msgstr "Ausdauer"
+
+#. Key:	sheet.taken
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.taken"
+msgid "Damage taken"
+msgstr "Erlittener Schaden"
+
+#. Key:	sheet.temp
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.temp"
+msgid "Temperature"
+msgstr "Temperatur"
+
+#. Key:	sheet.thirst
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.thirst"
+msgid "Thirst"
+msgstr "Durst"
+
+#. Key:	sheet.w_base
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_base"
+msgid "Base"
+msgstr "Basis"
+
+#. Key:	sheet.w_cap
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_cap"
+msgid "Capped at"
+msgstr "Begrenzt auf"
+
+#. Key:	sheet.w_gear
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_gear"
+msgid "Gear"
+msgstr "Ausrüstung"
+
+#. Key:	sheet.w_level
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_level"
+msgid "Level"
+msgstr "Stufe"
+
+#. Key:	sheet.w_point
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_point"
+msgid "skill point"
+msgstr "Fähigkeitspunkt"
+
+#. Key:	sheet.w_points
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_points"
+msgid "skill points"
+msgstr "Fähigkeitspunkte"
+
+#. Key:	sheet.w_skills
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,sheet.w_skills"
+msgid "Skills"
+msgstr "Fähigkeiten"
+
 #. Key:	shop.add_to_basket
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20119,18 +20420,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "Herstellen"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
+msgstr "Herstellen"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -22993,19 +23294,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
 
-#. Key:	src:Open storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open storage"
-msgid "Open storage"
-msgstr "Lager öffnen"
-
 #. Key:	src:Open Storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open Storage"
 msgid "Open Storage"
 msgstr "Kiste öffnen"
+
+#. Key:	src:Open storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open storage"
+msgid "Open storage"
+msgstr "Lager öffnen"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
