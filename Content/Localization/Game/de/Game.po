@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-23 10:24\n"
-"PO-Revision-Date: 2026-11-23 10:24\n"
+"POT-Creation-Date: 2026-11-23 12:18\n"
+"PO-Revision-Date: 2026-11-23 12:18\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -9693,6 +9693,13 @@ msgstr "Haltbarkeit"
 msgctxt "ST_AshUI,bp.equip"
 msgid "Equip"
 msgstr "Anlegen"
+
+#. Key:	bp.nearhint
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,bp.nearhint"
+msgid "Dropped items show up here at once."
+msgstr ""
 
 #. Key:	bp.rar0
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20609,18 +20616,18 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Gedeckter Holztisch"
 
-#. Key:	src:Craft
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Craft"
-msgid "Craft"
-msgstr "Herstellen"
-
 #. Key:	src:CRAFT
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:CRAFT"
 msgid "CRAFT"
+msgstr "Herstellen"
+
+#. Key:	src:Craft
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Craft"
+msgid "Craft"
 msgstr "Herstellen"
 
 #. Key:	src:Crafting
@@ -23483,19 +23490,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Steam-Freunde öffnen"
 
-#. Key:	src:Open storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open storage"
-msgid "Open storage"
-msgstr "Lager öffnen"
-
 #. Key:	src:Open Storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open Storage"
 msgid "Open Storage"
 msgstr "Kiste öffnen"
+
+#. Key:	src:Open storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open storage"
+msgid "Open storage"
+msgstr "Lager öffnen"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -31731,119 +31738,119 @@ msgstr "Hilfe"
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_0.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_0_TestKit_Hilfe_Description"
 msgid "Open the chest and take the kit: sword, bow and arrows, stone tools, linen shirt, potions, food and materials.\nStart every test round here."
-msgstr ""
+msgstr "Öffne die Kiste und nimm die Ausrüstung: Schwert, Bogen und Pfeile, Steinwerkzeuge, Leinenhemd, Tränke, Essen und Material.\nJede Testrunde beginnt hier."
 
 #. Key:	AshT_0_TestKit_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_0.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_0.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_0_TestKit_Hilfe_Name"
 msgid "0 Test Kit"
-msgstr ""
+msgstr "0 Test-Ausrüstung"
 
 #. Key:	AshT_1_TimberWall_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_1.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_1.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_1_TimberWall_Hilfe_Description"
 msgid "Building needs a flag: take the flag next to the workbench and place it first.\nCraft a timber wall at the workbench and build it inside the logs."
-msgstr ""
+msgstr "Bauen braucht eine Fahne: Nimm die Fahne neben der Werkbank und setze sie zuerst.\nStelle an der Werkbank eine Holzwand her und baue sie innerhalb der Stämme."
 
 #. Key:	AshT_1_TimberWall_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_1.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_1.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_1_TimberWall_Hilfe_Name"
 msgid "1 Timber Wall"
-msgstr ""
+msgstr "1 Holzwand"
 
 #. Key:	AshT_9_Chest_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_10.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_10.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_9_Chest_Hilfe_Description"
 msgid "Three chests: Simple Chest (10 slots), Chest (20), Storage Chest (40).\nFill one, empty another and check the slots."
-msgstr ""
+msgstr "Drei Truhen: Simple Chest (10 Plätze), Chest (20), Storage Chest (40).\nFülle eine, leere eine andere und prüfe die Plätze."
 
 #. Key:	AshT_9_Chest_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_10.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_10.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_9_Chest_Hilfe_Name"
 msgid "9 Chest"
-msgstr ""
+msgstr "9 Truhe"
 
 #. Key:	AshT_10_HUD_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_11.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_11.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_10_HUD_Hilfe_Description"
 msgid "Walk into the cold zone and watch temperature and health.\nJump down the fall edge (6 m).\nTorch, apple and waterskin lie at the start."
-msgstr ""
+msgstr "Geh in die Kältezone und achte auf Temperatur und Leben.\nSpring die Fallkante hinunter (6 m).\nFackel, Apfel und Wasserschlauch liegen am Anfang."
 
 #. Key:	AshT_10_HUD_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_11.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_11.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_10_HUD_Hilfe_Name"
 msgid "10 HUD and Climate"
-msgstr ""
+msgstr "10 Anzeige und Klima"
 
 #. Key:	AshT_11_Fire_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_12.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_12.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_11_Fire_Hilfe_Description"
 msgid "Light the campfire and the furnace with wood or charcoal.\nCook the raw meat and the fish."
-msgstr ""
+msgstr "Zünde Lagerfeuer und Schmelzofen mit Holz oder Holzkohle an.\nGare das rohe Fleisch und den Fisch."
 
 #. Key:	AshT_11_Fire_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_12.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_12.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_11_Fire_Hilfe_Name"
 msgid "11 Fire"
-msgstr ""
+msgstr "11 Feuer"
 
 #. Key:	AshT_12_QA_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_13.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_13.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_12_QA_Hilfe_Description"
 msgid "Trade with Bertold: hold E.\nBuy and sell, use the basket, the amount and the search.\nCoins lie in front of the stand."
-msgstr ""
+msgstr "Handle mit Bertold: E halten.\nKaufen und verkaufen, Korb, Menge und Suche benutzen.\nMünzen liegen vor dem Stand."
 
 #. Key:	AshT_12_QA_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_13.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_13.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_12_QA_Hilfe_Name"
 msgid "12 Trade"
-msgstr ""
+msgstr "12 Handel"
 
 #. Key:	AshT_13_Karte_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_14.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_14.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_13_Karte_Hilfe_Description"
 msgid "M: open the map, F: set a target, Space: place a marker.\nSleep in the bed, then save and load from the pause menu."
-msgstr ""
+msgstr "M: Karte öffnen, F: Ziel setzen, Leertaste: Markierung setzen.\nSchlaf im Bett, dann im Pausenmenü speichern und laden."
 
 #. Key:	AshT_13_Karte_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_14.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_14.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_13_Karte_Hilfe_Name"
 msgid "13 Map and Save"
-msgstr ""
+msgstr "13 Karte und Speichern"
 
 #. Key:	AshT_14_Character_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_15.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_15.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_14_Character_Hilfe_Description"
 msgid "Choose your look in the lobby and check it here.\nStand on the mark: the mirror cameras show your face.\nPress V for first person and look at your feet."
-msgstr ""
+msgstr "Wähle dein Aussehen in der Lobby und prüfe es hier.\nStell dich auf die Markierung: Die Spiegelkameras zeigen dein Gesicht.\nDrück V für die Ich-Sicht und schau auf deine Füße."
 
 #. Key:	AshT_14_Character_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_15.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_15.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_14_Character_Hilfe_Name"
 msgid "14 Character"
-msgstr ""
+msgstr "14 Figur"
 
 #. Key:	AshT_Skills_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_16.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_16.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Skills_Hilfe_Description"
 msgid "Earn levels here and spend points in the skill tree (Tab > Skills)."
-msgstr ""
+msgstr "Sammle hier Stufen und verteile Punkte im Fähigkeitsbaum (Tab > Fähigkeiten)."
 
 #. Key:	AshT_Skills_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_16.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
@@ -31857,245 +31864,252 @@ msgstr "Fähigkeiten"
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_17.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Wasser_Hilfe_Description"
 msgid "Swim and drink (press E at the water). Hold E to fill the empty bottles and the waterskin."
-msgstr ""
+msgstr "Schwimm und trink (E am Wasser drücken). E halten füllt die leeren Flaschen und den Wasserschlauch."
 
 #. Key:	AshT_Wasser_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_17.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_17.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Wasser_Hilfe_Name"
 msgid "Water"
-msgstr ""
+msgstr "Wasser"
 
 #. Key:	AshT_Uhrzeit_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_18.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_18.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Uhrzeit_Hilfe_Description"
 msgid "Step on a field to set the time: 08:00, 12:00 or 22:00.\nCheck sun, light and darkness."
-msgstr ""
+msgstr "Tritt auf ein Feld, um die Uhrzeit zu stellen: 08:00, 12:00 oder 22:00.\nPrüfe Sonne, Licht und Dunkelheit."
 
 #. Key:	AshT_Uhrzeit_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_18.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_18.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Uhrzeit_Hilfe_Name"
 msgid "Time of Day"
-msgstr ""
+msgstr "Uhrzeit"
 
 #. Key:	AshT_Waldstueck_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_19.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_19.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Waldstueck_Hilfe_Description"
 msgid "Fell the trees with a hatchet from the chest. The knife is the counter-check: it does no damage.\nSoftwood (spruce, pine, cedar) gives softwood, sticks and sometimes fiber or resin.\nHardwood (oak, hornbeam, beech) gives hardwood. Ash trees give ash wood.\nBigger trees give more. A stump stays and the tree grows back after 3 days.\nResin and a stick make a torch."
-msgstr ""
+msgstr "Fäll die Bäume mit einem Beil aus der Kiste. Das Messer ist die Gegenprobe: Es macht keinen Schaden.\nNadelbäume (Fichte, Kiefer, Zeder) geben Weichholz, Stöcke und manchmal Fasern oder Harz.\nLaubbäume (Eiche, Hainbuche, Buche) geben Hartholz. Eschen geben Eschenholz.\nGrößere Bäume geben mehr. Ein Stumpf bleibt, und der Baum wächst nach 3 Tagen nach.\nHarz und ein Stock ergeben eine Fackel."
 
 #. Key:	AshT_Waldstueck_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_19.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_19.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Waldstueck_Hilfe_Name"
 msgid "Forest Plot"
-msgstr ""
+msgstr "Waldstück"
 
 #. Key:	AshT_Welt_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_2.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_2.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Welt_Hilfe_Description"
 msgid "Chop the trees and the log, mine the rock and the stones, pick the berry bush.\nLight the campfire.\nAnimals live on the pasture."
-msgstr ""
+msgstr "Fälle die Bäume und den Stamm, baue Fels und Steine ab, pflücke den Beerenstrauch.\nZünde das Lagerfeuer an.\nTiere leben auf der Weide."
 
 #. Key:	AshT_Welt_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_2.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_2.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Welt_Hilfe_Name"
 msgid "Gather, Fire, Animals"
-msgstr ""
+msgstr "Sammeln, Feuer, Tiere"
 
 #. Key:	AshT_Haus_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Haus_Hilfe_Description"
 msgid "Five houses: merchant's house, hut, house at the pond, east and west dwelling. Walk in through the door and go up the stairs.\nThe west dwelling stands on stilts: its stairs lead up to the porch and the upper floor.\nCheck that you can enter every house and reach every floor."
-msgstr ""
+msgstr "Fünf Häuser: Händlerhaus, Hütte, Haus am Teich, Wohnhaus Ost und West. Geh durch die Tür hinein und die Treppe hinauf.\nDas Wohnhaus West steht auf Stelzen: Seine Treppe führt zur Veranda und ins Obergeschoss.\nPrüfe, dass du in jedes Haus hineinkommst und jedes Stockwerk erreichst."
 
 #. Key:	AshT_Haus_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_20.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Haus_Hilfe_Name"
 msgid "Houses"
-msgstr ""
+msgstr "Häuser"
+
+#. Key:	AshT_See_Angeln_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_See_Angeln_Hilfe_Description"
+msgid "Take a Fishing Rod and bait from the chest on the shore. Bait is Bread Crumbs or Meat Bait, both made at the Workbench. With the rod in hand, press R to put bait on the hook; bait makes fish bite sooner and is used up by the next fish.\nWalk onto the jetty and cast with attack. Wait for the bite, then hold attack to reel in and release to give line.\nPulling too hard snaps the line, too little lets the fish get away.\nLake, river and stream each give different fish."
+msgstr "Nimm eine Angel und Köder aus der Kiste am Ufer. Köder sind Brotkrumen oder Fleischköder, beide gibt es an der Werkbank. Mit der Angel in der Hand R drücken, um einen Köder an den Haken zu hängen; Köder lässt Fische schneller anbeißen und ist beim nächsten Fisch verbraucht.\nGeh auf den Steg und wirf mit Angriff aus. Warte auf den Biss, dann halte Angriff zum Einholen und lass los, um Schnur zu geben.\nZieht man zu fest, reißt die Schnur, zu wenig, und der Fisch löst sich.\nSee, Fluss und Bach geben jeweils andere Fische."
 
 #. Key:	AshT_See_Angeln_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_See_Angeln_Hilfe_Name"
 msgid "Fishing"
-msgstr ""
+msgstr "Angeln"
 
 #. Key:	AshT_See_Tauchen_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_See_Tauchen_Hilfe_Description"
 msgid "Swim out to the deep zone (4.7 m) and dive down. Air lasts 45 seconds; a thin ring around the crosshair shrinks below 70 percent air, and the edges of the screen darken below 25 percent.\nA sunken chest lies on the bottom. It holds bait and fiber. Surface to breathe in."
-msgstr ""
+msgstr "Schwimm zur tiefen Stelle (4,7 m) und tauche ab. Die Luft hält 45 Sekunden; unter 70 Prozent Luft schrumpft ein dünner Ring ums Zielkreuz, unter 25 Prozent dunkeln die Bildränder.\nAm Grund liegt eine versunkene Kiste mit Köder und Fasern. Zum Atmen tauchst du auf."
 
 #. Key:	AshT_See_Tauchen_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_22.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_See_Tauchen_Hilfe_Name"
 msgid "Diving"
-msgstr ""
+msgstr "Tauchen"
 
 #. Key:	AshT_Dorf_Brunnen_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Dorf_Brunnen_Hilfe_Description"
 msgid "Put empty bottles inside and press Fill.\nOpen the well with E (8 slots). Fill turns every empty bottle, waterskin and watering can inside into a full one.\nNot craftable: this well only stands on maps."
-msgstr ""
+msgstr "Leere Flaschen hineinlegen und Füllen drücken.\nÖffne den Brunnen mit E (8 Plätze). Füllen macht jede leere Flasche, jeden leeren Wasserschlauch und jede leere Gießkanne darin voll.\nNicht herstellbar: Dieser Brunnen steht nur auf Karten."
 
 #. Key:	AshT_Dorf_Brunnen_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_23.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Dorf_Brunnen_Hilfe_Name"
 msgid "Well (decor, works)"
-msgstr ""
+msgstr "Brunnen (Deko, funktioniert)"
 
 #. Key:	AshT_See_Fischer_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_See_Fischer_Hilfe_Description"
 msgid "Test quest giver at the east pier. Press E: he asks for 3 Blue Fish and 2 Orange Fish. Accept, catch the fish with a Fishing Rod from the chest (bait helps), then talk to him again to hand them over: the fish are taken and you get XP. Quests start only here, never by themselves."
-msgstr ""
+msgstr "Test-Questgeber am Ost-Steg. Mit E ansprechen: Er verlangt 3 Blaue Fische und 2 Orange Fische. Annehmen, mit einer Angel aus der Kiste fangen (Köder hilft), dann nochmal ansprechen und abgeben: Die Fische sind weg, du bekommst XP. Quests beginnen nur hier, nie von allein."
 
 #. Key:	AshT_See_Fischer_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_24.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_See_Fischer_Hilfe_Name"
 msgid "Fisherman · Quest giver"
-msgstr ""
+msgstr "Fischer · Questgeber"
 
 #. Key:	AshT_6_Well_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_6_Well_Hilfe_Description"
 msgid "Put empty bottles inside and press Fill.\nOpen the well with E (8 slots). Fill turns every empty bottle, waterskin and watering can inside into a full one.\nCraft it and place it like any building."
-msgstr ""
+msgstr "Leere Flaschen hineinlegen und Füllen drücken.\nÖffne den Brunnen mit E (8 Plätze). Füllen macht jede leere Flasche, jeden leeren Wasserschlauch und jede leere Gießkanne darin voll.\nHerstellen und setzen wie jedes Bauwerk."
 
 #. Key:	AshT_6_Well_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_25.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_6_Well_Hilfe_Name"
 msgid "Well (craftable)"
-msgstr ""
+msgstr "Brunnen (herstellbar)"
 
 #. Key:	AshT_Dorf_Stein_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_Dorf_Stein_Hilfe_Description"
 msgid "Put empty bottles inside and press Fill.\nOpen the well with E (8 slots). Fill turns every empty bottle, waterskin and watering can inside into a full one.\nNot craftable: this well only stands on maps."
-msgstr ""
+msgstr "Leere Flaschen hineinlegen und Füllen drücken.\nÖffne den Brunnen mit E (8 Plätze). Füllen macht jede leere Flasche, jeden leeren Wasserschlauch und jede leere Gießkanne darin voll.\nNicht herstellbar: Dieser Brunnen steht nur auf Karten."
 
 #. Key:	AshT_Dorf_Stein_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_26.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_Dorf_Stein_Hilfe_Name"
 msgid "Stone Well (decor, works)"
-msgstr ""
+msgstr "Steinbrunnen (Deko, funktioniert)"
 
 #. Key:	AshT_2_Rohstoffe_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_3.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_3.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_2_Rohstoffe_Hilfe_Description"
 msgid "Every raw material lies here once.\nPick each one up and check name, icon and stack in the inventory."
-msgstr ""
+msgstr "Jeder Rohstoff liegt hier einmal.\nHeb jeden auf und prüfe Name, Bild und Stapel im Inventar."
 
 #. Key:	AshT_2_Rohstoffe_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_3.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_3.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_2_Rohstoffe_Hilfe_Name"
 msgid "2 Resources"
-msgstr ""
+msgstr "2 Rohstoffe"
 
 #. Key:	AshT_3_Werkzeuge_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_4.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_4.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_3_Werkzeuge_Hilfe_Description"
 msgid "Tools and weapons of the first tier.\nPut one in the hotbar and use it: chop, mine, dig, fight."
-msgstr ""
+msgstr "Werkzeuge und Waffen der ersten Stufe.\nLeg eines in die Schnellleiste und benutze es: fällen, abbauen, graben, kämpfen."
 
 #. Key:	AshT_3_Werkzeuge_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_4.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_4.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_3_Werkzeuge_Hilfe_Name"
 msgid "3 Tools and Weapons"
-msgstr ""
+msgstr "3 Werkzeuge und Waffen"
 
 #. Key:	AshT_4_Kleidung_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_5.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_5.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_4_Kleidung_Hilfe_Description"
 msgid "Put on clothing and check the look in first and third person.\nThe clothing chest holds more pieces to try."
-msgstr ""
+msgstr "Zieh Kleidung an und prüfe das Aussehen in Ich- und Außensicht.\nIn der Kleiderkiste liegen weitere Stücke zum Anprobieren."
 
 #. Key:	AshT_4_Kleidung_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_5.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_5.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_4_Kleidung_Hilfe_Name"
 msgid "4 Clothing"
-msgstr ""
+msgstr "4 Kleidung"
 
 #. Key:	AshT_5_Essen_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_6.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_6.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_5_Essen_Hilfe_Description"
 msgid "Eat and drink: raw, cooked and burned food, water, soup, bandage.\nWatch hunger, thirst and health in the HUD."
-msgstr ""
+msgstr "Iss und trink: rohes, gegartes und verbranntes Essen, Wasser, Suppe, Verband.\nAchte auf Hunger, Durst und Leben in der Anzeige."
 
 #. Key:	AshT_5_Essen_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_6.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_6.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_5_Essen_Hilfe_Name"
 msgid "5 Food and Potions"
-msgstr ""
+msgstr "5 Essen und Tränke"
 
 #. Key:	AshT_6_Stationen_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_7.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_7.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_6_Stationen_Hilfe_Description"
 msgid "Every crafting station of the village stands here.\nOpen each one, check its recipes and craft one item.\nAnvil and furnace form the smithy."
-msgstr ""
+msgstr "Jede Herstellungsstation des Dorfs steht hier.\nÖffne jede, prüfe ihre Rezepte und stelle einen Gegenstand her.\nAmboss und Schmelzofen bilden die Schmiede."
 
 #. Key:	AshT_6_Stationen_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_7.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_7.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_6_Stationen_Hilfe_Name"
 msgid "6 Crafting Stations"
-msgstr ""
+msgstr "6 Herstellungsstationen"
 
 #. Key:	AshT_7_Inventory_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_8.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_8.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_7_Inventory_Hilfe_Description"
 msgid "Pick up the items and sort them: drag, split, drop, equip.\nAt the lane: stats and the language switch (Settings > Language)."
-msgstr ""
+msgstr "Heb die Gegenstände auf und sortiere sie: ziehen, teilen, ablegen, ausrüsten.\nAm Weg: Werte und Sprachwechsel (Einstellungen > Sprache)."
 
 #. Key:	AshT_7_Inventory_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_8.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_8.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_7_Inventory_Hilfe_Name"
 msgid "7 Inventory"
-msgstr ""
+msgstr "7 Inventar"
 
 #. Key:	AshT_8_Crafting_Hilfe_Description
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_9.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_9.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
 msgctxt "AshTests,AshT_8_Crafting_Hilfe_Description"
 msgid "Craft at the workbench and the tailor's bench.\nThe materials lie in front of you."
-msgstr ""
+msgstr "Stelle an der Werkbank und an der Schneiderbank her.\nDas Material liegt vor dir."
 
 #. Key:	AshT_8_Crafting_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_9.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_9.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 msgctxt "AshTests,AshT_8_Crafting_Hilfe_Name"
 msgid "8 Crafting"
-msgstr ""
+msgstr "8 Herstellen"
 
 #. Key:	C716B4314286E3956E80D29E299C0B40
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.Ultra_Dynamic_Weather_C_1.UDS_Weather_Settings_C_3.User Friendly Name
@@ -32166,10 +32180,4 @@ msgstr "Bauen geht im Umkreis deiner eigenen Fahne. Schlafrolle und Lagerfeuer g
 msgctxt "ULSLoadingScreen,AshTip1"
 msgid "Repair tools and weapons at the workbench, anvil or tailor's bench."
 msgstr "Werkzeuge und Waffen reparierst du an Werkbank, Amboss oder Schneiderbank."
-
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,bp.nearhint"
-msgid "Dropped items show up here at once."
-msgstr "Abgelegtes erscheint hier sofort."
 

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-23 10:24\n"
-"PO-Revision-Date: 2026-11-23 10:24\n"
+"POT-Creation-Date: 2026-11-23 12:18\n"
+"PO-Revision-Date: 2026-11-23 12:18\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -9693,6 +9693,13 @@ msgstr "Durability"
 msgctxt "ST_AshUI,bp.equip"
 msgid "Equip"
 msgstr "Equip"
+
+#. Key:	bp.nearhint
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,bp.nearhint"
+msgid "Dropped items show up here at once."
+msgstr "Dropped items show up here at once."
 
 #. Key:	bp.rar0
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20609,19 +20616,19 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Covered Wooden Table"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "CRAFT"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
 msgstr "Craft"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
+msgstr "CRAFT"
 
 #. Key:	src:Crafting
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -31922,6 +31929,13 @@ msgctxt "AshTests,AshT_Haus_Hilfe_Name"
 msgid "Houses"
 msgstr "Houses"
 
+#. Key:	AshT_See_Angeln_Hilfe_Description
+#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
+msgctxt "AshTests,AshT_See_Angeln_Hilfe_Description"
+msgid "Take a Fishing Rod and bait from the chest on the shore. Bait is Bread Crumbs or Meat Bait, both made at the Workbench. With the rod in hand, press R to put bait on the hook; bait makes fish bite sooner and is used up by the next fish.\nWalk onto the jetty and cast with attack. Wait for the bite, then hold attack to reel in and release to give line.\nPulling too hard snaps the line, too little lets the fish get away.\nLake, river and stream each give different fish."
+msgstr "Take a Fishing Rod and bait from the chest on the shore. Bait is Bread Crumbs or Meat Bait, both made at the Workbench. With the rod in hand, press R to put bait on the hook; bait makes fish bite sooner and is used up by the next fish.\nWalk onto the jetty and cast with attack. Wait for the bite, then hold attack to reel in and release to give line.\nPulling too hard snaps the line, too little lets the fish get away.\nLake, river and stream each give different fish."
+
 #. Key:	AshT_See_Angeln_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
 #: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
@@ -32166,10 +32180,4 @@ msgstr "You can build within reach of your own flag. Bedroll and campfire work a
 msgctxt "ULSLoadingScreen,AshTip1"
 msgid "Werkzeuge und Waffen reparierst du an Werkbank, Amboss oder Schneiderbank."
 msgstr "Repair tools and weapons at the workbench, anvil or tailor's bench."
-
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,bp.nearhint"
-msgid "Dropped items show up here at once."
-msgstr "Dropped items show up here at once."
 
