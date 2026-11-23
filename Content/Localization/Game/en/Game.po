@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Game\n"
-"POT-Creation-Date: 2026-11-22 15:25\n"
-"PO-Revision-Date: 2026-11-22 15:25\n"
+"POT-Creation-Date: 2026-11-23 01:16\n"
+"PO-Revision-Date: 2026-11-23 01:16\n"
 "Language-Team: \n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
@@ -9938,6 +9938,13 @@ msgstr "Time {0}"
 msgctxt "ST_AshUI,craft.works"
 msgid "{0} is working here"
 msgstr "{0} is working here"
+
+#. Key:	dlg.end_conversation
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,dlg.end_conversation"
+msgid "End Conversation"
+msgstr "End Conversation"
 
 #. Key:	eq.backpack
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -20112,19 +20119,19 @@ msgctxt "ST_AshUI,src:Covered Wooden Table"
 msgid "Covered Wooden Table"
 msgstr "Covered Wooden Table"
 
-#. Key:	src:CRAFT
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:CRAFT"
-msgid "CRAFT"
-msgstr "CRAFT"
-
 #. Key:	src:Craft
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Craft"
 msgid "Craft"
 msgstr "Craft"
+
+#. Key:	src:CRAFT
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:CRAFT"
+msgid "CRAFT"
+msgstr "CRAFT"
 
 #. Key:	src:Crafting
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -22986,19 +22993,19 @@ msgctxt "ST_AshUI,src:Open Steam friends"
 msgid "Open Steam friends"
 msgstr "Open Steam friends"
 
-#. Key:	src:Open Storage
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:Open Storage"
-msgid "Open Storage"
-msgstr "Open Storage"
-
 #. Key:	src:Open storage
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Open storage"
 msgid "Open storage"
 msgstr "Open storage"
+
+#. Key:	src:Open Storage
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:Open Storage"
+msgid "Open Storage"
+msgstr "Open Storage"
 
 #. Key:	src:Open Stuck Hood
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -23831,19 +23838,19 @@ msgctxt "ST_AshUI,src:Remove “{0}” from the camp?"
 msgid "Remove “{0}” from the camp?"
 msgstr "Remove “{0}” from the camp?"
 
-#. Key:	src:REPAIR
-#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
-msgctxt "ST_AshUI,src:REPAIR"
-msgid "REPAIR"
-msgstr "REPAIR"
-
 #. Key:	src:Repair
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 #: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
 msgctxt "ST_AshUI,src:Repair"
 msgid "Repair"
 msgstr "Repair"
+
+#. Key:	src:REPAIR
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,src:REPAIR"
+msgid "REPAIR"
+msgstr "REPAIR"
 
 #. Key:	src:Repair all
 #. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
@@ -31424,13 +31431,6 @@ msgstr "Five houses: merchant's house, hut, house at the pond, east and west dwe
 msgctxt "AshTests,AshT_Haus_Hilfe_Name"
 msgid "Houses"
 msgstr "Houses"
-
-#. Key:	AshT_See_Angeln_Hilfe_Description
-#. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
-#: /Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Description_7_2E4F7AED4C0E90623D7D8AB7D086E0F2
-msgctxt "AshTests,AshT_See_Angeln_Hilfe_Description"
-msgid "Take a Fishing Rod and bait from the chest on the shore. Bait is Bread Crumbs or Meat Bait, both made at the Workbench; bait makes fish bite sooner.\nWalk onto the jetty and cast with attack. Wait for the bite, then hold attack to reel in and release to give line.\nPulling too hard snaps the line, too little lets the fish get away.\nLake, river and stream each give different fish."
-msgstr "Take a Fishing Rod and bait from the chest on the shore. Bait is Bread Crumbs or Meat Bait, both made at the Workbench; bait makes fish bite sooner.\nWalk onto the jetty and cast with attack. Wait for the bite, then hold attack to reel in and release to give line.\nPulling too hard snaps the line, too little lets the fish get away.\nLake, river and stream each give different fish."
 
 #. Key:	AshT_See_Angeln_Hilfe_Name
 #. SourceLocation:	/Game/Ash/World/Maps/L_AshTests.L_AshTests:PersistentLevel.BP_Tutorial_C_21.Tutorial.Name_5_1313E85D402253D65D781EA54298C470
