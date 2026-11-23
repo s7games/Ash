@@ -32167,3 +32167,9 @@ msgctxt "ULSLoadingScreen,AshTip1"
 msgid "Werkzeuge und Waffen reparierst du an Werkbank, Amboss oder Schneiderbank."
 msgstr "Repair tools and weapons at the workbench, anvil or tailor's bench."
 
+#. SourceLocation:	/Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+#: /Game/Ash/UI/Localization/ST_AshUI.ST_AshUI
+msgctxt "ST_AshUI,bp.nearhint"
+msgid "Dropped items show up here at once."
+msgstr "Dropped items show up here at once."
+
